@@ -1,0 +1,179 @@
+module,year,group,sport,discipline_group,discipline_family,tests,ic,ooc,printed_disciplines,table_no,page
+BSP,2023,AIOWF,Biathlon,Biathlon,Biathlon,27,14,13,Biathlon,37c,103
+BSP,2023,AIOWF,Ice Hockey,Ice Hockey,Ice Hockey,1,1,0,Ice Hockey,37c,103
+BSP,2023,AIOWF,Skating,Short Track,Short Track,4,0,4,Short Track,37c,103
+BSP,2023,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,2,0,2,Speed Skating 1500m or less,37c,103
+BSP,2023,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,2,0,2,Speed Skating greater than 1500m,37c,103
+BSP,2023,AIOWF,Skiing,Cross-Country,Cross-Country,4,4,0,Cross-Country,37c,103
+BSP,2023,AIOWF,Skiing,Freestyle (all subdisciplines),Freestyle (all subdisciplines),2,2,0,Freestyle (all subdisciplines),37c,103
+BSP,2023,ASOIF,Aquatics,Diving,Diving,2,0,2,Diving,24c,94
+BSP,2023,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,2,0,2,Swimming Long Distance 800m or greater,24c,94
+BSP,2023,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,3,0,3,Swimming Middle Distance 200-400m,24c,94
+BSP,2023,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,8,0,8,Swimming Sprint 100m or less,24c,94
+BSP,2023,ASOIF,Athletics,Combined events,Combined events,13,0,13,Combined Events,24c,94
+BSP,2023,ASOIF,Athletics,Jumps,Field,78,2,76,Jumps,24c,94
+BSP,2023,ASOIF,Athletics,Long distance (3000m or more),Long distance,277,2,275,Long Distance 3000m or greater,24c,94
+BSP,2023,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,52,0,52,Middle Distance 800-1500m,24c,94
+BSP,2023,ASOIF,Athletics,Sprint (400m or less),Sprint,178,2,176,Sprint 400m or less,24c,94
+BSP,2023,ASOIF,Athletics,Throws,Field,99,1,98,Throws,24c,94
+BSP,2023,ASOIF,Cycling,Mountain bike,Mountain bike,24,6,18,Mountain Bike - Cross Country; Mountain Bike Endurance,24c,94
+BSP,2023,ASOIF,Cycling,Road,Road,17,2,15,Road,24c,94
+BSP,2023,ASOIF,Cycling,Track endurance,Track,2,0,2,Track Endurance,24c,94
+BSP,2023,ASOIF,Cycling,Track sprint,Track,2,0,2,Track Sprint,24c,94
+BSP,2023,ASOIF,Gymnastics,Artistic,Artistic,1,0,1,Artistic,24c,94
+BSP,2023,ASOIF,Rowing,Rowing,Rowing,28,0,28,Rowing,24c,94
+BSP,2023,ASOIF,Triathlon,Triathlon,Triathlon,6,0,6,Triathlon,24c,94
+BSP,2023,ASOIF,Weightlifting,Weightlifting,Weightlifting,17,1,16,Weightlifting,24c,94
+BSP,2023,ASOIF,Wrestling,Freestyle,Freestyle,3,0,3,Freestyle,24c,94
+BSP,2023,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,2,0,2,Women's Freestyle,24c,94
+BSP,2023,ASOIF,Wrestling,Wrestling,Wrestling,16,16,0,Wrestling,24c,94
+BSP,2024,AIOWF,Biathlon,Biathlon,Biathlon,31,5,26,Biathlon,42,104
+BSP,2024,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,10,0,10,Bobsleigh,42,104
+BSP,2024,AIOWF,Bobsleigh,Skeleton,Skeleton,1,0,1,Skeleton,42,104
+BSP,2024,AIOWF,Ice Hockey,Ice Hockey,Ice Hockey,3,0,3,Ice Hockey,42,104
+BSP,2024,AIOWF,Luge,Luge,Luge,4,0,4,Luge,42,104
+BSP,2024,AIOWF,Skating,Figure Skating,Figure Skating,4,0,4,Figure Skating,42,104
+BSP,2024,AIOWF,Skating,Short Track,Short Track,18,0,18,Short Track,42,104
+BSP,2024,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,14,3,11,Speed Skating 1500m or less,42,104
+BSP,2024,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,11,1,10,Speed Skating greater than 1500m,42,104
+BSP,2024,AIOWF,Skiing,Alpine,Alpine,1,0,1,Alpine,42,104
+BSP,2024,AIOWF,Skiing,Cross-Country,Cross-Country,47,0,47,Cross-Country,42,104
+BSP,2024,AIOWF,Skiing,Snowboard (all subdisciplines),Snowboard (all subdisciplines),3,0,3,Snowboard (all subdisciplines),42,104
+BSP,2024,ASOIF,Aquatics,Diving,Diving,3,0,3,Diving,26,94
+BSP,2024,ASOIF,Aquatics,Open Water,Open Water,7,0,7,Open Water,26,94
+BSP,2024,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,27,3,24,Swimming Long Distance 800m or greater,26,94
+BSP,2024,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,77,3,74,Swimming Middle Distance 200-400m,26,94
+BSP,2024,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,76,5,71,Swimming Sprint 100m or less,26,94
+BSP,2024,ASOIF,Athletics,Combined events,Combined events,23,0,23,Combined Events,26,94
+BSP,2024,ASOIF,Athletics,Jumps,Field,88,0,88,Jumps,26,94
+BSP,2024,ASOIF,Athletics,Long distance (3000m or more),Long distance,378,4,374,Long Distance 3000m or greater,26,94
+BSP,2024,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,89,2,87,Middle Distance 800-1500m,26,94
+BSP,2024,ASOIF,Athletics,Sprint (400m or less),Sprint,285,3,282,Sprint 400m or less,26,94
+BSP,2024,ASOIF,Athletics,Throws,Field,173,13,160,Throws,26,94
+BSP,2024,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,12,0,12,Long Distance 1000m,26,94
+BSP,2024,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,16,0,16,Middle Distance 500m,26,94
+BSP,2024,ASOIF,Canoe,Sprint 200m,Sprint 200m,7,0,7,Sprint 200m,26,94
+BSP,2024,ASOIF,Cycling,BMX,BMX,27,0,27,BMX; BMX Freestyle Park; BMX Racing,26,94
+BSP,2024,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,13,0,13,Cyclo-Cross,26,94
+BSP,2024,ASOIF,Cycling,Mountain bike,Mountain bike,45,0,45,Mountain Bike Downhill; Mountain Bike Endurance,26,94
+BSP,2024,ASOIF,Cycling,Road,Road,229,96,133,Road,26,94
+BSP,2024,ASOIF,Cycling,Track endurance,Track,39,2,37,Track Endurance,26,94
+BSP,2024,ASOIF,Cycling,Track sprint,Track,32,2,30,Track Sprint,26,94
+BSP,2024,ASOIF,Football,Football,Football,37,0,37,Football,26,94
+BSP,2024,ASOIF,Gymnastics,Artistic,Artistic,8,0,8,Artistic,26,95
+BSP,2024,ASOIF,Gymnastics,Rhythmic,Rhythmic,7,1,6,Rhythmic,26,95
+BSP,2024,ASOIF,Judo,Judo,Judo,29,0,29,Judo,26,95
+BSP,2024,ASOIF,Modern Pentathlon,Modern Pentathlon,Modern Pentathlon,4,0,4,Modern Pentathlon,26,95
+BSP,2024,ASOIF,Roller Sports,Inline Speed Skating Distance greater than 1000m,Inline Speed Skating Distance greater than 1000m,1,0,1,Inline Speed Skating Distance greater than 1000m,26,95
+BSP,2024,ASOIF,Rowing,Rowing,Rowing,97,0,97,Rowing,26,95
+BSP,2024,ASOIF,Rugby,Fifteens,Fifteens,31,0,31,Fifteens,26,95
+BSP,2024,ASOIF,Sport Climbing,Boulder,Boulder,1,0,1,Boulder,26,95
+BSP,2024,ASOIF,Sport Climbing,Combined Events,Combined Events,3,0,3,Combined,26,95
+BSP,2024,ASOIF,Sport Climbing,Speed,Speed,1,0,1,Speed,26,95
+BSP,2024,ASOIF,Table Tennis,Table Tennis,Table Tennis,1,0,1,Table Tennis,26,95
+BSP,2024,ASOIF,Taekwondo,Sparring,Sparring,6,0,6,Sparring,26,95
+BSP,2024,ASOIF,Tennis,Tennis,Tennis,118,8,110,Tennis,26,95
+BSP,2024,ASOIF,Triathlon,Triathlon,Triathlon,47,1,46,Triathlon,26,95
+BSP,2024,ASOIF,Volleyball,Volleyball,Volleyball,2,0,2,Volleyball,26,95
+BSP,2024,ASOIF,Weightlifting,Weightlifting,Weightlifting,109,3,106,Weightlifting,26,95
+BSP,2024,ASOIF,Wrestling,Freestyle,Freestyle,6,0,6,Freestyle,26,95
+BSP,2024,ASOIF,Wrestling,Greco-Roman,Greco-Roman,7,0,7,Greco-Roman,26,95
+BSP,2024,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,2,0,2,Women's Freestyle,26,95
+BSP,2024,ASOIF,Wrestling,Wrestling,Wrestling,40,0,40,Wrestling,26,95
+END,2023,AIOWF,Biathlon,Biathlon,Biathlon,16,0,16,Biathlon,37d,103
+END,2023,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,2,0,2,Bobsleigh,37d,103
+END,2023,AIOWF,Skating,Figure Skating,Figure Skating,3,0,3,Figure Skating,37d,103
+END,2023,AIOWF,Skating,Short Track,Short Track,4,0,4,Short Track,37d,103
+END,2023,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,9,4,5,Speed Skating 1500m or less,37d,103
+END,2023,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,2,0,2,Speed Skating greater than 1500m,37d,103
+END,2023,AIOWF,Skiing,Cross-Country,Cross-Country,25,0,25,Cross-Country,37d,103
+END,2023,AIOWF,Skiing,Freestyle (all subdisciplines),Freestyle (all subdisciplines),1,0,1,Freestyle (all subdisciplines),37d,103
+END,2023,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,4,0,4,Artistic Swimming,24d,95
+END,2023,ASOIF,Aquatics,Diving,Diving,4,0,4,Diving,24d,95
+END,2023,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,4,0,4,Swimming Long Distance 800m or greater,24d,95
+END,2023,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,33,2,31,Swimming Middle Distance 200-400m,24d,95
+END,2023,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,17,0,17,Swimming Sprint 100m or less,24d,95
+END,2023,ASOIF,Athletics,Combined events,Combined events,6,0,6,Combined Events,24d,95
+END,2023,ASOIF,Athletics,Jumps,Field,27,1,26,Jumps,24d,95
+END,2023,ASOIF,Athletics,Long distance (3000m or more),Long distance,115,0,115,Long Distance 3000m or greater,24d,95
+END,2023,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,17,0,17,Middle Distance 800-1500m,24d,95
+END,2023,ASOIF,Athletics,Sprint (400m or less),Sprint,75,2,73,Sprint 400m or less,24d,95
+END,2023,ASOIF,Athletics,Throws,Field,42,1,41,Throws,24d,95
+END,2023,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,1,0,1,Long Distance 1000m,24d,95
+END,2023,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,3,0,3,Middle Distance 500m,24d,95
+END,2023,ASOIF,Canoe,Sprint 200m,Sprint 200m,2,0,2,Sprint 200m,24d,95
+END,2023,ASOIF,Cycling,BMX,BMX,9,0,9,BMX; BMX Racing,24d,95
+END,2023,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,12,0,12,Cyclo-Cross,24d,95
+END,2023,ASOIF,Cycling,Mountain bike,Mountain bike,21,0,21,Mountain Bike - Cross Country; Mountain Bike Downhill; Mountain Bike Endurance,24d,95
+END,2023,ASOIF,Cycling,Road,Road,45,2,43,Road,24d,95
+END,2023,ASOIF,Cycling,Track endurance,Track,28,0,28,Track Endurance,24d,95
+END,2023,ASOIF,Cycling,Track sprint,Track,4,0,4,Track Sprint,24d,95
+END,2023,ASOIF,Equestrian,Eventing,Eventing,1,0,1,Eventing,24d,95
+END,2023,ASOIF,Equestrian,Jumping,Jumping,1,0,1,Jumping,24d,95
+END,2023,ASOIF,Football,Football,Football,18,0,18,Football,24d,95
+END,2023,ASOIF,Gymnastics,Artistic,Artistic,7,0,7,Artistic,24d,95
+END,2023,ASOIF,Judo,Judo,Judo,1,0,1,Judo,24d,95
+END,2023,ASOIF,Rowing,Rowing,Rowing,9,0,9,Rowing,24d,95
+END,2023,ASOIF,Rugby,Fifteens,Fifteens,4,0,4,Fifteens,24d,95
+END,2023,ASOIF,Rugby,Sevens,Sevens,3,0,3,Sevens,24d,95
+END,2023,ASOIF,Sailing,Sailing Non-Olympic Class,Sailing Non-Olympic Class,1,0,1,Sailing Non-Olympic Class,24d,95
+END,2023,ASOIF,Table Tennis,Table Tennis,Table Tennis,1,0,1,Table Tennis,24d,95
+END,2023,ASOIF,Taekwondo,Sparring,Sparring,3,3,0,Sparring,24d,95
+END,2023,ASOIF,Tennis,Tennis,Tennis,1,0,1,Tennis,24d,95
+END,2023,ASOIF,Triathlon,Long Distance,Long Distance,2,0,2,Long Distance,24d,95
+END,2023,ASOIF,Triathlon,Triathlon,Triathlon,13,0,13,Triathlon,24d,95
+END,2023,ASOIF,Weightlifting,Weightlifting,Weightlifting,38,6,32,Weightlifting,24d,95
+END,2023,ASOIF,Wrestling,Freestyle,Freestyle,3,0,3,Freestyle,24d,95
+END,2023,ASOIF,Wrestling,Greco-Roman,Greco-Roman,3,0,3,Greco-Roman,24d,95
+END,2023,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,3,0,3,Women's Freestyle,24d,95
+END,2023,ASOIF,Wrestling,Wrestling,Wrestling,1,1,0,Wrestling,24d,95
+END,2024,AIOWF,Biathlon,Biathlon,Biathlon,17,0,17,Biathlon,43,104
+END,2024,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,7,0,7,Bobsleigh,43,104
+END,2024,AIOWF,Skating,Figure Skating,Figure Skating,9,0,9,Figure Skating,43,104
+END,2024,AIOWF,Skating,Short Track,Short Track,29,4,25,Short Track,43,104
+END,2024,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,32,7,25,Speed Skating 1500m or less,43,104
+END,2024,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,6,0,6,Speed Skating greater than 1500m,43,104
+END,2024,AIOWF,Skiing,Alpine,Alpine,7,2,5,Alpine,43,104
+END,2024,AIOWF,Skiing,Cross-Country,Cross-Country,53,0,53,Cross-Country,43,104
+END,2024,AIOWF,Skiing,Snowboard (all subdisciplines),Snowboard (all subdisciplines),2,0,2,Snowboard (all subdisciplines),43,104
+END,2024,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,4,0,4,Artistic Swimming,27,96
+END,2024,ASOIF,Aquatics,Diving,Diving,8,0,8,Diving,27,96
+END,2024,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,9,0,9,Swimming Long Distance 800m or greater,27,96
+END,2024,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,36,0,36,Swimming Middle Distance 200-400m,27,96
+END,2024,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,40,1,39,Swimming Sprint 100m or less,27,96
+END,2024,ASOIF,Aquatics,Water Polo,Water Polo,2,0,2,Water Polo,27,96
+END,2024,ASOIF,Athletics,Combined events,Combined events,20,0,20,Combined Events,27,96
+END,2024,ASOIF,Athletics,Jumps,Field,34,0,34,Jumps,27,96
+END,2024,ASOIF,Athletics,Long distance (3000m or more),Long distance,47,2,45,Long Distance 3000m or greater,27,96
+END,2024,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,43,0,43,Middle Distance 800-1500m,27,96
+END,2024,ASOIF,Athletics,Sprint (400m or less),Sprint,199,2,197,Sprint 400m or less,27,96
+END,2024,ASOIF,Athletics,Throws,Field,49,0,49,Throws,27,96
+END,2024,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,2,0,2,Canoe Slalom,27,96
+END,2024,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,4,0,4,Long Distance 1000m,27,96
+END,2024,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,10,0,10,Middle Distance 500m,27,96
+END,2024,ASOIF,Canoe,Sprint 200m,Sprint 200m,6,0,6,Sprint 200m,27,96
+END,2024,ASOIF,Cycling,BMX,BMX,19,0,19,BMX; BMX Racing,27,96
+END,2024,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,7,0,7,Cyclo-Cross,27,96
+END,2024,ASOIF,Cycling,Mountain bike,Mountain bike,48,0,48,Mountain Bike Endurance,27,96
+END,2024,ASOIF,Cycling,Road,Road,228,88,140,Road,27,96
+END,2024,ASOIF,Cycling,Track endurance,Track,49,7,42,Track Endurance,27,96
+END,2024,ASOIF,Cycling,Track sprint,Track,37,7,30,Track Sprint,27,96
+END,2024,ASOIF,Equestrian,Eventing,Eventing,1,0,1,Eventing,27,96
+END,2024,ASOIF,Equestrian,Jumping,Jumping,2,0,2,Jumping,27,96
+END,2024,ASOIF,Football,Football,Football,42,0,42,Football,27,96
+END,2024,ASOIF,Gymnastics,Artistic,Artistic,17,1,16,Artistic,27,96
+END,2024,ASOIF,Judo,Judo,Judo,15,8,7,Judo,27,96
+END,2024,ASOIF,Rowing,Rowing,Rowing,25,1,24,Rowing,27,96
+END,2024,ASOIF,Rugby,Fifteens,Fifteens,33,0,33,Fifteens,27,96
+END,2024,ASOIF,Rugby,Sevens,Sevens,35,0,35,Sevens,27,96
+END,2024,ASOIF,Sailing,Formula Kite,Formula Kite,1,0,1,Formula Kite,27,96
+END,2024,ASOIF,Sailing,Sailing Non-Olympic Class,Sailing Non-Olympic Class,2,1,1,Sailing Non-Olympic Class,27,96
+END,2024,ASOIF,Table Tennis,Table Tennis,Table Tennis,11,0,11,Table Tennis,27,96
+END,2024,ASOIF,Tennis,Tennis,Tennis,4,1,3,Tennis,27,96
+END,2024,ASOIF,Triathlon,Long Distance,Long Distance,2,0,2,Long Distance,27,96
+END,2024,ASOIF,Triathlon,Triathlon,Triathlon,30,2,28,Triathlon,27,96
+END,2024,ASOIF,Weightlifting,Weightlifting,Weightlifting,136,1,135,Weightlifting,27,96
+END,2024,ASOIF,Wrestling,Freestyle,Freestyle,5,1,4,Freestyle,27,96
+END,2024,ASOIF,Wrestling,Greco-Roman,Greco-Roman,7,0,7,Greco-Roman,27,96
+END,2024,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,8,0,8,Women's Freestyle,27,96
+END,2024,ASOIF,Wrestling,Wrestling,Wrestling,14,12,2,Wrestling,27,96

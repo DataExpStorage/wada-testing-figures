@@ -1,0 +1,138 @@
+module,year,row_type,category,ta,adams_code,ic,ooc,tests,table_no,page
+BSP,2023,ta,ASOIF,World Athletics (AIU),World Athletics - AI,6,633,639,22c,219
+BSP,2023,ta,NADO,US Anti-Doping Agency,USADA,0,47,47,22c,219
+BSP,2023,ta,NADO,German National Anti-Doping Agency,NADA,0,30,30,22c,219
+BSP,2023,ta,NADO,Anti-Doping Agency of Kenya,ADAK,1,26,27,22c,219
+BSP,2023,ta,ASOIF,International Cycling Union (UCI),UCI,8,23,31,22c,219
+BSP,2023,ta,AIOWF,International Biathlon Union,IBU,14,13,27,22c,219
+BSP,2023,ta,NADO,Swiss Sport Integrity,SSI,0,11,11,22c,219
+BSP,2023,ta,NADO,UK Anti-Doping,UKAD,0,9,9,22c,219
+BSP,2023,ta,AIOWF,International Skating Union,ISU,0,6,6,22c,219
+BSP,2023,ta,ASOIF,International Weightlifting Federation,IWF,1,6,7,22c,219
+BSP,2023,ta,NADO,Anti-Doping Sweden,ADSE,0,4,4,22c,219
+BSP,2023,ta,ASOIF,World Aquatics,World Aquatics,0,3,3,22c,219
+BSP,2023,ta,ASOIF,United World Wrestling,UWW,0,2,2,22c,219
+BSP,2023,ta,NADO,Japan Anti-Doping Agency,JADA,16,2,18,22c,219
+BSP,2023,ta,NADO,Finnish Center for Integrity in Sports,FINCIS,0,2,2,22c,219
+BSP,2023,ta,NADO,National Anti-Doping Agency Austria GmbH,NADA Austria,0,2,2,22c,219
+BSP,2023,ta,ASOIF,International Gymnastics Federation,FIG,0,1,1,22c,219
+BSP,2023,ta,NADO,Monaco Anti-Doping Committee,CMA Monaco,0,1,1,22c,219
+BSP,2023,ta,NADO,Russian National Anti-Doping Organization,RUSADA,0,1,1,22c,219
+BSP,2023,ta,AIOWF,International Ski and Snowboard Federation,FIS,6,0,6,22c,219
+BSP,2023,ta,NADO,Hungarian Anti-Doping Agency,HUNADO,1,0,1,22c,219
+BSP,2023,total,OTHER,Totals,,53,822,875,22c,219
+END,2023,ta,ASOIF,World Athletics (AIU),World Athletics - AI,0,225,225,22d,219
+END,2023,ta,NADO,Swiss Sport Integrity,SSI,2,209,211,22d,219
+END,2023,ta,NADO,UK Anti-Doping,UKAD,0,43,43,22d,219
+END,2023,ta,NADO,US Anti-Doping Agency,USADA,0,33,33,22d,219
+END,2023,ta,ASOIF,International Weightlifting Federation,IWF,0,23,23,22d,219
+END,2023,ta,ASOIF,World Aquatics,World Aquatics,0,21,21,22d,219
+END,2023,ta,AIOWF,International Skating Union,ISU,4,14,18,22d,219
+END,2023,ta,NADO,Colombian NADO,COL-NADO,16,1,17,22d,219
+END,2023,ta,ASOIF,International Cycling Union (UCI),UCI,0,8,8,22d,219
+END,2023,ta,ASOIF,World Rowing,FISA,0,7,7,22d,219
+END,2023,ta,ASOIF,International Gymnastics Federation,FIG,0,7,7,22d,219
+END,2023,ta,NADO,Canadian Centre for Ethics in Sport,CCES,0,7,7,22d,219
+END,2023,ta,ASOIF,United World Wrestling,UWW,0,6,6,22d,219
+END,2023,ta,NADO,Anti-Doping Sweden,ADSE,0,6,6,22d,219
+END,2023,ta,NADO,Monaco Anti-Doping Committee,CMA Monaco,0,6,6,22d,219
+END,2023,ta,ASOIF,International Canoe Federation,ICF,0,5,5,22d,219
+END,2023,ta,NADO,Anti-Doping Agency of Kenya,ADAK,0,4,4,22d,219
+END,2023,ta,ASOIF,World Taekwondo,WT,3,0,3,22d,219
+END,2023,ta,ASOIF,World Triathlon,World Triathlon,0,3,3,22d,219
+END,2023,ta,NADO,French Anti-Doping Agency,AFLD-NADO,0,3,3,22d,219
+END,2023,ta,AIOWF,International Biathlon Union,IBU,0,2,2,22d,219
+END,2023,ta,ASOIF,International Table Tennis Federation,ITTF,0,1,1,22d,219
+END,2023,ta,NADO,Sport Integrity Australia,SIA,0,1,1,22d,219
+END,2023,total,OTHER,Totals,,25,636,661,22d,219
+BSP,2024,ta,ASOIF,World Athletics (AIU),World Athletics - AIU,11,595,606,24,219
+BSP,2024,ta,NADO,China Anti-Doping Agency,CHINADA,3,338,341,24,219
+BSP,2024,ta,ASOIF,International Cycling Union (UCI),UCI,97,130,227,24,219
+BSP,2024,ta,NADO,Anti-Doping Agency of Kenya,ADAK,2,135,137,24,219
+BSP,2024,ta,NADO,German National Anti-Doping Agency,NADA,0,125,125,24,219
+BSP,2024,ta,ASOIF,International Tennis Federation,ITF,8,116,124,24,219
+BSP,2024,ta,NADO,Swiss Sport Integrity,SSI,0,122,122,24,219
+BSP,2024,ta,ASOIF,World Aquatics,World Aquatics,10,104,114,24,219
+BSP,2024,ta,NADO,US Anti-Doping Agency,USADA,4,104,108,24,219
+BSP,2024,ta,NADO,Japan Anti-Doping Agency,JADA,0,102,102,24,219
+BSP,2024,ta,NADO,Anti-Doping Sweden,ADSE,0,73,73,24,219
+BSP,2024,ta,NADO,Finnish Center for Integrity in Sports,FINCIS,4,47,51,24,219
+BSP,2024,ta,ASOIF,International Weightlifting Federation,IWF,1,38,39,24,219
+BSP,2024,ta,AIOWF,International Skating Union,ISU,4,34,38,24,219
+BSP,2024,ta,NADO,Anti-Doping Norway,ADNO,0,33,33,24,219
+BSP,2024,ta,NADO,Italian National Anti-Doping Agency,NADO ITALIA,0,32,32,24,219
+BSP,2024,ta,AIOWF,International Biathlon Union,IBU,5,18,23,24,219
+BSP,2024,ta,NADO,UK Anti-Doping,UKAD,0,20,20,24,219
+BSP,2024,ta,NADO,Anti-Doping Denmark,ADD,0,13,13,24,219
+BSP,2024,ta,NADO,Polish Anti-Doping Agency,POLADA,0,8,8,24,219
+BSP,2024,ta,NADO,Russian National Anti-Doping Organization,RUSADA,1,6,7,24,219
+BSP,2024,ta,NADO,Sport Ireland,SI,0,6,6,24,219
+BSP,2024,ta,NADO,Hungarian Anti-Doping Agency,HUNADO,0,6,6,24,219
+BSP,2024,ta,NADO,National Anti-Doping Agency Austria GmbH,NADA Austria,0,6,6,24,219
+BSP,2024,ta,NADO,Indonesia Anti-Doping Organization,IADO,0,4,4,24,219
+BSP,2024,ta,NADO,Sport Integrity Australia,SIA,0,4,4,24,219
+BSP,2024,ta,ASOIF,International Modern Pentathlon Union,UIPM,0,4,4,24,219
+BSP,2024,ta,NADO,Anti-Doping Singapore,ADS,0,3,3,24,219
+BSP,2024,ta,ASOIF,International Gymnastics Federation,FIG,1,2,3,24,219
+BSP,2024,ta,NADO,Monaco Anti-Doping Committee,CMA Monaco,0,3,3,24,219
+BSP,2024,ta,ASOIF,United World Wrestling,UWW,0,2,2,24,219
+BSP,2024,ta,NADO,Doping Authority Netherlands,DAN,0,2,2,24,219
+BSP,2024,ta,NADO,French Anti-Doping Agency,AFLD-NADO,0,2,2,24,219
+BSP,2024,ta,ASOIF,World Triathlon,World Triathlon,1,1,2,24,219
+BSP,2024,ta,NADO,South African Institute for Drug-Free Sport,SAIDS,0,2,2,24,219
+BSP,2024,ta,NADO,Spanish Commission for the Fight Against Doping in Sports,ESP-NADO,2,0,2,24,219
+BSP,2024,ta,ASOIF,World Rowing,FISA,0,1,1,24,219
+BSP,2024,ta,NADO,Canadian Centre for Ethics in Sport,CCES,0,1,1,24,219
+BSP,2024,ta,NADO,Kuwait Anti-Doping Agency,KUW-NADO,0,1,1,24,219
+BSP,2024,ta,ASOIF,International Volleyball Federation,FIVB,0,1,1,24,219
+BSP,2024,ta,NADO,Belarus National Anti-Doping Agency,BNADA,0,1,1,24,219
+BSP,2024,ta,NADO,Portugal Anti-Doping Agency,ADoP,0,1,1,24,219
+BSP,2024,ta,ASOIF,World Skate,WSK,0,1,1,24,219
+BSP,2024,ta,NADO,Lithuanian Anti-Doping Agency,LTU-NADO,0,1,1,24,219
+BSP,2024,ta,NADO,Estonian Center for Integrity in Sports,ESTCIS,0,1,1,24,219
+BSP,2024,ta,NADO,Korea Anti-Doping Agency,KADA,0,1,1,24,219
+BSP,2024,total,OTHER,Totals,,160,2340,2500,24,219
+END,2024,ta,NADO,Swiss Sport Integrity,SSI,0,284,284,25,220
+END,2024,ta,ASOIF,World Athletics (AIU),World Athletics - AIU,3,195,198,25,220
+END,2024,ta,NADO,UK Anti-Doping,UKAD,2,164,166,25,220
+END,2024,ta,ASOIF,International Cycling Union (UCI),UCI,91,75,166,25,220
+END,2024,ta,NADO,US Anti-Doping Agency,USADA,0,84,84,25,220
+END,2024,ta,AIOWF,International Skating Union,ISU,5,61,66,25,220
+END,2024,ta,ASOIF,International Weightlifting Federation,IWF,0,64,64,25,220
+END,2024,ta,NADO,Italian National Anti-Doping Agency,NADO ITALIA,0,54,54,25,220
+END,2024,ta,NADO,Monaco Anti-Doping Committee,CMA Monaco,2,47,49,25,220
+END,2024,ta,NADO,French Anti-Doping Agency,AFLD-NADO,0,41,41,25,220
+END,2024,ta,ASOIF,World Aquatics,World Aquatics,0,39,39,25,220
+END,2024,ta,NADO,Japan Anti-Doping Agency,JADA,38,1,39,25,220
+END,2024,ta,NADO,Canadian Centre for Ethics in Sport,CCES,0,37,37,25,220
+END,2024,ta,NADO,Sport Integrity Australia,SIA,0,23,23,25,220
+END,2024,ta,NADO,Turkish Anti Doping Commission,TADC,0,18,18,25,220
+END,2024,ta,ASOIF,International Canoe Federation,ICF,0,16,16,25,220
+END,2024,ta,NADO,Anti-Doping Sweden,ADSE,0,15,15,25,220
+END,2024,ta,ASOIF,United World Wrestling,UWW,0,14,14,25,220
+END,2024,ta,ASOIF,World Rowing,FISA,0,14,14,25,220
+END,2024,ta,ASOIF,International Gymnastics Federation,FIG,1,13,14,25,220
+END,2024,ta,ASOIF,World Triathlon,World Triathlon,0,12,12,25,220
+END,2024,ta,AIOWF,International Biathlon Union,IBU,0,7,7,25,220
+END,2024,ta,ASOIF,International Table Tennis Federation,ITTF,0,7,7,25,220
+END,2024,ta,NADO,Liechtenstein Olympic Committee,LOC,0,6,6,25,220
+END,2024,ta,NADO,Belarus National Anti-Doping Agency,BNADA,0,4,4,25,220
+END,2024,ta,NADO,Costa Rica NADO,CRC-NADO,0,4,4,25,220
+END,2024,ta,NADO,National Anti-Doping Agency Austria GmbH,NADA Austria,0,4,4,25,220
+END,2024,ta,NADO,Anti-Doping Norway,ADNO,0,4,4,25,220
+END,2024,ta,NADO,Morocco Anti-Doping Agency,AMAD,0,4,4,25,220
+END,2024,ta,NADO,Colombian NADO,COL-NADO,2,2,4,25,220
+END,2024,ta,NADO,Andorra National Anti-Doping Commission,AGAD,0,2,2,25,220
+END,2024,ta,NADO,Doping Authority Netherlands,DAN,0,2,2,25,220
+END,2024,ta,AIOWF,International Ski and Snowboard Federation,FIS,2,0,2,25,220
+END,2024,ta,NADO,China Anti-Doping Agency,CHINADA,0,1,1,25,220
+END,2024,ta,NADO,Finnish Center for Integrity in Sports,FINCIS,0,1,1,25,220
+END,2024,ta,NADO,Qatar Antidoping Commission,QADC,0,1,1,25,220
+END,2024,ta,NADO,Algerian National Anti-Doping Organization,ALG-NADO,0,1,1,25,220
+END,2024,ta,ASOIF,International Tennis Federation,ITF,1,0,1,25,220
+END,2024,ta,NADO,"Anti-Doping Organization of Hong Kong, China",HKG-ADC,0,1,1,25,220
+END,2024,total,OTHER,Totals,,152,1442,1594,25,220
+BSP,2023,other,OTHER,Other testing authorities (not listed),,0,0,0,22c,219
+BSP,2024,other,OTHER,Other testing authorities (not listed),,6,90,96,24,219
+END,2023,other,OTHER,Other testing authorities (not listed),,0,1,1,22d,219
+END,2024,other,OTHER,Other testing authorities (not listed),,5,120,125,25,220

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data downloads</title><meta name="description" content="Joined and derived CSV files, with data dictionaries.">
+<link rel="stylesheet" href="../assets/fonts/fonts.css"><style>
+:root{color-scheme:light dark;--ink:light-dark(#141a2e,#e8ebf5);--mute:light-dark(#5b6478,#a3aac0);--bg:light-dark(#fff,#0a0d18);
+--card:light-dark(#fff,#121728);--line:light-dark(#dde2ee,#262d44);--zone:light-dark(#eef2ff,#141b33);--link:light-dark(#1240e0,#8aa6ff)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif}
+a{color:var(--link)}header.strip{background:#1240e0;color:#fff;padding:28px 0 24px}header.strip a{color:#fff}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.2}
+h1{font-size:30px;margin:6px 0 8px}h2{font-size:22px;margin:34px 0 10px;padding-left:12px;border-left:4px solid #1240e0}
+h3{font-size:17px;margin:22px 0 6px}nav.top{font-size:14px;opacity:.95}nav.top a{margin-right:16px;text-decoration:none}
+nav.top a:hover{text-decoration:underline}.lede{max-width:820px;font-size:16px;opacity:.95;margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);display:block}
+.card .b{padding:14px 16px 16px}.card h3{margin:0 0 6px}.card p{margin:0;color:var(--mute);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0 14px}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute)}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}.zone{background:var(--zone);border-radius:10px;padding:14px 18px;margin:16px 0}
+.note{color:var(--mute);font-size:13.5px}code{font-size:.92em;background:var(--zone);padding:1px 4px;border-radius:4px}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:10px 0}summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;color:var(--mute);font-size:13px}
+.md table{display:block;overflow-x:auto}.md h1{font-size:24px}.md h2{font-size:19px}
+</style></head><body>
+<header class="strip"><div class="wrap"><nav class="top"><a href="../index.html">Dashboards</a><a href="../data/index.html">Data</a><a href="../method/index.html">Method</a><a href="https://dataexpstorage.github.io/wada-reference-library/">WADA reference library</a></nav><h1>Data downloads</h1><p class="lede">Joined and derived CSV files, with data dictionaries.</p></div></header>
+<main class="wrap"><p>Every table of the four report sections that the dashboards use, cleaned and checked against the PDF, one CSV per table type joined across 2013–2024. Each section page lists its files and has the full data dictionary: columns, coverage by year, renamed and merged names, corrections and judgement calls.</p><table><thead><tr><th>Section</th><th class="n">Joined files</th><th class="n">Derived files</th><th>Download all</th></tr></thead><tbody><tr><td><a href="lab/index.html">Laboratory Report</a></td><td class="n">18</td><td class="n">11</td><td><a href="lab.zip">lab.zip</a> (682 KB)</td></tr><tr><td><a href="sport/index.html">Sport Report</a></td><td class="n">10</td><td class="n">0</td><td><a href="sport.zip">sport.zip</a> (1.6 MB)</td></tr><tr><td><a href="ta/index.html">Testing Authority Report</a></td><td class="n">11</td><td class="n">6</td><td><a href="ta.zip">ta.zip</a> (7.1 MB)</td></tr><tr><td><a href="abp/index.html">ABP (Athlete Biological Passport) Report</a></td><td class="n">19</td><td class="n">0</td><td><a href="abp.zip">abp.zip</a> (478 KB)</td></tr></tbody></table><div class="zone"><b>Conventions in every file.</b> <code>year</code> is the report year; <code>table_no</code> and <code>page</code> point to the table and the page of the original PDF. In count columns a printed "-" or a blank cell is 0; in percentage columns it is empty, as is "n/a". In joined files, a column that a year does not have stays empty (not reported), never 0. <b>wide</b> files keep the printed layout; <b>long</b> files have one value per row (<code>matrix</code>, <code>competition</code>, <code>metric</code>, <code>value</code>).</div><p class="note">The figures are WADA's. When you use them, cite the WADA report for the year, and this compilation (data version v03) for the cleaning and joining.</p></main>
+<footer><div class="wrap">Independent, unofficial compilation of the <i>Anti-Doping Testing Figures</i> published by the World Anti-Doping Agency (WADA). Not affiliated with or endorsed by WADA. The authoritative figures are always WADA's own reports on <a href="https://www.wada-ama.org/en/resources/anti-doping-stats/anti-doping-testing-figures-report">wada-ama.org</a>.<br>Compiled data, data dictionaries and dashboards:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; please cite WADA as the source of the figures and this site
+for the compilation. Data version v03 (19 December 2026). Repository: <a href="https://github.com/DataExpStorage/wada-testing-figures">github.com/DataExpStorage/wada-testing-figures</a>.</div></footer>
+</body></html>

@@ -1,0 +1,195 @@
+year,dataset,table_no,page,row_type,lab,lab_city,lab_country,matrix,competition,metric,value
+2013,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,samples,32682
+2013,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,atf,131
+2013,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,aaf,350
+2013,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,samples,114
+2013,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,atf,0
+2013,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,aaf,0
+2013,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,all,total,samples,32796
+2013,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,all,total,pct_aaf,1.1
+2013,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,urine,total,samples,10805
+2013,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,urine,total,atf,8
+2013,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,urine,total,aaf,202
+2013,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,blood,total,samples,1310
+2013,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,blood,total,atf,1
+2013,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,blood,total,aaf,0
+2013,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,all,total,samples,12115
+2013,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,all,total,pct_aaf,1.7
+2013,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,samples,17023
+2013,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,atf,255
+2013,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,aaf,437
+2013,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,samples,431
+2013,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,atf,0
+2013,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,aaf,0
+2013,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,samples,17454
+2013,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,pct_aaf,2.1
+2013,samples_per_lab_not_adams,5,5,total,TOTAL,,,urine,total,samples,60510
+2013,samples_per_lab_not_adams,5,5,total,TOTAL,,,urine,total,atf,394
+2013,samples_per_lab_not_adams,5,5,total,TOTAL,,,urine,total,aaf,989
+2013,samples_per_lab_not_adams,5,5,total,TOTAL,,,blood,total,samples,1855
+2013,samples_per_lab_not_adams,5,5,total,TOTAL,,,blood,total,atf,1
+2013,samples_per_lab_not_adams,5,5,total,TOTAL,,,blood,total,aaf,0
+2013,samples_per_lab_not_adams,5,5,total,TOTAL,,,all,total,samples,62365
+2013,samples_per_lab_not_adams,5,5,lab,"Lausanne, Switzerland",Lausanne,Switzerland,urine,total,samples,280
+2013,samples_per_lab_not_adams,5,5,lab,"Lausanne, Switzerland",Lausanne,Switzerland,urine,total,atf,0
+2013,samples_per_lab_not_adams,5,5,lab,"Lausanne, Switzerland",Lausanne,Switzerland,urine,total,aaf,5
+2013,samples_per_lab_not_adams,5,5,lab,"Lausanne, Switzerland",Lausanne,Switzerland,blood,total,samples,112
+2013,samples_per_lab_not_adams,5,5,lab,"Lausanne, Switzerland",Lausanne,Switzerland,blood,total,atf,0
+2013,samples_per_lab_not_adams,5,5,lab,"Lausanne, Switzerland",Lausanne,Switzerland,blood,total,aaf,0
+2013,samples_per_lab_not_adams,5,5,lab,"Lausanne, Switzerland",Lausanne,Switzerland,all,total,samples,392
+2013,samples_per_lab_not_adams,5,5,lab,"Lausanne, Switzerland",Lausanne,Switzerland,all,total,pct_aaf,1.27
+2014,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,samples,32123
+2014,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,atf,209
+2014,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,aaf,303
+2014,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,samples,615
+2014,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,atf,0
+2014,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,aaf,0
+2014,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,all,total,samples,32738
+2014,samples_per_lab_not_adams,5,5,lab,"Los Angeles, USA",Los Angeles,USA,all,total,pct_aaf,0.9
+2014,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,urine,total,samples,11187
+2014,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,urine,total,atf,0
+2014,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,urine,total,aaf,24
+2014,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,blood,total,samples,1608
+2014,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,blood,total,atf,0
+2014,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,blood,total,aaf,0
+2014,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,all,total,samples,12795
+2014,samples_per_lab_not_adams,5,5,lab,"Montreal, Canada",Montreal,Canada,all,total,pct_aaf,0.2
+2014,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,samples,18870
+2014,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,atf,12
+2014,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,aaf,539
+2014,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,samples,1139
+2014,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,atf,1
+2014,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,aaf,0
+2014,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,samples,20009
+2014,samples_per_lab_not_adams,5,5,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,pct_aaf,2.7
+2014,samples_per_lab_not_adams,5,5,total,TOTAL,,,urine,total,samples,62180
+2014,samples_per_lab_not_adams,5,5,total,TOTAL,,,urine,total,atf,221
+2014,samples_per_lab_not_adams,5,5,total,TOTAL,,,urine,total,aaf,866
+2014,samples_per_lab_not_adams,5,5,total,TOTAL,,,blood,total,samples,3362
+2014,samples_per_lab_not_adams,5,5,total,TOTAL,,,blood,total,atf,1
+2014,samples_per_lab_not_adams,5,5,total,TOTAL,,,blood,total,aaf,0
+2014,samples_per_lab_not_adams,5,5,total,TOTAL,,,all,total,samples,65542
+2015,samples_per_lab_not_adams,5,6,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,samples,29922
+2015,samples_per_lab_not_adams,5,6,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,atf,128
+2015,samples_per_lab_not_adams,5,6,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,aaf,398
+2015,samples_per_lab_not_adams,5,6,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,samples,1520
+2015,samples_per_lab_not_adams,5,6,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,atf,0
+2015,samples_per_lab_not_adams,5,6,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,aaf,0
+2015,samples_per_lab_not_adams,5,6,lab,"Los Angeles, USA",Los Angeles,USA,all,total,samples,31442
+2015,samples_per_lab_not_adams,5,6,lab,"Los Angeles, USA",Los Angeles,USA,all,total,pct_aaf,1.3
+2015,samples_per_lab_not_adams,5,6,lab,"Montreal, Canada",Montreal,Canada,urine,total,samples,14852
+2015,samples_per_lab_not_adams,5,6,lab,"Montreal, Canada",Montreal,Canada,urine,total,atf,66
+2015,samples_per_lab_not_adams,5,6,lab,"Montreal, Canada",Montreal,Canada,urine,total,aaf,1
+2015,samples_per_lab_not_adams,5,6,lab,"Montreal, Canada",Montreal,Canada,blood,total,samples,1627
+2015,samples_per_lab_not_adams,5,6,lab,"Montreal, Canada",Montreal,Canada,blood,total,atf,0
+2015,samples_per_lab_not_adams,5,6,lab,"Montreal, Canada",Montreal,Canada,blood,total,aaf,0
+2015,samples_per_lab_not_adams,5,6,lab,"Montreal, Canada",Montreal,Canada,all,total,samples,16479
+2015,samples_per_lab_not_adams,5,6,lab,"Montreal, Canada",Montreal,Canada,all,total,pct_aaf,0.01
+2015,samples_per_lab_not_adams,5,6,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,samples,23453
+2015,samples_per_lab_not_adams,5,6,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,atf,4
+2015,samples_per_lab_not_adams,5,6,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,aaf,888
+2015,samples_per_lab_not_adams,5,6,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,samples,2583
+2015,samples_per_lab_not_adams,5,6,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,atf,0
+2015,samples_per_lab_not_adams,5,6,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,aaf,0
+2015,samples_per_lab_not_adams,5,6,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,samples,26036
+2015,samples_per_lab_not_adams,5,6,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,pct_aaf,3.4
+2015,samples_per_lab_not_adams,5,6,total,TOTAL,,,urine,total,samples,68227
+2015,samples_per_lab_not_adams,5,6,total,TOTAL,,,urine,total,atf,198
+2015,samples_per_lab_not_adams,5,6,total,TOTAL,,,urine,total,aaf,1287
+2015,samples_per_lab_not_adams,5,6,total,TOTAL,,,blood,total,samples,5730
+2015,samples_per_lab_not_adams,5,6,total,TOTAL,,,blood,total,atf,0
+2015,samples_per_lab_not_adams,5,6,total,TOTAL,,,blood,total,aaf,0
+2015,samples_per_lab_not_adams,5,6,total,TOTAL,,,all,total,samples,73957
+2016,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,samples,24036
+2016,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,atf,27
+2016,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,aaf,1033
+2016,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,samples,2702
+2016,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,atf,0
+2016,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,aaf,0
+2016,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,samples,26738
+2016,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,pct_aaf,3.9
+2016,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,samples,14646
+2016,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,atf,2
+2016,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,aaf,323
+2016,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,samples,1642
+2016,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,atf,0
+2016,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,aaf,0
+2016,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,all,total,samples,16288
+2016,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,all,total,pct_aaf,2.0
+2016,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,samples,26377
+2016,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,atf,8
+2016,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,aaf,434
+2016,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,samples,1648
+2016,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,atf,0
+2016,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,aaf,0
+2016,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,all,total,samples,28025
+2016,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,all,total,pct_aaf,1.5
+2016,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,samples,65059
+2016,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,atf,37
+2016,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,aaf,1790
+2016,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,samples,5992
+2016,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,atf,0
+2016,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,aaf,0
+2016,samples_per_lab_not_adams,2,4,total,TOTAL,,,all,total,samples,71051
+2017,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,samples,24916
+2017,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,atf,0
+2017,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,aaf,1051
+2017,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,samples,2750
+2017,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,atf,0
+2017,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,aaf,0
+2017,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,samples,27666
+2017,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,pct_aaf,3.8
+2017,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,samples,18139
+2017,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,atf,3
+2017,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,aaf,380
+2017,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,samples,2281
+2017,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,atf,0
+2017,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,aaf,0
+2017,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,all,total,samples,20420
+2017,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,all,total,pct_aaf,1.9
+2017,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,samples,27069
+2017,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,atf,23
+2017,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,aaf,416
+2017,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,samples,1663
+2017,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,atf,0
+2017,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,aaf,0
+2017,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,all,total,samples,28732
+2017,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,all,total,pct_aaf,1.4
+2017,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,samples,70124
+2017,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,atf,26
+2017,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,aaf,1847
+2017,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,samples,6694
+2017,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,atf,0
+2017,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,aaf,0
+2017,samples_per_lab_not_adams,2,4,total,TOTAL,,,all,total,samples,76818
+2018,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,samples,28043
+2018,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,atf,0
+2018,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,urine,total,aaf,1263
+2018,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,samples,2754
+2018,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,atf,0
+2018,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,blood,total,aaf,0
+2018,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,samples,30797
+2018,samples_per_lab_not_adams,2,4,lab,"Salt Lake City, USA",Salt Lake City,USA,all,total,pct_aaf,4.1
+2018,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,samples,18649
+2018,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,atf,0
+2018,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,urine,total,aaf,395
+2018,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,samples,2331
+2018,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,atf,0
+2018,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,blood,total,aaf,0
+2018,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,all,total,samples,20980
+2018,samples_per_lab_not_adams,2,4,lab,"Montreal, Canada",Montreal,Canada,all,total,pct_aaf,1.9
+2018,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,samples,27114
+2018,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,atf,12
+2018,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,urine,total,aaf,468
+2018,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,samples,1772
+2018,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,atf,0
+2018,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,blood,total,aaf,0
+2018,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,all,total,samples,28886
+2018,samples_per_lab_not_adams,2,4,lab,"Los Angeles, USA",Los Angeles,USA,all,total,pct_aaf,1.6
+2018,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,samples,73806
+2018,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,atf,12
+2018,samples_per_lab_not_adams,2,4,total,TOTAL,,,urine,total,aaf,2126
+2018,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,samples,6857
+2018,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,atf,0
+2018,samples_per_lab_not_adams,2,4,total,TOTAL,,,blood,total,aaf,0
+2018,samples_per_lab_not_adams,2,4,total,TOTAL,,,all,total,samples,80663

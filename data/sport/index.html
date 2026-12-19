@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data – Sport Report</title><meta name="description" content="Cleaned, proofread and joined tables from WADA&#x27;s Sport Report, 2013–2024.">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css"><style>
+:root{color-scheme:light dark;--ink:light-dark(#141a2e,#e8ebf5);--mute:light-dark(#5b6478,#a3aac0);--bg:light-dark(#fff,#0a0d18);
+--card:light-dark(#fff,#121728);--line:light-dark(#dde2ee,#262d44);--zone:light-dark(#eef2ff,#141b33);--link:light-dark(#1240e0,#8aa6ff)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif}
+a{color:var(--link)}header.strip{background:#1240e0;color:#fff;padding:28px 0 24px}header.strip a{color:#fff}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.2}
+h1{font-size:30px;margin:6px 0 8px}h2{font-size:22px;margin:34px 0 10px;padding-left:12px;border-left:4px solid #1240e0}
+h3{font-size:17px;margin:22px 0 6px}nav.top{font-size:14px;opacity:.95}nav.top a{margin-right:16px;text-decoration:none}
+nav.top a:hover{text-decoration:underline}.lede{max-width:820px;font-size:16px;opacity:.95;margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);display:block}
+.card .b{padding:14px 16px 16px}.card h3{margin:0 0 6px}.card p{margin:0;color:var(--mute);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0 14px}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute)}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}.zone{background:var(--zone);border-radius:10px;padding:14px 18px;margin:16px 0}
+.note{color:var(--mute);font-size:13.5px}code{font-size:.92em;background:var(--zone);padding:1px 4px;border-radius:4px}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:10px 0}summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;color:var(--mute);font-size:13px}
+.md table{display:block;overflow-x:auto}.md h1{font-size:24px}.md h2{font-size:19px}
+</style></head><body>
+<header class="strip"><div class="wrap"><nav class="top"><a href="../../index.html">Dashboards</a><a href="../../data/index.html">Data</a><a href="../../method/index.html">Method</a><a href="https://dataexpstorage.github.io/wada-reference-library/">WADA reference library</a></nav><h1>Data – Sport Report</h1><p class="lede">Cleaned, proofread and joined tables from WADA's Sport Report, 2013–2024.</p></div></header>
+<main class="wrap"><p>All files are UTF-8 CSV with a header row. Download them one by one, or the whole section as <a href="../sport.zip">sport.zip</a> (1.6 MB). Files over 25 MB are offered zipped. <b>joined</b> = the printed tables, cleaned and joined across 2013–2024; <b>derived</b> = figures computed from them (definitions below).</p><table><thead><tr><th>Folder</th><th>File</th><th class="n">Rows</th><th class="n">Size</th></tr></thead><tbody><tr><td>joined</td><td><a href="joined/sport_aaf_by_class_by_sport.csv">sport_aaf_by_class_by_sport.csv</a></td><td class="n">4,714</td><td class="n">157 KB</td></tr><tr><td>joined</td><td><a href="joined/sport_aaf_by_class_long.csv">sport_aaf_by_class_long.csv</a></td><td class="n">12,928</td><td class="n">1.2 MB</td></tr><tr><td>joined</td><td><a href="joined/sport_all_long.csv">sport_all_long.csv</a></td><td class="n">94,421</td><td class="n">14.2 MB</td></tr><tr><td>joined</td><td><a href="joined/sport_discipline_groups_by_year.csv">sport_discipline_groups_by_year.csv</a></td><td class="n">1,720</td><td class="n">140 KB</td></tr><tr><td>joined</td><td><a href="joined/sport_samples_long.csv">sport_samples_long.csv</a></td><td class="n">26,254</td><td class="n">3.3 MB</td></tr><tr><td>joined</td><td><a href="joined/sport_samples_wide.csv">sport_samples_wide.csv</a></td><td class="n">2,266</td><td class="n">299 KB</td></tr><tr><td>joined</td><td><a href="joined/sport_tests_by_year.csv">sport_tests_by_year.csv</a></td><td class="n">4,979</td><td class="n">346 KB</td></tr><tr><td>joined</td><td><a href="joined/sport_tests_long.csv">sport_tests_long.csv</a></td><td class="n">68,167</td><td class="n">10.8 MB</td></tr><tr><td>joined</td><td><a href="joined/sport_tests_wide.csv">sport_tests_wide.csv</a></td><td class="n">18,040</td><td class="n">2.8 MB</td></tr><tr><td>joined</td><td><a href="joined/sport_totals_by_year.csv">sport_totals_by_year.csv</a></td><td class="n">426</td><td class="n">33 KB</td></tr></tbody></table><h2>Data dictionary</h2><p class="note">Also as <a href="joined/data_dictionary.md">Markdown</a>.</p><div class="md"><h1>WADA Testing Figures – Sport Report (ASOIF and AIOWF/WOF sports): data dictionary</h1>
+<p>Source: WADA <em>Anti-Doping Testing Figures</em> annual reports 2013–2024, Sport Report section. <strong>Scope: only the tables for ASOIF (summer Olympic) and AIOWF/WOF (winter
+Olympic) sports.</strong> The other sport groups in the Sport Report (ARISF, AIMS, Paralympic, other, military,
+university) are not extracted. </p>
+<h2>Conventions (all files)</h2>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>year</code></td>
+<td>Report year.</td>
+</tr>
+<tr>
+<td><code>group</code></td>
+<td><code>ASOIF</code> (summer) or <code>AIOWF</code> (winter; called WOF in 2024). 2013 has one combined "Olympic Sport/Disciplines" table per test: each 2013 sport is assigned to its group by federation.</td>
+</tr>
+<tr>
+<td><code>table_no</code>, <code>page</code></td>
+<td>Table number in that year's Sport Report and page in the <strong>original</strong> PDF. Lettered tables (2021+) keep their letter (<code>35a</code>).</td>
+</tr>
+<tr>
+<td><code>row_type</code></td>
+<td><code>discipline</code> = one printed discipline row; <code>sport</code> = WADA's printed per-sport cells (Total Samples, Total AAFs, % AAF); <code>total</code> = the printed Totals row. <strong>Sum <code>discipline</code> rows</strong>; the other two are kept for checking.</td>
+</tr>
+<tr>
+<td>Counts</td>
+<td>A printed <code>-</code> or a blank cell means <strong>0</strong>.</td>
+</tr>
+<tr>
+<td>Percentages</td>
+<td>Numbers in percent units (<code>0.7</code> = 0.7 %). A printed <code>-</code>, blank or <code>n/a</code> means <strong>empty</strong>. WADA sometimes truncates rather than rounds.</td>
+</tr>
+<tr>
+<td>Empty cell in a joined file</td>
+<td>The column <strong>did not exist that year</strong> (e.g. DBS before 2021, Total AAFs per sport in the 2013 Total Samples table). Not the same as 0.</td>
+</tr>
+<tr>
+<td><code>sport</code> / <code>sport_std</code></td>
+<td><code>sport</code> is the printed label; <code>sport_std</code> the standardised sport. Where an override corrects a shifted label (see below), only <code>sport_std</code> changes.</td>
+</tr>
+<tr>
+<td><code>discipline</code> / <code>discipline_std</code></td>
+<td>Printed label (footnote marks removed) and standardised spelling. <code>-</code> = sport printed without disciplines. A discipline named like the sport (e.g. "Athletics") means <strong>not specified</strong> in ADAMS.</td>
+</tr>
+<tr>
+<td><code>retired_discipline</code></td>
+<td><code>yes</code> where WADA marks the discipline "(R)" or "*": discontinued in ADAMS at the request of the IF.</td>
+</tr>
+<tr>
+<td><code>discipline_group</code>, <code>discipline_family</code></td>
+<td>Harmonised groups for <strong>Athletics and Cycling</strong>, because the printed disciplines change over the years. Empty for other sports (use <code>discipline_std</code>).</td>
+</tr>
+<tr>
+<td><code>matrix</code></td>
+<td><code>urine</code>, <code>blood</code>, <code>dbs</code> (dried blood spots, 2021+); test tables also <code>all</code> where a table mixes them.</td>
+</tr>
+<tr>
+<td><code>competition</code></td>
+<td><code>ic</code> (in-competition), <code>ooc</code> (out-of-competition), <code>total</code>.</td>
+</tr>
+<tr>
+<td><code>metric</code></td>
+<td><code>samples</code>, <code>atf</code>, <code>aaf</code>, <code>inconclusive</code> (GC/C/IRMS 2016–17), <code>pct_aaf</code>.</td>
+</tr>
+<tr>
+<td><code>derived</code></td>
+<td>Sub Total was printed <code>-</code> (single-discipline sports) or blank, and was filled with the sum of the sample columns.</td>
+</tr>
+<tr>
+<td><code>corrected</code></td>
+<td><code>yes</code> where a manual correction (listed on the Method page) was applied.</td>
+</tr>
+</tbody>
+</table>
+<h2>Files (<code>data/sport/joined/</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Grain</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sport_samples_wide.csv</code> / <code>_long</code></td>
+<td>year × group × sport × discipline</td>
+<td>Total Samples tables: samples, ATF, AAF by urine/blood/DBS × IC/OOC, Sub Total; sport and Totals rows in the wide file.</td>
+</tr>
+<tr>
+<td><code>sport_tests_wide.csv</code> / <code>_long</code></td>
+<td>year × test × (target) × matrix × sport × discipline</td>
+<td>Special analyses: tests and AAFs by IC/OOC (plus inconclusive/ATF for GC/C/IRMS 2016–17). <code>target</code> names the substance of the GC/C/IRMS "other targets" sub-tables (19-norandrosterone, boldenone, formestane, prednisone/prednisolone).</td>
+</tr>
+<tr>
+<td><code>sport_all_long.csv</code></td>
+<td>one value per row</td>
+<td>Both long files stacked, <code>dataset</code> names the source.</td>
+</tr>
+<tr>
+<td><code>sport_totals_by_year.csv</code></td>
+<td>year × group × sport</td>
+<td>Summary summed from discipline rows: samples, urine/blood/DBS and IC/OOC samples, AAF (IC/OOC), ATF, % AAF, % OOC, % blood (incl. DBS), special analyses (all test tables summed), number of disciplines.</td>
+</tr>
+<tr>
+<td><code>sport_discipline_groups_by_year.csv</code></td>
+<td>year × group × sport × discipline group</td>
+<td>The same measures per harmonised discipline group (Athletics, Cycling) or per discipline (other sports); <code>printed_disciplines</code> lists the labels behind each group.</td>
+</tr>
+<tr>
+<td><code>sport_tests_by_year.csv</code></td>
+<td>year × group × sport × test × target × matrix</td>
+<td>Tests, IC/OOC tests and AAFs per sport and test.</td>
+</tr>
+</tbody>
+</table>
+<h3>Samples in the summary files</h3>
+<p>Per-sport and per-group samples are the <strong>sum of the printed sample columns</strong> of each discipline row; the
+printed Sub Total is used only where a row prints no sample columns. Where the two disagree, WADA's own
+per-sport and Totals cells follow the columns (2021 AIOWF Skating, 2022 insulins blood, 2017 ESA AIOWF urine).
+With this rule the ASOIF + AIOWF sums reproduce the printed Totals rows in every year.</p>
+<h3>Special analyses per year</h3>
+<table>
+<thead>
+<tr>
+<th>Test (<code>test</code>)</th>
+<th>Years</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GC/C/IRMS all targets (<code>test_irms_all</code>)</td>
+<td>2013–2017</td>
+</tr>
+<tr>
+<td>GC/C/IRMS 19-norandrosterone, boldenone</td>
+<td>2016–2017</td>
+</tr>
+<tr>
+<td>GC/C/IRMS steroid profile markers / other targets</td>
+<td>2018–2024</td>
+</tr>
+<tr>
+<td>ESA/ERA urine</td>
+<td>2013–2024; blood 2014–2024</td>
+</tr>
+<tr>
+<td>hGH isoforms</td>
+<td>2013–2024; hGH biomarkers 2015–2024</td>
+</tr>
+<tr>
+<td>HBOC, HBT</td>
+<td>2013–2024</td>
+</tr>
+<tr>
+<td>GHRF (GHRH), GHRF (GHS/GHRP), GnRH, Insulins, IGF-I</td>
+<td>2015–2024</td>
+</tr>
+<tr>
+<td>DBS, steroid esters (blood)</td>
+<td>2021–2024</td>
+</tr>
+<tr>
+<td>Blood steroidal markers, endocrine profile</td>
+<td>2023–2024</td>
+</tr>
+</tbody>
+</table>
+<p>"Special analyses" in the summaries is the sum of all these tables, so it grows partly because WADA added
+tables, not only because testing increased.</p>
+<h2>Judgement calls</h2>
+<ul>
+<li><strong>2013</strong> has combined Olympic tables, split into ASOIF/AIOWF by federation. Athletics and Cycling are not affected.</li>
+<li><strong>Athletics disciplines</strong> were printed as Track / Field / Road / Walking … in 2013–2014 and as Sprint 400m or less,
+  Middle Distance 800–1500m, Long Distance 3000m or greater, Jumps, Throws … from 2015. The "(not split)" groups and
+  "Not specified" (discipline printed as "Athletics": 20,670 of 24,942 samples in 2013, 54 in 2024) keep this
+  change visible instead of guessing a split.
+  Athletics families (<code>discipline_family</code>): Sprint, Middle distance and Long distance are separate families from 2015,
+  when WADA first prints them; "Track (not split)" (incl. Indoor athletics) holds the unsplit track rows, mainly
+  2013–2015. Long distance also includes the road groups (Marathon and road running, Race walk). Field (Jumps,
+  Throws, Field not split), Combined events, Off-road running and Not specified complete the set. The dashboard's
+  family chart shows six families in colour and merges the rest with Not specified into "Other and not specified".</li>
+<li><strong>Dashboard reference line.</strong> "All Olympic sports excl. Football" is the sum of every ASOIF and AIOWF sport except
+  Football in <code>sport_totals_by_year.csv</code> (and, for special analyses, in <code>sport_tests_by_year.csv</code>); Football's large
+  volume and low AAF rate would otherwise dominate the average. Football remains a sport in all files.</li>
+<li><strong>Shifted sport labels (16 overrides).</strong> On a few pages WADA printed the Sport column out of step with the
+  Discipline column (e.g. 2023 Table 33: Curling / Ice Hockey / Luge printed under Ice Hockey / Luge / Skating;
+  2024 Table 17: Cycling Road printed inside the Canoe block). The discipline is the more specific label, so
+  <code>sport_std</code> follows it; each case and its evidence is listed on the Method page. The printed
+  per-sport cells are left as printed. One ambiguous case (2018 Table 28, "Curling / Skeleton") stays under Curling.</li>
+<li><strong>Source inconsistencies kept as printed</strong> (89, listed on the Method page): mostly Sub Totals or Totals
+  rows that differ from their own rows by 1–20; 2022 insulins blood prints IC = OOC = Sub Total (its IC/OOC split is
+  unreliable); 2021 HBT and 2017 ESA AIOWF Sub Totals that do not match IC + OOC.</li>
+<li><strong>Executive Summary check.</strong> ASOIF + AIOWF Totals equal the Executive Summary "Olympic Sports" samples in 2013,
+  2015–2017, 2019 and 2021–2023, and AAFs in eight years (2014, 2016–2022); the remaining gaps are 1–16 samples or 1–2 AAFs between
+  WADA publications (2014, 2018, 2020, 2024 samples; 2013, 2015, 2023, 2024 AAFs).</li>
+<li><strong>Boxing</strong> appears in the ASOIF tables only as "AIBA Pro Boxing" (5 samples) from 2023 and not at all in 2024,
+  after the IOC withdrew recognition of the IBA. <strong>Sport Climbing, Surfing, Roller Sports</strong> enter the ASOIF tables in 2023.</li>
+<li>Dropped rows: empty rows labelled 'Sports' (2017 T22, a repeated header) and 'None' (2021 T24).</li>
+</ul>
+<p><strong>ABP modules.</strong> The blood steroidal markers and endocrine profile test tables (2023–2024) stay in these files as printed, but the dashboard leaves them out of its special analyses: they are shown on the ABP dashboard as the BSP and END modules (see <code>data/abp/joined/data_dictionary.md</code>).</p>
+<p><strong>Dashboard measures.</strong> Since 2026-12-19 the dashboard has four sections (Summary statistics, Special analyses for all sports, Sport profile, Raw data). Its year-by-year tables show "urine special tests": special analysis tests on urine samples from <code>sport_tests_by_year.csv</code> (matrix <code>urine</code>), summed over the methods but excluding GnRH, and "per 100 urine" relates them to the urine samples of <code>sport_totals_by_year.csv</code>. Blood and DBS tests are left out because those samples are collected only for special analyses. The column <code>specialised_tests</code> keeps its original name.</p>
+<p><strong>AAFs per drug class by sport</strong></p>
+<ul>
+<li><strong>Source:</strong> the Sport Report tables "Total AAFs per Drug Class as Reported in ASOIF / AIOWF (WOF) Sports", 2014–2024. 2013 prints none.</li>
+<li><strong>Values</strong> are findings (occurrences), not samples: a sample with two substances counts twice. Class codes are kept as printed: S1 until 2021, S1.1/S1.2 from 2022; P1 alcohol + P2 beta-blockers until 2017, P1 beta-blockers from 2018.</li>
+<li><strong>Files:</strong></li>
+<li><code>sport_aaf_by_class_long.csv</code>: year × group × sport × discipline × class (with <code>discipline_group</code> / <code>discipline_family</code> as in the samples tables);</li>
+<li><code>sport_aaf_by_class_by_sport.csv</code>: year × sport × class, with the sport's AAF samples from the Total Samples tables.</li>
+<li><strong>Proofreading:</strong> 0 unexplained errors (see the Method page).</li>
+<li><strong>Corrections and judgement calls:</strong></li>
+<li>2017 Table 112 prints the Ice Hockey and Luge rows with swapped labels: 1 finding for "Ice Hockey" against 29 AAF samples, 34 for "Luge" against 2. The labels were swapped back by a correction listed on the Method page.</li>
+<li>On the 2022–2024 continuation pages, WADA prints "S1." over the S1.1 column; it is read as S1.1.</li>
+<li>Single-discipline sports print the Sub total as "-"; it is filled with the class sum.</li>
+<li><strong>Source inconsistencies, kept as printed and listed on the Method page:</strong></li>
+<li>2014 Weightlifting Subtotal 223 against class cells 221;</li>
+<li>2018 AIOWF Sub total column;</li>
+<li>2022 AIOWF TOTAL row missing S1.2;</li>
+<li>fewer findings than AAF samples: 2016 Shooting, 2017 Luge, 2018 Ice Hockey.</li>
+</ul></div></main>
+<footer><div class="wrap">Independent, unofficial compilation of the <i>Anti-Doping Testing Figures</i> published by the World Anti-Doping Agency (WADA). Not affiliated with or endorsed by WADA. The authoritative figures are always WADA's own reports on <a href="https://www.wada-ama.org/en/resources/anti-doping-stats/anti-doping-testing-figures-report">wada-ama.org</a>.<br>Compiled data, data dictionaries and dashboards:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; please cite WADA as the source of the figures and this site
+for the compilation. Data version v03 (19 December 2026). Repository: <a href="https://github.com/DataExpStorage/wada-testing-figures">github.com/DataExpStorage/wada-testing-figures</a>.</div></footer>
+</body></html>

@@ -1,0 +1,77 @@
+year,family,test_aaf,test_aaf_ic,test_aaf_ooc,substance_occurrences,substances
+2014,GC/C/IRMS,147,102,45,72,GC/C/IRMS
+2014,"ERA (EPO, dEPO, CERA)",66,52,14,67,darbepoetin (dEPO); erythropoietin (EPO); methoxy polyethylene glycol-epoetin beta (CERA)
+2014,hGH,1,0,1,1,human growth hormone (hGH)
+2014,GHRF (GHS / GHRP / GHRH),,,,6,GH-Releasing Peptides (GHRPs)
+2014,Insulins,,,,5,insulins
+2014,HBT (transfusion),0,0,0,0,
+2015,GC/C/IRMS,176,111,65,177,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS)
+2015,"ERA (EPO, dEPO, CERA)",46,27,19,46,darbepoetin (dEPO); erythropoietin (EPO)
+2015,hGH,4,1,3,4,human growth hormone (hGH)
+2015,GHRF (GHS / GHRP / GHRH),14,6,8,15,GHRP-2 (pralmorelin); GHRP-6; ibutamoren; ipamorelin
+2015,GnRH,0,0,0,0,
+2015,Insulins,1,0,1,1,insulin (aspart)
+2015,HBT (transfusion),0,0,0,0,
+2016,GC/C/IRMS,217,158,59,209,GC/C/IRMS; boldenone (IRMS); formestane (IRMS); nandrolone (IRMS)
+2016,"ERA (EPO, dEPO, CERA)",67,45,22,68,darbepoetin (dEPO); erythropoietin (EPO); methoxy polyethylene glycol-epoetin beta (CERA)
+2016,hGH,6,1,5,6,human growth hormone (hGH)
+2016,GHRF (GHS / GHRP / GHRH),15,1,14,16,GHRP-2 (pralmorelin); GHRP-6; hexarelin; ibutamoren; ipamorelin
+2016,GnRH,0,0,0,0,
+2016,Insulins,1,0,1,1,insulin (detemir)
+2016,HBT (transfusion),0,0,0,0,
+2017,GC/C/IRMS,218,164,54,210,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS); prednisolone (IRMS)
+2017,"ERA (EPO, dEPO, CERA)",85,44,41,85,darbepoetin (dEPO); erythropoietin (EPO); methoxy polyethylene glycol-epoetin beta (CERA)
+2017,hGH,0,0,0,0,
+2017,GHRF (GHS / GHRP / GHRH),19,7,12,20,GHRP-2 (pralmorelin); GHRP-6; ibutamoren; ipamorelin
+2017,GnRH,0,0,0,0,
+2017,Insulins,2,1,1,2,insulin (aspart); insulin (glulisine)
+2017,HBT (transfusion),0,0,0,0,
+2018,GC/C/IRMS,246,154,92,238,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS); prednisolone (IRMS)
+2018,"ERA (EPO, dEPO, CERA)",77,50,27,78,darbepoetin (dEPO); erythropoietin (EPO); methoxy polyethylene glycol-epoetin beta (CERA)
+2018,hGH,2,0,2,2,human growth hormone (hGH)
+2018,GHRF (GHS / GHRP / GHRH),21,9,12,23,GHRP-2 (pralmorelin); GHRP-6; ibutamoren; ipamorelin
+2018,GnRH,0,0,0,0,
+2018,Insulins,1,1,0,1,insulin (aspart)
+2018,HBT (transfusion),3,3,0,3,homologous blood transfusion
+2019,GC/C/IRMS,206,153,53,207,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS); prasterone (IRMS); prednisolone (IRMS)
+2019,"ERA (EPO, dEPO, CERA)",92,58,34,92,darbepoetin (dEPO); erythropoietin (EPO); methoxy polyethylene glycol-epoetin beta (CERA)
+2019,hGH,6,1,5,6,human growth hormone (hGH)
+2019,GHRF (GHS / GHRP / GHRH),26,17,9,26,GHRP-6; ibutamoren; ipamorelin
+2019,GnRH,0,0,0,0,
+2019,Insulins,3,1,2,3,insulin (aspart)
+2019,HBT (transfusion),2,1,1,2,homologous blood transfusion
+2020,GC/C/IRMS,68,43,25,69,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS)
+2020,"ERA (EPO, dEPO, CERA)",32,17,15,32,darbepoetin (dEPO); erythropoietin (EPO)
+2020,hGH,1,0,1,1,human growth hormone (hGH)
+2020,GHRF (GHS / GHRP / GHRH),13,7,6,13,GHRP-2 (pralmorelin); GHRP-6; ibutamoren; ipamorelin
+2020,GnRH,0,0,0,0,
+2020,Insulins,0,0,0,0,
+2020,HBT (transfusion),0,0,0,0,homologous blood transfusion
+2021,GC/C/IRMS,121,83,38,116,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS)
+2021,"ERA (EPO, dEPO, CERA)",66,35,31,69,darbepoetin (dEPO); erythropoietin (EPO)
+2021,hGH,7,0,7,7,human growth hormone (hGH)
+2021,GHRF (GHS / GHRP / GHRH),7,3,4,11,GHRP-2 (pralmorelin); ibutamoren; ipamorelin
+2021,GnRH,0,0,0,0,
+2021,Insulins,3,2,1,3,insulin
+2021,HBT (transfusion),4,1,3,4,homologous blood transfusion
+2022,GC/C/IRMS,152,91,61,152,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS)
+2022,"ERA (EPO, dEPO, CERA)",73,47,26,74,darbepoetin (dEPO); erythropoietin (EPO); methoxy polyethylene glycol-epoetin beta (CERA)
+2022,hGH,5,1,4,5,human growth hormone (hGH)
+2022,GHRF (GHS / GHRP / GHRH),14,7,7,18,GHRP-2 (pralmorelin); GHRP-6; capromorelin; ibutamoren; ipamorelin
+2022,GnRH,0,0,0,1,leuprorelin
+2022,Insulins,0,0,0,0,
+2022,HBT (transfusion),0,0,0,0,homologous blood transfusion
+2023,GC/C/IRMS,201,131,70,198,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS)
+2023,"ERA (EPO, dEPO, CERA)",117,68,49,122,darbepoetin (dEPO); erythropoietin (EPO); methoxy polyethylene glycol-epoetin beta (CERA)
+2023,hGH,1,0,1,1,human growth hormone (hGH)
+2023,GHRF (GHS / GHRP / GHRH),16,8,8,22,GHRP-2 (pralmorelin); capromorelin; ibutamoren; ipamorelin
+2023,GnRH,0,0,0,0,
+2023,Insulins,1,0,1,1,insulin (lispro)
+2023,HBT (transfusion),0,0,0,0,homologous blood transfusion
+2024,GC/C/IRMS,210,134,76,211,GC/C/IRMS; boldenone (IRMS); nandrolone (IRMS)
+2024,"ERA (EPO, dEPO, CERA)",149,77,72,156,darbepoetin (dEPO); erythropoietin (EPO); methoxy polyethylene glycol-epoetin beta (CERA)
+2024,hGH,4,1,3,4,human growth hormone (hGH)
+2024,GHRF (GHS / GHRP / GHRH),15,10,5,18,GHRP-2 (pralmorelin); GHRP-6; ibutamoren; ipamorelin
+2024,GnRH,0,0,0,0,
+2024,Insulins,2,2,0,2,insulin (aspart)
+2024,HBT (transfusion),0,0,0,0,homologous blood transfusion

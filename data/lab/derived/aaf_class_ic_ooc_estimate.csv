@@ -1,0 +1,137 @@
+year,class_code,class_name,group,findings,est_ic,est_ooc
+2014,M1,Enhancement of Oxygen Transfer,at all times,0,0.0,0.0
+2014,M2,Chemical and Physical Manipulation,at all times,3,1.999,1.001
+2014,P,Beta-Blockers,in competition only,25,25.0,0.0
+2014,S1,Anabolic Agents,at all times,1479,1006.872,472.128
+2014,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,91,67.926,23.074
+2014,S3,Beta-2 Agonists,at all times,122,82.718,39.282
+2014,S4,Hormone and Metabolic Modulators,at all times,145,102.35,42.65
+2014,S5,Diuretics and Other Masking Agents,at all times,389,285.027,103.973
+2014,S6,Stimulants,in competition only,474,474.0,0.0
+2014,S7,Narcotics,in competition only,26,26.0,0.0
+2014,S8,Cannabinoids,in competition only,73,73.0,0.0
+2014,S9,Glucocorticosteroids,in competition only,252,252.0,0.0
+2015,M1,Enhancement of Oxygen Transfer,at all times,0,0.0,0.0
+2015,M2,Chemical and Physical Manipulation,at all times,1,0.924,0.076
+2015,P,Beta-Blockers,in competition only,19,19.0,0.0
+2015,S1,Anabolic Agents,at all times,1728,1206.811,521.189
+2015,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,98,64.692,33.308
+2015,S3,Beta-2 Agonists,at all times,115,77.746,37.254
+2015,S4,Hormone and Metabolic Modulators,at all times,152,105.807,46.193
+2015,S5,Diuretics and Other Masking Agents,at all times,428,305.071,122.929
+2015,S6,Stimulants,in competition only,528,528.0,0.0
+2015,S7,Narcotics,in competition only,21,21.0,0.0
+2015,S8,Cannabinoids,in competition only,127,127.0,0.0
+2015,S9,Glucocorticosteroids,in competition only,215,215.0,0.0
+2016,M1,Enhancement of Oxygen Transfer,at all times,0,0.0,0.0
+2016,M2,Chemical and Physical Manipulation,at all times,4,3.298,0.702
+2016,P,Beta-Blockers,in competition only,14,14.0,0.0
+2016,S1,Anabolic Agents,at all times,1804,1288.166,515.834
+2016,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,109,77.491,31.509
+2016,S3,Beta-2 Agonists,at all times,172,102.456,69.544
+2016,S4,Hormone and Metabolic Modulators,at all times,721,456.412,264.588
+2016,S5,Diuretics and Other Masking Agents,at all times,499,355.99,143.01
+2016,S6,Stimulants,in competition only,568,568.0,0.0
+2016,S7,Narcotics,in competition only,49,49.0,0.0
+2016,S8,Cannabinoids,in competition only,110,110.0,0.0
+2016,S9,Glucocorticosteroids,in competition only,184,184.0,0.0
+2017,M1,Enhancement of Oxygen Transfer,at all times,0,0.0,0.0
+2017,M2,Chemical and Physical Manipulation,at all times,1,0.75,0.25
+2017,P,Beta-Blockers,in competition only,12,12.0,0.0
+2017,S1,Anabolic Agents,at all times,1813,1397.508,415.492
+2017,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,130,93.901,36.099
+2017,S3,Beta-2 Agonists,at all times,157,104.999,52.001
+2017,S4,Hormone and Metabolic Modulators,at all times,321,244.422,76.578
+2017,S5,Diuretics and Other Masking Agents,at all times,614,472.669,141.331
+2017,S6,Stimulants,in competition only,577,577.0,0.0
+2017,S7,Narcotics,in competition only,73,73.0,0.0
+2017,S8,Cannabinoids,in competition only,154,154.0,0.0
+2017,S9,Glucocorticosteroids,in competition only,224,224.0,0.0
+2018,M1,Enhancement of Oxygen Transfer,at all times,3,2.232,0.768
+2018,M2,Chemical and Physical Manipulation,at all times,1,0.73,0.27
+2018,P,Beta-Blockers,in competition only,18,18.0,0.0
+2018,S1,Anabolic Agents,at all times,1823,1282.052,540.948
+2018,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,115,83.176,31.824
+2018,S3,Beta-2 Agonists,at all times,164,113.764,50.236
+2018,S4,Hormone and Metabolic Modulators,at all times,350,249.2,100.8
+2018,S5,Diuretics and Other Masking Agents,at all times,589,408.507,180.493
+2018,S6,Stimulants,in competition only,605,605.0,0.0
+2018,S7,Narcotics,in competition only,24,24.0,0.0
+2018,S8,Cannabinoids,in competition only,141,141.0,0.0
+2018,S9,Glucocorticosteroids,in competition only,284,284.0,0.0
+2019,M1,Enhancement of Oxygen Transfer,at all times,2,1.356,0.644
+2019,M2,Chemical and Physical Manipulation,at all times,2,1.128,0.872
+2019,P,Beta-Blockers,in competition only,20,20.0,0.0
+2019,S1,Anabolic Agents,at all times,1825,1251.797,573.203
+2019,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,138,93.427,44.573
+2019,S3,Beta-2 Agonists,at all times,153,101.735,51.265
+2019,S4,Hormone and Metabolic Modulators,at all times,362,244.838,117.162
+2019,S5,Diuretics and Other Masking Agents,at all times,677,463.022,213.978
+2019,S6,Stimulants,in competition only,611,611.0,0.0
+2019,S7,Narcotics,in competition only,30,30.0,0.0
+2019,S8,Cannabinoids,in competition only,130,130.0,0.0
+2019,S9,Glucocorticosteroids,in competition only,230,230.0,0.0
+2020,M1,Enhancement of Oxygen Transfer,at all times,0,0.0,0.0
+2020,M2,Chemical and Physical Manipulation,at all times,0,0.0,0.0
+2020,P,Beta-Blockers,in competition only,14,14.0,0.0
+2020,S1,Anabolic Agents,at all times,704,432.9,271.1
+2020,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,48,28.514,19.486
+2020,S3,Beta-2 Agonists,at all times,67,34.09,32.91
+2020,S4,Hormone and Metabolic Modulators,at all times,127,76.319,50.681
+2020,S5,Diuretics and Other Masking Agents,at all times,213,130.554,82.446
+2020,S6,Stimulants,in competition only,225,225.0,0.0
+2020,S7,Narcotics,in competition only,4,4.0,0.0
+2020,S8,Cannabinoids,in competition only,42,42.0,0.0
+2020,S9,Glucocorticosteroids,in competition only,69,69.0,0.0
+2021,M1,Enhancement of Oxygen Transfer,at all times,4,2.227,1.773
+2021,M2,Chemical and Physical Manipulation,at all times,0,0.0,0.0
+2021,M3,Gene and Cell Doping,at all times,0,0.0,0.0
+2021,P,Beta-Blockers,in competition only,9,9.0,0.0
+2021,S1,Anabolic Agents,at all times,875,559.264,315.736
+2021,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,98,58.727,39.273
+2021,S3,Beta-2 Agonists,at all times,68,42.754,25.246
+2021,S4,Hormone and Metabolic Modulators,at all times,247,161.271,85.729
+2021,S5,Diuretics and Other Masking Agents,at all times,310,189.707,120.293
+2021,S6,Stimulants,in competition only,348,348.0,0.0
+2021,S7,Narcotics,in competition only,22,22.0,0.0
+2021,S8,Cannabinoids,in competition only,92,92.0,0.0
+2021,S9,Glucocorticoids,in competition only,124,124.0,0.0
+2022,M1,Enhancement of Oxygen Transfer,at all times,0,0.0,0.0
+2022,M2,Chemical and Physical Manipulation,at all times,3,1.665,1.335
+2022,M3,Gene and Cell Doping,at all times,0,0.0,0.0
+2022,P,Beta-Blockers,in competition only,14,14.0,0.0
+2022,S1,Anabolic Agents,at all times,1124,738.765,385.235
+2022,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,113,74.595,38.405
+2022,S3,Beta-2 Agonists,at all times,67,42.661,24.339
+2022,S4,Hormone and Metabolic Modulators,at all times,288,182.793,105.207
+2022,S5,Diuretics and Other Masking Agents,at all times,419,269.038,149.962
+2022,S6,Stimulants,in competition only,412,412.0,0.0
+2022,S7,Narcotics,in competition only,33,33.0,0.0
+2022,S8,Cannabinoids,in competition only,134,134.0,0.0
+2022,S9,Glucocorticoids,in competition only,73,73.0,0.0
+2023,M1,Enhancement of Oxygen Transfer,at all times,0,0.0,0.0
+2023,M2,Chemical and Physical Manipulation,at all times,0,0.0,0.0
+2023,M3,Gene and Cell Doping,at all times,0,0.0,0.0
+2023,P,Beta-Blockers,in competition only,20,20.0,0.0
+2023,S1,Anabolic Agents,at all times,1372,936.833,435.167
+2023,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,169,112.961,56.039
+2023,S3,Beta-2 Agonists,at all times,62,42.12,19.88
+2023,S4,Hormone and Metabolic Modulators,at all times,323,228.058,94.942
+2023,S5,Diuretics and Other Masking Agents,at all times,533,361.777,171.223
+2023,S6,Stimulants,in competition only,464,464.0,0.0
+2023,S7,Narcotics,in competition only,40,40.0,0.0
+2023,S8,Cannabinoids,in competition only,136,136.0,0.0
+2023,S9,Glucocorticoids,in competition only,147,147.0,0.0
+2024,M1,Enhancement of Oxygen Transfer,at all times,0,0.0,0.0
+2024,M2,Chemical and Physical Manipulation,at all times,2,1.323,0.677
+2024,M3,Gene and Cell Doping,at all times,0,0.0,0.0
+2024,P,Beta-Blockers,in competition only,10,10.0,0.0
+2024,S1,Anabolic Agents,at all times,1323,876.964,446.036
+2024,S2,"Peptide Hormones, Growth Factors and Related Substances",at all times,195,121.396,73.604
+2024,S3,Beta-2 Agonists,at all times,63,40.315,22.685
+2024,S4,Hormone and Metabolic Modulators,at all times,281,181.88,99.12
+2024,S5,Diuretics and Other Masking Agents,at all times,538,343.325,194.675
+2024,S6,Stimulants,in competition only,495,495.0,0.0
+2024,S7,Narcotics,in competition only,42,42.0,0.0
+2024,S8,Cannabinoids,in competition only,145,145.0,0.0
+2024,S9,Glucocorticoids,in competition only,79,79.0,0.0

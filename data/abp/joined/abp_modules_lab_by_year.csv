@@ -1,0 +1,51 @@
+module,year,row_type,lab,lab_city,lab_country,ic,ooc,tests,table_no,page
+BSP,2023,lab,"Barcelona, Spain",Barcelona,Spain,0,2,2,20,22
+BSP,2023,lab,"Cologne, Germany",Cologne,Germany,1,53,54,20,22
+BSP,2023,lab,"Doha, Qatar",Doha,Qatar,1,2,3,20,22
+BSP,2023,lab,"Ghent, Belgium",Ghent,Belgium,0,12,12,20,22
+BSP,2023,lab,"Helsinki, Finland",Helsinki,Finland,1,3,4,20,22
+BSP,2023,lab,"Lausanne, Switzerland",Lausanne,Switzerland,9,446,455,20,22
+BSP,2023,lab,"Los Angeles, USA",Los Angeles,USA,0,1,1,20,22
+BSP,2023,lab,"Montreal, Canada",Montreal,Canada,0,25,25,20,22
+BSP,2023,lab,"Paris, France",Paris,France,13,23,36,20,22
+BSP,2023,lab,"Rome, Italy",Rome,Italy,0,1,1,20,22
+BSP,2023,lab,"Seibersdorf, Austria",Seibersdorf,Austria,12,200,212,20,22
+BSP,2023,lab,"Tokyo, Japan",Tokyo,Japan,16,3,19,20,22
+BSP,2023,lab,"Salt Lake City, USA",Salt Lake City,USA,0,51,51,20,22
+BSP,2023,total,Totals,,,53,822,875,20,22
+END,2023,lab,"Barcelona, Spain",Barcelona,Spain,0,3,3,21,22
+END,2023,lab,"Ghent, Belgium",Ghent,Belgium,0,2,2,21,22
+END,2023,lab,"Lausanne, Switzerland",Lausanne,Switzerland,2,428,430,21,22
+END,2023,lab,"London, UK",London,UK,0,41,41,21,22
+END,2023,lab,"Paris, France",Paris,France,7,114,121,21,22
+END,2023,lab,"Salt Lake City, USA",Salt Lake City,USA,16,48,64,21,22
+END,2023,total,Totals,,,25,636,661,21,22
+BSP,2024,lab,"Barcelona, Spain",Barcelona,Spain,52,55,107,20,22
+BSP,2024,lab,"Beijing, China",Beijing,China,5,356,361,20,22
+BSP,2024,lab,"Cologne, Germany",Cologne,Germany,1,341,342,20,22
+BSP,2024,lab,"Doha, Qatar",Doha,Qatar,1,6,7,20,22
+BSP,2024,lab,"Dresden, Germany",Dresden,Germany,0,6,6,20,22
+BSP,2024,lab,"Ghent, Belgium",Ghent,Belgium,0,88,88,20,22
+BSP,2024,lab,"Helsinki, Finland",Helsinki,Finland,5,51,56,20,22
+BSP,2024,lab,"Lausanne, Switzerland",Lausanne,Switzerland,25,658,683,20,22
+BSP,2024,lab,"Los Angeles, USA",Los Angeles,USA,0,4,4,20,22
+BSP,2024,lab,"Montreal, Canada",Montreal,Canada,7,119,126,20,22
+BSP,2024,lab,"Oslo, Norway",Oslo,Norway,0,42,42,20,22
+BSP,2024,lab,"Paris, France",Paris,France,10,188,198,20,22
+BSP,2024,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,0,6,6,20,22
+BSP,2024,lab,"Rome, Italy",Rome,Italy,30,55,85,20,22
+BSP,2024,lab,"Seibersdorf, Austria",Seibersdorf,Austria,17,81,98,20,22
+BSP,2024,lab,"Tokyo, Japan",Tokyo,Japan,6,116,122,20,22
+BSP,2024,lab,"Salt Lake City, USA",Salt Lake City,USA,1,168,169,20,22
+BSP,2024,total,Totals,,,160,2340,2500,20,22
+END,2024,lab,"Barcelona, Spain",Barcelona,Spain,42,45,87,21,22
+END,2024,lab,"Doha, Qatar",Doha,Qatar,0,7,7,21,22
+END,2024,lab,"Ghent, Belgium",Ghent,Belgium,0,93,93,21,22
+END,2024,lab,"Lausanne, Switzerland",Lausanne,Switzerland,20,415,435,21,22
+END,2024,lab,"London, UK",London,UK,3,136,139,21,22
+END,2024,lab,"Montreal, Canada",Montreal,Canada,0,49,49,21,22
+END,2024,lab,"Paris, France",Paris,France,14,428,442,21,22
+END,2024,lab,"Rome, Italy",Rome,Italy,31,78,109,21,22
+END,2024,lab,"Tokyo, Japan",Tokyo,Japan,39,6,45,21,22
+END,2024,lab,"Salt Lake City, USA",Salt Lake City,USA,3,185,188,21,22
+END,2024,total,Totals,,,152,1442,1594,21,22

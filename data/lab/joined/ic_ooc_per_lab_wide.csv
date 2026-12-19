@@ -1,0 +1,383 @@
+year,table_no,page,block,row_type,lab,lab_city,lab_country,lab_label_raw,footnotes,corrected,urine_ic_samples,urine_ic_atf,urine_ic_aaf,urine_ooc_samples,urine_ooc_atf,urine_ooc_aaf,blood_ic_samples,blood_ic_atf,blood_ic_aaf,blood_ooc_samples,blood_ooc_atf,blood_ooc_aaf,total_samples,dbs_ic_samples,dbs_ic_atf,dbs_ic_aaf,dbs_ooc_samples,dbs_ooc_atf,dbs_ooc_aaf
+2013,6,6,0,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,"Almaty, Kazakhstan",,,675,2,9,2282,11,12,0,0,0,0,0,0,2957,,,,,,
+2013,6,6,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,,3736,36,76,857,11,8,70,0,0,0,0,0,4663,,,,,,
+2013,6,6,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,1960,2,22,1267,1,4,0,0,0,0,0,0,3227,,,,,,
+2013,6,6,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,1590,3,22,1853,18,10,203,0,0,48,0,0,3694,,,,,,
+2013,6,6,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,6329,34,27,8990,19,19,55,0,0,190,0,0,15564,,,,,,
+2013,6,6,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,2933,13,79,754,6,12,0,0,0,11,0,0,3698,,,,,,
+2013,6,6,0,lab,"Bogota, Colombia",Bogota,Colombia,"Bogota, Colombia",,,3625,4,35,161,0,0,69,0,0,11,0,0,3866,,,,,,
+2013,6,6,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,2223,16,10,1502,15,6,30,0,0,110,0,0,3865,,,,,,
+2013,6,6,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,9461,57,239,7372,52,105,173,0,0,614,0,0,17620,,,,,,
+2013,6,6,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,4429,3,156,2060,1,11,47,0,0,159,0,0,6695,,,,,,
+2013,6,6,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,4567,6,33,4465,2,3,0,0,0,118,0,0,9150,,,,,,
+2013,6,6,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,4370,106,88,1702,42,27,0,0,0,10,0,0,6082,,,,,,
+2013,6,6,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,1245,13,21,1462,36,3,0,0,0,141,0,0,2848,,,,,,
+2013,6,6,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1928,37,18,1693,58,6,0,0,0,27,0,0,3648,,,,,,
+2013,6,6,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,2491,22,44,3356,64,8,151,0,0,167,0,0,6165,,,,,,
+2013,6,6,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,,2268,30,23,928,27,2,0,0,0,203,0,0,3399,,,,,,
+2013,6,6,0,lab,"London, UK",London,UK,"London, UK",,,3469,15,24,2172,3,13,395,0,0,492,0,0,6528,,,,,,
+2013,6,6,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,3427,19,62,2340,23,17,0,0,0,0,0,0,5767,,,,,,
+2013,6,6,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,3300,22,53,1218,3,4,65,0,1,17,0,0,4600,,,,,,
+2013,6,6,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,5931,15,122,1982,2,18,204,0,1,351,1,0,8468,,,,,,
+2013,6,6,0,lab,"Moscow, Russia",Moscow,Russia,"Moscow, Russia",,,10248,152,232,8361,225,63,170,0,0,99,0,0,18878,,,,,,
+2013,6,6,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,2124,81,36,1753,106,6,38,0,8,17,0,0,3932,,,,,,
+2013,6,6,0,lab,"Paris, France",Paris,France,"Paris, France",,,7276,56,158,1804,1,11,361,0,1,229,0,0,9670,,,,,,
+2013,6,6,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",**,,2324,2,19,27,0,0,0,0,0,0,0,0,2351,,,,,,
+2013,6,6,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,7909,109,86,1173,61,1,273,0,0,213,0,0,9568,,,,,,
+2013,6,6,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,4323,47,54,2630,48,14,10,0,0,194,0,0,7157,,,,,,
+2013,6,6,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,2574,0,14,2219,0,11,0,0,0,0,0,0,4793,,,,,,
+2013,6,6,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,1656,32,53,2231,93,26,17,0,0,48,0,0,3952,,,,,,
+2013,6,6,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,2678,5,35,3569,4,5,43,0,0,166,0,0,6456,,,,,,
+2013,6,6,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",***,,916,22,73,389,15,36,0,0,0,13,0,0,1318,,,,,,
+2013,6,6,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,3849,2,12,3268,0,4,12,0,0,49,0,0,7178,,,,,,
+2013,6,6,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,2072,43,28,3169,47,13,76,0,0,506,0,0,5823,,,,,,
+2013,6,6,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,2485,20,84,1424,17,4,4,0,0,20,0,0,3933,,,,,,
+2013,6,6,0,total,TOTAL,,,Totals,,,120391,1026,2047,80433,1011,482,2466,0,11,4223,1,0,207513,,,,,,
+2014,6,6,0,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,"Almaty, Kazakhstan",,,1280,15,21,1753,24,11,12,0,0,4,0,0,3049,,,,,,
+2014,6,6,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,,3777,4,78,634,2,4,0,0,0,1,0,0,4412,,,,,,
+2014,6,6,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,2228,0,25,1672,1,27,0,0,0,0,0,0,3900,,,,,,
+2014,6,6,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,1437,0,48,969,0,9,17,0,0,146,0,0,2569,,,,,,
+2014,6,6,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,7490,9,45,7598,6,19,134,0,0,281,0,0,15503,,,,,,
+2014,6,6,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,2488,0,62,863,0,5,5,0,0,37,0,0,3393,,,,,,
+2014,6,6,0,lab,"Bogota, Colombia",Bogota,Colombia,"Bogota, Colombia",,,5164,1,56,403,7,5,21,0,0,12,0,0,5600,,,,,,
+2014,6,6,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,2274,2,14,1487,0,4,2,0,0,58,0,0,3821,,,,,,
+2014,6,6,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,9116,14,135,8654,2,44,182,0,0,1788,0,0,19740,,,,,,
+2014,6,6,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,4248,0,137,2961,1,23,14,0,0,287,0,0,7510,,,,,,
+2014,6,6,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,4852,5,47,4170,1,6,10,0,0,609,0,0,9641,,,,,,
+2014,6,6,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,4449,1,78,1571,0,48,8,0,0,33,0,0,6061,,,,,,
+2014,6,6,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,763,5,4,2346,11,8,0,0,0,49,0,0,3158,,,,,,
+2014,6,6,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1732,0,17,1498,0,1,0,0,0,83,0,0,3313,,,,,,
+2014,6,6,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,2771,4,37,4771,2,26,541,0,0,680,0,1,8763,,,,,,
+2014,6,6,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,,2628,0,28,748,1,1,4,0,0,200,1,0,3580,,,,,,
+2014,6,6,0,lab,"London, UK",London,UK,"London, UK",,,5087,15,42,2331,2,21,93,0,0,35,0,0,7546,,,,,,
+2014,6,6,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,5015,23,46,2342,19,7,0,0,0,0,0,0,7357,,,,,,
+2014,6,6,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,4352,130,52,986,13,4,104,0,1,155,0,0,5597,,,,,,
+2014,6,6,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,5195,2,85,3346,0,30,89,0,0,279,0,1,8909,,,,,,
+2014,6,6,0,lab,"Moscow, Russia",Moscow,Russia,"Moscow, Russia",,,6362,0,88,6889,0,28,121,0,0,396,0,0,13768,,,,,,
+2014,6,6,0,lab,"Sochi, Russia",Sochi,Russia,"Sochi, Russia 2",,,2621,1,62,404,1,7,435,0,0,61,0,0,3521,,,,,,
+2014,6,6,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,2309,0,35,1932,0,9,8,0,0,127,0,0,4376,,,,,,
+2014,6,6,0,lab,"Paris, France",Paris,France,"Paris, France",,,6048,15,106,2849,2,5,433,0,1,143,0,1,9473,,,,,,
+2014,6,6,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,7318,11,99,1219,4,3,358,0,0,171,0,0,9066,,,,,,
+2014,6,6,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,4425,13,50,2837,13,6,1,0,0,115,0,0,7378,,,,,,
+2014,6,6,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,4375,6,23,1818,1,42,220,0,0,14,0,0,6427,,,,,,
+2014,6,6,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,1240,12,32,2424,26,35,6,0,0,70,0,0,3740,,,,,,
+2014,6,6,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,2458,4,37,2764,5,6,84,0,0,474,0,0,5780,,,,,,
+2014,6,6,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",,,2764,19,88,1219,15,45,101,0,0,0,0,0,4084,,,,,,
+2014,6,6,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,4405,4,23,2620,0,5,10,0,0,116,0,0,7151,,,,,,
+2014,6,6,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,2077,0,32,3202,0,12,63,0,0,624,0,0,5966,,,,,,
+2014,6,6,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,2164,7,36,1379,9,7,17,0,0,50,0,1,3610,,,,,,
+2014,6,6,0,total,TOTAL,,,Totals,,,124912,322,1768,82659,168,513,3093,0,2,7098,1,4,217762,,,,,,
+2015,6,7,0,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,"Almaty, Kazakhstan",,,1915,0,20,1250,0,5,74,0,0,74,0,0,3313,,,,,,
+2015,6,7,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,897,0,4,240,0,5,0,0,0,0,0,0,1137,,,,,,
+2015,6,7,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,,3334,7,70,588,0,2,0,0,0,0,0,0,3922,,,,,,
+2015,6,7,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,1785,30,39,1224,35,10,23,0,0,0,0,0,3032,,,,,,
+2015,6,7,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,2222,38,33,1097,9,31,138,0,0,280,0,0,3737,,,,,,
+2015,6,7,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,6478,262,19,9059,383,38,177,1,0,665,2,0,16379,,,,,,
+2015,6,7,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,2463,1,67,1121,0,12,14,0,0,107,0,0,3705,,,,,,
+2015,6,7,0,lab,"Bogota, Colombia",Bogota,Colombia,"Bogota, Colombia",,,5341,9,37,362,3,0,80,0,0,84,0,0,5867,,,,,,
+2015,6,7,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,2043,0,12,1646,1,8,60,0,0,184,0,0,3933,,,,,,
+2015,6,7,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,9615,9,158,10104,1,65,503,0,0,2067,0,1,22289,,,,,,
+2015,6,7,0,lab,"New Delhi, India",New Delhi,India,"Doha, Qatar",,yes,5785,1,133,2659,0,16,191,0,0,254,0,0,8889,,,,,,
+2015,6,7,0,lab,"Doha, Qatar",Doha,Qatar,"New Delhi, India",,yes,811,4,12,317,2,3,6,0,0,37,0,0,1171,,,,,,
+2015,6,7,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,5036,2,55,4655,1,5,44,0,0,757,0,0,10492,,,,,,
+2015,6,7,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,4501,0,85,1538,0,27,20,0,0,14,0,0,6073,,,,,,
+2015,6,7,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,1156,0,20,2151,0,13,0,0,0,191,0,0,3498,,,,,,
+2015,6,7,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1218,0,10,1241,0,3,67,0,0,223,0,0,2749,,,,,,
+2015,6,7,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,4141,125,49,4404,217,16,126,0,0,502,0,0,9173,,,,,,
+2015,6,7,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,,2268,2,26,735,3,0,0,0,0,67,0,0,3070,,,,,,
+2015,6,7,0,lab,"London, UK",London,UK,"London, UK",,,4470,4,41,2739,1,19,326,0,0,566,0,0,8101,,,,,,
+2015,6,7,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,5088,1,46,2661,3,16,0,0,0,0,0,0,7749,,,,,,
+2015,6,7,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,3782,36,51,1232,8,11,109,0,0,266,0,1,5389,,,,,,
+2015,6,7,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,6979,74,171,3497,11,44,466,1,0,270,0,0,11212,,,,,,
+2015,6,7,0,lab,"Moscow, Russia",Moscow,Russia,"Moscow, Russia",,,7618,19,131,6368,0,53,473,2,0,891,0,1,15350,,,,,,
+2015,6,7,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,1946,0,28,1847,0,7,25,0,0,530,0,0,4348,,,,,,
+2015,6,7,0,lab,"Paris, France",Paris,France,"Paris, France",,,6614,41,154,2639,1,7,450,0,0,237,0,0,9940,,,,,,
+2015,6,7,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,1400,4,25,239,0,3,50,0,0,148,0,0,1837,,,,,,
+2015,6,7,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,5540,3,74,1445,1,2,179,0,1,229,0,0,7393,,,,,,
+2015,6,7,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,5194,0,69,3079,0,8,221,0,0,326,0,0,8820,,,,,,
+2015,6,7,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,3586,7,29,1418,6,37,114,0,1,21,0,0,5139,,,,,,
+2015,6,7,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,1558,0,32,2347,2,25,73,0,0,99,0,0,4077,,,,,,
+2015,6,7,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,2679,64,32,3212,133,9,81,0,0,640,0,0,6612,,,,,,
+2015,6,7,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",,,1795,1,102,1729,1,44,35,0,0,0,0,0,3559,,,,,,
+2015,6,7,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,4552,191,23,1554,59,3,37,0,0,89,0,0,6232,,,,,,
+2015,6,7,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,2949,0,48,3392,0,18,208,0,0,903,0,0,7452,,,,,,
+2015,6,7,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,2084,39,41,1334,42,6,90,0,0,265,2,0,3773,,,,,,
+2015,6,7,0,total,TOTAL,,,Totals,,,128843,974,1946,85123,923,571,4460,4,2,10986,4,3,229412,,,,,,
+2016,3,5,0,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,"Almaty, Kazakhstan",,,1021,0,52,548,0,18,110,0,0,55,0,0,1734,,,,,,
+2016,3,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,3001,0,33,702,2,4,2,0,0,17,0,0,3722,,,,,,
+2016,3,5,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,,2620,1,33,813,0,4,0,0,0,0,0,0,3433,,,,,,
+2016,3,5,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,1562,10,28,893,3,3,0,0,0,0,0,0,2455,,,,,,
+2016,3,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,3022,15,71,1695,7,22,67,0,2,282,0,0,5066,,,,,,
+2016,3,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,3207,50,44,5426,103,49,130,0,0,592,4,0,9355,,,,,,
+2016,3,5,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,750,0,14,227,0,2,0,0,0,29,0,0,1006,,,,,,
+2016,3,5,0,lab,"Bogota, Colombia",Bogota,Colombia,"Bogota, Colombia",,,4799,23,45,882,2,3,29,0,0,39,0,0,5749,,,,,,
+2016,3,5,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,2194,0,36,1388,0,22,71,0,0,313,0,1,3966,,,,,,
+2016,3,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,10031,7,192,12483,1,46,642,0,1,2629,1,1,25785,,,,,,
+2016,3,5,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,4015,0,123,2043,2,16,31,0,0,111,0,0,6200,,,,,,
+2016,3,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,4261,3,87,2501,1,25,74,0,1,167,0,0,7003,,,,,,
+2016,3,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,5950,4,116,5405,3,53,142,0,0,845,0,0,12342,,,,,,
+2016,3,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,5651,1,142,2506,1,15,106,0,0,208,0,0,8471,,,,,,
+2016,3,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,1845,0,24,1665,0,12,30,0,0,260,0,0,3800,,,,,,
+2016,3,5,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1356,0,6,1461,0,4,67,0,0,222,0,0,3106,,,,,,
+2016,3,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,3362,42,58,5798,53,66,131,0,2,651,0,2,9942,,,,,,
+2016,3,5,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,,43,0,0,23,0,0,0,0,0,0,0,0,66,,,,,,
+2016,3,5,0,lab,"London, UK",London,UK,"London, UK",,,3240,2,25,4050,0,17,200,0,0,987,0,1,8477,,,,,,
+2016,3,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,6878,7,87,3062,5,39,47,0,0,3,0,0,9990,,,,,,
+2016,3,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,1460,2,17,560,2,12,38,0,0,82,0,0,2140,,,,,,
+2016,3,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,5100,4,112,4725,4,34,213,0,0,566,0,0,10604,,,,,,
+2016,3,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,2089,1,25,2080,0,14,50,0,0,407,0,0,4626,,,,,,
+2016,3,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,7285,34,190,3253,1,21,503,0,9,485,0,0,11526,,,,,,
+2016,3,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,5347,8,77,2811,8,17,297,1,0,1001,1,4,9456,,,,,,
+2016,3,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,7095,82,101,2386,34,11,164,0,2,529,0,0,10174,,,,,,
+2016,3,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,5725,2,96,5070,0,28,97,0,0,987,3,0,11879,,,,,,
+2016,3,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,3110,2,38,1388,2,5,45,0,0,33,0,0,4576,,,,,,
+2016,3,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,1774,2,53,3421,1,74,12,0,0,157,0,0,5364,,,,,,
+2016,3,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,2380,5,62,3446,6,25,51,0,0,624,0,0,6501,,,,,,
+2016,3,5,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",,,1033,0,78,642,0,42,0,0,0,9,0,0,1684,,,,,,
+2016,3,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,4543,6,27,2165,3,12,37,0,0,149,0,0,6894,,,,,,
+2016,3,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,2822,2,62,3967,1,26,63,0,0,942,0,0,7794,,,,,,
+2016,3,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,2713,8,82,1439,6,27,87,0,0,389,1,2,4628,,,,,,
+2016,3,5,0,total,TOTAL,,,Totals,,,121284,323,2236,90924,251,768,3536,1,17,13770,10,11,229514,,,,,,
+2017,3,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,3280,0,46,782,1,3,13,0,0,26,0,0,4101,,,,,,
+2017,3,5,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,,2113,1,25,659,1,0,0,0,0,8,0,0,2780,,,,,,
+2017,3,5,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,1892,0,38,1515,0,6,22,0,0,0,0,0,3429,,,,,,
+2017,3,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,4531,13,76,1490,2,24,149,0,0,262,0,2,6432,,,,,,
+2017,3,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,7094,0,89,6326,2,42,659,0,0,1155,2,5,15234,,,,,,
+2017,3,5,0,lab,"Bogota, Colombia",Bogota,Colombia,"Bogota, Colombia",,,162,1,1,12,0,0,0,0,0,0,0,0,174,,,,,,
+2017,3,5,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,1886,0,22,1222,2,9,48,0,0,255,0,0,3411,,,,,,
+2017,3,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,10783,5,197,13238,2,48,726,0,0,2992,0,0,27739,,,,,,
+2017,3,5,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,4319,12,78,2523,5,18,123,0,0,153,0,0,7118,,,,,,
+2017,3,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,1146,2,31,535,0,2,87,0,0,54,0,0,1822,,,,,,
+2017,3,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,7166,5,100,5402,2,22,327,0,0,1059,0,0,13954,,,,,,
+2017,3,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,8746,0,207,4608,2,29,320,0,0,895,0,0,14569,,,,,,
+2017,3,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,3533,3,81,1100,1,9,0,0,0,118,0,0,4751,,,,,,
+2017,3,5,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1511,1,9,1367,0,2,136,0,0,236,0,0,3250,,,,,,
+2017,3,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,3792,4,44,5682,4,26,196,0,0,866,2,0,10536,,,,,,
+2017,3,5,0,lab,"London, UK",London,UK,"London, UK",,,3001,2,42,4722,1,25,96,0,0,910,0,0,8729,,,,,,
+2017,3,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,5836,1,79,3306,4,36,133,0,0,0,0,0,9275,,,,,,
+2017,3,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,2496,0,57,892,1,3,121,0,0,164,0,0,3673,,,,,,
+2017,3,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,6183,5,147,5395,2,23,222,2,7,539,0,0,12339,,,,,,
+2017,3,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,1921,0,23,2245,0,13,127,0,0,475,0,0,4768,,,,,,
+2017,3,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,6460,2,180,3417,1,17,230,0,2,424,0,0,10531,,,,,,
+2017,3,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,3581,0,54,957,1,5,48,0,0,334,0,1,4920,,,,,,
+2017,3,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,8401,4,114,2007,0,6,477,0,0,365,0,0,11250,,,,,,
+2017,3,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,8249,1,130,6944,0,24,558,0,0,1083,0,0,16834,,,,,,
+2017,3,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,3232,6,53,1273,0,11,172,0,0,24,0,0,4701,,,,,,
+2017,3,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,2332,4,29,4137,5,30,34,0,0,484,1,0,6987,,,,,,
+2017,3,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,3022,1,48,4061,2,21,98,0,0,696,0,0,7877,,,,,,
+2017,3,5,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",,,178,0,6,25,0,0,0,0,0,0,0,0,203,,,,,,
+2017,3,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,5347,0,17,1888,0,8,71,0,0,155,0,0,7461,,,,,,
+2017,3,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,4956,5,114,4617,0,48,242,1,12,1246,3,0,11061,,,,,,
+2017,3,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,2983,3,64,1688,0,9,127,0,0,525,1,0,5323,,,,,,
+2017,3,5,0,total,TOTAL,,,Totals,,,130132,81,2201,94035,41,519,5562,3,21,15503,9,8,245232,,,,,,
+2018,3,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,2678,0,53,1073,0,6,61,0,0,38,0,0,3850,,,,,,
+2018,3,5,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,,2202,1,26,1163,4,5,22,0,0,63,0,0,3450,,,,,,
+2018,3,5,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,1093,0,17,1545,3,19,7,0,0,0,0,0,2645,,,,,,
+2018,3,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,3347,9,57,2054,5,18,102,0,0,375,0,0,5878,,,,,,
+2018,3,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,6662,10,58,7781,10,24,429,1,0,1668,2,0,16540,,,,,,
+2018,3,5,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,264,0,1,113,0,0,0,0,0,10,0,0,387,,,,,,
+2018,3,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,10466,3,152,11407,1,56,1076,0,0,2539,0,0,25488,,,,,,
+2018,3,5,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,3825,3,140,3365,4,22,93,0,0,225,0,0,7508,,,,,,
+2018,3,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,3864,4,50,2140,3,20,62,0,0,145,0,0,6211,,,,,,
+2018,3,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,7470,5,116,7505,3,36,374,0,0,1408,0,0,16757,,,,,,
+2018,3,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,6342,2,136,2789,0,20,185,0,0,235,0,0,9551,,,,,,
+2018,3,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,2687,2,16,1144,0,13,28,0,0,13,0,0,3872,,,,,,
+2018,3,5,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1441,2,9,1263,0,2,108,0,0,253,3,1,3065,,,,,,
+2018,3,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,4642,4,50,6118,9,25,517,0,0,1769,0,0,13046,,,,,,
+2018,3,5,0,lab,"London, UK",London,UK,"London, UK",,,3831,1,32,6396,5,21,93,0,0,1374,1,0,11694,,,,,,
+2018,3,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,2196,0,57,3177,4,39,0,0,0,1,0,0,5374,,,,,,
+2018,3,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,5041,5,73,1399,1,1,363,0,5,302,1,1,7105,,,,,,
+2018,3,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,5589,4,120,4503,4,32,297,1,2,498,7,0,10887,,,,,,
+2018,3,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,2023,1,30,2221,0,11,45,0,0,442,0,0,4731,,,,,,
+2018,3,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,6574,13,154,4326,10,20,222,1,4,513,0,1,11635,,,,,,
+2018,3,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,7119,3,56,1143,6,8,117,3,1,294,1,0,8673,,,,,,
+2018,3,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,6761,2,98,2193,0,9,535,0,0,888,0,2,10377,,,,,,
+2018,3,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,8960,2,155,7888,1,24,349,0,0,1334,0,0,18531,,,,,,
+2018,3,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,4877,1,78,2974,1,14,418,0,0,605,0,0,8874,,,,,,
+2018,3,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,4067,1,89,5564,8,29,71,0,0,568,1,0,10270,,,,,,
+2018,3,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,4176,1,53,3691,2,17,84,0,0,729,0,0,8680,,,,,,
+2018,3,5,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",,,1598,0,91,1694,3,29,13,0,0,24,0,0,3329,,,,,,
+2018,3,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,5012,1,21,2720,0,1,26,0,0,216,0,0,7974,,,,,,
+2018,3,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,4280,2,77,5046,1,53,296,0,1,1109,1,3,10731,,,,,,
+2018,3,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,2876,5,71,2666,13,40,80,0,0,784,0,0,6406,,,,,,
+2018,3,5,0,total,TOTAL,,,Totals,,,131963,87,2136,107061,101,614,6073,6,13,18422,17,8,263519,,,,,,
+2019,2,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,2168,4,39,1162,0,2,18,0,0,21,0,0,3369,,,,,,
+2019,2,5,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,,1439,0,13,221,0,1,6,0,0,19,0,0,1685,,,,,,
+2019,2,5,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,921,1,10,607,3,0,0,0,0,3,0,0,1531,,,,,,
+2019,2,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,3184,3,54,1720,1,11,71,0,0,211,0,0,5186,,,,,,
+2019,2,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,7953,14,40,8916,11,22,379,1,0,875,0,2,18123,,,,,,
+2019,2,5,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,1667,13,63,1391,4,22,38,0,0,98,0,0,3194,,,,,,
+2019,2,5,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,797,2,8,1170,3,5,51,0,0,392,0,0,2410,,,,,,
+2019,2,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,11172,8,167,15480,10,44,962,0,0,3561,1,1,31175,,,,,,
+2019,2,5,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,2248,2,127,1778,1,68,116,0,0,86,0,0,4228,,,,,,
+2019,2,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,3711,0,73,2530,1,28,105,0,0,159,0,1,6505,,,,,,
+2019,2,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,9030,13,124,6581,7,26,671,0,0,1604,1,0,17886,,,,,,
+2019,2,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,7556,5,120,4448,1,31,238,0,0,301,0,1,12543,,,,,,
+2019,2,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,2802,22,32,2561,42,10,22,0,0,70,0,0,5455,,,,,,
+2019,2,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,5022,7,60,5700,3,31,132,0,0,764,0,0,11618,,,,,,
+2019,2,5,0,lab,"London, UK",London,UK,"London, UK",,,3616,1,34,7221,6,16,45,0,0,1438,0,0,12320,,,,,,
+2019,2,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,2206,3,61,2933,6,51,64,0,0,12,0,0,5215,,,,,,
+2019,2,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,4829,6,71,1802,1,8,351,0,1,253,0,1,7235,,,,,,
+2019,2,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,8032,47,133,6041,17,43,396,0,1,782,0,1,15251,,,,,,
+2019,2,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,2421,0,51,2049,0,12,58,0,0,400,1,0,4928,,,,,,
+2019,2,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,6126,20,102,4394,7,8,555,0,1,422,0,1,11497,,,,,,
+2019,2,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,8321,4,67,1040,5,21,148,0,0,421,0,0,9930,,,,,,
+2019,2,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,7542,4,125,2884,0,6,202,0,1,801,0,1,11429,,,,,,
+2019,2,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,9246,3,112,8950,5,29,684,1,0,1526,2,2,20406,,,,,,
+2019,2,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,3530,2,51,2161,4,12,366,0,0,346,1,1,6403,,,,,,
+2019,2,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,4403,1,45,5266,2,17,171,0,0,685,0,0,10525,,,,,,
+2019,2,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,3389,3,42,3488,0,17,195,0,0,795,0,0,7867,,,,,,
+2019,2,5,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",,,880,8,17,800,8,12,0,0,0,0,0,0,1680,,,,,,
+2019,2,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,5352,2,20,2173,1,3,182,0,0,401,0,0,8108,,,,,,
+2019,2,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,4271,8,79,6925,6,67,256,1,3,1408,3,3,12860,,,,,,
+2019,2,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,3844,11,88,2638,7,29,221,0,0,782,0,0,7485,,,,,,
+2019,2,5,0,total,TOTAL,,,Totals,,,137678,217,2028,115030,162,652,6703,3,7,18636,9,15,278047,,,,,,
+2020,2,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,845,2,18,654,0,1,5,0,0,15,0,0,1519,,,,,,
+2020,2,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,1916,1,33,2008,4,24,59,0,0,201,0,0,4184,,,,,,
+2020,2,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,3009,4,16,7317,10,6,120,0,0,295,0,3,10741,,,,,,
+2020,2,5,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,510,5,15,617,5,4,2,0,0,22,0,0,1151,,,,,,
+2020,2,5,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,426,1,12,463,2,6,27,0,0,119,0,0,1035,,,,,,
+2020,2,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,4623,5,58,11745,5,15,208,0,0,1926,0,0,18502,,,,,,
+2020,2,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,2309,0,66,1752,2,8,72,0,0,61,0,0,4194,,,,,,
+2020,2,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,4332,8,38,6733,9,17,150,0,0,779,0,0,11994,,,,,,
+2020,2,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,3596,0,55,3842,1,19,76,0,0,233,0,1,7747,,,,,,
+2020,2,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,931,3,6,1039,4,1,6,0,0,39,0,0,2015,,,,,,
+2020,2,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,2191,0,20,4401,8,21,61,0,0,566,0,0,7219,,,,,,
+2020,2,5,0,lab,"London, UK",London,UK,"London, UK",,,1484,2,7,3861,2,7,14,0,0,315,0,0,5674,,,,,,
+2020,2,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,642,1,16,2173,5,34,0,0,0,0,0,0,2815,,,,,,
+2020,2,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,2001,1,23,1341,1,4,99,0,0,97,0,0,3538,,,,,,
+2020,2,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,2001,34,16,2636,12,10,27,0,0,192,1,0,4856,,,,,,
+2020,2,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,1238,0,16,1761,2,8,19,0,0,320,0,0,3338,,,,,,
+2020,2,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,3052,2,33,4877,6,9,125,0,0,363,0,0,8417,,,,,,
+2020,2,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,2677,0,21,513,1,7,102,0,0,55,0,0,3347,,,,,,
+2020,2,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,2650,4,22,2529,4,7,62,0,0,621,0,0,5862,,,,,,
+2020,2,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,4994,2,66,6370,5,15,179,0,0,857,2,0,12400,,,,,,
+2020,2,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,905,1,9,1180,4,5,148,0,0,215,0,0,2448,,,,,,
+2020,2,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,2527,2,25,3909,4,10,64,0,0,269,0,0,6769,,,,,,
+2020,2,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,1370,2,15,2569,2,8,17,0,0,400,0,0,4356,,,,,,
+2020,2,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,1889,0,4,2055,0,2,70,0,0,177,0,0,4191,,,,,,
+2020,2,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,1395,4,44,5694,8,59,120,0,0,604,4,0,7813,,,,,,
+2020,2,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,1441,8,32,1825,10,12,100,0,0,267,2,0,3633,,,,,,
+2020,2,5,0,total,TOTAL,,,Totals,,,54954,92,686,83864,116,319,1932,0,0,9008,9,4,149758,,,,,,
+2021,2,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,982,0,7,1112,3,4,23,1,0,146,1,2,2263,0,0,0,0,0,0
+2021,2,5,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,20,0,1,5,0,0,0,0,0,0,0,0,25,0,0,0,0,0,0
+2021,2,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,3311,4,55,4122,4,10,197,0,0,331,0,0,7961,0,0,0,0,0,0
+2021,2,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,4439,4,39,10481,3,11,160,0,0,1701,0,2,17563,2,0,0,780,0,0
+2021,2,5,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,1281,10,38,1583,9,12,12,0,0,83,0,0,2959,0,0,0,0,0,0
+2021,2,5,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,1261,2,31,1241,3,4,218,0,0,427,0,0,3147,0,0,0,0,0,0
+2021,2,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,10132,10,96,14348,4,35,746,0,0,2539,1,2,27785,18,0,0,2,0,0
+2021,2,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,3324,2,42,2659,1,16,183,0,0,242,0,1,6408,0,0,0,0,0,0
+2021,2,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,6088,3,59,10147,12,26,213,0,0,984,0,0,17432,0,0,0,0,0,0
+2021,2,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,7293,4,119,9201,3,21,350,0,0,642,0,1,17486,0,0,0,0,0,0
+2021,2,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,1464,11,15,2605,9,8,0,0,0,34,0,0,4103,0,0,0,0,0,0
+2021,2,5,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,987,1,3,1101,1,2,46,0,0,143,0,2,2277,0,0,0,0,0,0
+2021,2,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,3972,1,31,5066,7,19,95,0,0,637,0,3,9770,0,0,0,0,0,0
+2021,2,5,0,lab,"London, UK",London,UK,"London, UK",,,2120,0,8,4839,1,7,51,0,0,632,0,0,7642,0,0,0,0,0,0
+2021,2,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,1516,0,38,2361,3,19,0,0,0,3,0,0,3880,0,0,0,0,0,0
+2021,2,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,2660,3,25,2070,3,5,121,0,0,275,0,0,5126,0,0,0,0,0,0
+2021,2,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,4868,29,49,4669,35,15,181,0,0,578,0,0,10296,0,0,0,0,0,0
+2021,2,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,1364,0,27,1788,0,9,42,0,0,219,0,1,3510,86,0,1,11,0,1
+2021,2,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,5433,7,83,6483,12,20,171,0,0,614,1,1,12701,0,0,0,0,0,0
+2021,2,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,3370,4,40,1045,5,10,79,0,0,311,0,3,4805,0,0,0,0,0,0
+2021,2,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,4164,0,50,3685,6,13,142,0,2,844,0,2,8835,0,0,0,0,0,0
+2021,2,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,7038,5,84,10944,6,37,388,0,0,1526,1,1,19896,0,0,0,0,0,0
+2021,2,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,1179,0,20,2005,2,8,200,0,0,315,0,0,3699,0,0,0,0,0,0
+2021,2,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,2442,2,36,3240,0,6,37,0,0,242,0,0,5961,0,0,0,0,0,0
+2021,2,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,1494,1,22,3287,5,9,4,0,0,440,0,0,5225,0,0,0,0,0,0
+2021,2,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,6926,6,16,6556,7,15,512,0,1,1087,0,2,15150,0,0,0,69,0,0
+2021,2,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,3299,3,47,5303,14,38,288,2,0,1104,3,2,9994,0,0,0,0,0,0
+2021,2,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,2557,15,47,2192,9,23,228,2,0,554,6,0,5531,0,0,0,0,0,0
+2021,2,5,0,total,TOTAL,,,Totals,,,94984,127,1128,124138,167,402,4687,5,3,16653,13,25,241430,106,0,1,862,0,1
+2022,2,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,2145,8,17,2181,8,7,33,0,0,162,0,0,4521,0,0,0,0,0,0
+2022,2,5,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,2508,5,54,806,3,11,42,0,0,7,0,0,3363,0,0,0,0,0,0
+2022,2,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,4822,18,46,2317,4,14,117,0,1,303,0,0,7559,0,0,0,0,0,0
+2022,2,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,4126,1,17,9178,8,21,151,0,0,1222,0,0,15494,3,0,0,814,0,0
+2022,2,5,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,2199,10,69,1562,19,11,42,0,0,116,0,0,3919,0,0,0,0,0,0
+2022,2,5,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,1599,3,18,1220,0,2,133,0,0,312,0,0,3264,0,0,0,0,0,0
+2022,2,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,12064,30,140,11517,14,43,827,0,1,2502,1,0,27182,250,0,2,22,0,0
+2022,2,5,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,2280,10,90,1400,2,36,98,0,0,118,0,1,3896,0,0,0,0,0,0
+2022,2,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,3148,7,43,2655,5,36,345,0,0,498,0,0,6646,0,0,0,0,0,0
+2022,2,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,5410,1,58,6381,4,25,185,0,0,899,1,0,12875,0,0,0,0,0,0
+2022,2,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,6757,2,84,7112,3,16,242,0,0,848,0,3,14959,0,0,0,0,0,0
+2022,2,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,2624,19,45,2507,19,7,43,0,0,96,0,0,5270,0,0,0,0,0,0
+2022,2,5,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1421,0,7,1402,0,2,75,0,0,205,0,0,3103,0,0,0,0,0,0
+2022,2,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,5121,7,64,5888,6,23,93,0,0,1310,1,0,13389,80,0,0,897,0,0
+2022,2,5,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,,199,1,3,227,2,0,24,0,0,13,0,0,463,0,0,0,0,0,0
+2022,2,5,0,lab,"London, UK",London,UK,"London, UK",,,3406,0,26,5742,1,15,134,0,0,1272,0,0,10554,0,0,0,0,0,0
+2022,2,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,1723,10,38,2131,4,23,0,0,0,0,0,0,3854,0,0,0,0,0,0
+2022,2,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,2930,8,22,1456,1,5,94,0,0,350,0,0,4830,0,0,0,0,0,0
+2022,2,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,6177,17,80,4269,26,25,180,0,0,598,1,0,11224,0,0,0,0,0,0
+2022,2,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,2167,0,32,1772,1,9,46,0,0,196,0,1,4861,382,0,2,298,0,0
+2022,2,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,7325,7,90,7049,4,20,227,0,0,870,3,0,15471,0,0,0,0,0,0
+2022,2,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,4249,0,34,894,3,11,159,0,0,270,0,1,5572,0,0,0,0,0,0
+2022,2,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,4765,3,62,4151,2,16,211,0,1,949,1,2,10076,0,0,0,0,0,0
+2022,2,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,10451,3,96,10541,1,33,551,1,0,1258,0,1,22803,0,0,0,2,0,0
+2022,2,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,1813,6,17,1912,1,18,101,0,0,335,0,0,4161,0,0,0,0,0,0
+2022,2,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,2416,1,33,2005,0,8,8,0,0,126,0,0,4555,0,0,0,0,0,0
+2022,2,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,2548,2,26,3283,7,15,63,0,0,551,0,0,6445,0,0,0,0,0,0
+2022,2,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,2899,0,13,3632,0,7,160,0,0,378,0,0,7069,0,0,0,0,0,0
+2022,2,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,4845,40,82,5644,10,43,495,0,0,1649,1,1,12633,0,0,0,0,0,0
+2022,2,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,3061,2,47,3281,2,14,80,0,0,336,3,0,6758,0,0,0,0,0,0
+2022,2,5,0,total,TOTAL,,,Totals,,,117198,221,1453,114115,160,516,4959,1,3,17749,12,10,256769,715,0,4,2033,0,0
+2023,2,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,1650,13,14,1700,1,7,39,0,0,121,0,0,3510,0,0,0,0,0,0
+2023,2,5,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,1832,3,33,1408,6,1,0,0,0,34,0,0,3274,0,0,0,0,0,0
+2023,2,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,4401,9,84,3614,8,25,106,0,0,246,2,1,8425,0,0,0,58,0,0
+2023,2,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,7193,14,32,14011,29,41,138,0,0,1784,2,3,23985,5,0,0,854,0,0
+2023,2,5,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,2621,6,80,2018,7,12,33,0,0,88,0,1,4760,0,0,0,0,0,0
+2023,2,5,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,1880,5,19,1364,3,2,192,0,0,326,0,0,3762,0,0,0,0,0,0
+2023,2,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,11942,35,146,12359,13,52,665,0,0,2366,1,2,28940,737,0,2,871,0,2
+2023,2,5,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,2754,15,167,2658,11,45,213,0,0,264,1,2,5889,0,0,0,0,0,0
+2023,2,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,5848,12,121,3369,6,38,210,1,0,301,0,0,9728,0,0,0,0,0,0
+2023,2,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,4982,2,33,6265,6,21,210,0,0,1062,0,0,12519,0,0,0,0,0,0
+2023,2,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,6582,1,98,7447,0,11,256,0,0,676,2,0,14961,0,0,0,0,0,0
+2023,2,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,3043,8,38,4053,13,17,93,0,0,137,0,0,7326,0,0,0,0,0,0
+2023,2,5,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1369,0,5,1313,0,4,44,0,0,142,0,0,2908,28,0,0,12,0,0
+2023,2,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,4948,10,46,7666,18,29,117,0,0,1824,2,2,15470,254,0,1,661,0,1
+2023,2,5,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,,2087,2,11,560,1,0,80,0,0,44,0,0,2771,0,0,0,0,0,0
+2023,2,5,0,lab,"London, UK",London,UK,"London, UK",,,2846,0,18,5092,2,13,142,1,1,1026,0,0,9106,0,0,0,0,0,0
+2023,2,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,2040,12,29,2029,5,13,0,0,0,2,0,0,4071,0,0,0,0,0,0
+2023,2,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,2899,2,41,1855,7,5,135,0,1,443,1,1,5332,0,0,0,0,0,0
+2023,2,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,4410,8,58,4131,2,18,122,0,0,676,0,0,9351,0,0,0,12,0,0
+2023,2,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,2119,2,49,1844,4,19,52,1,0,162,0,0,4699,218,0,0,304,0,1
+2023,2,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,11090,18,139,8867,18,15,333,0,0,861,0,1,21151,0,0,0,0,0,0
+2023,2,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,3439,1,38,1319,1,16,105,0,0,327,2,2,5190,0,0,0,0,0,0
+2023,2,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,4393,12,61,4254,12,22,106,0,0,1044,0,1,9797,0,0,0,0,0,0
+2023,2,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,10701,8,126,11701,5,34,468,0,1,1302,1,3,24271,56,0,0,43,0,0
+2023,2,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,1773,2,30,2131,3,17,189,0,0,354,2,0,4447,0,0,0,0,0,0
+2023,2,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,3563,2,23,1848,0,4,38,0,0,94,0,0,5543,0,0,0,0,0,0
+2023,2,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,3249,6,27,3758,6,5,39,0,0,576,0,0,7622,0,0,0,0,0,0
+2023,2,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,3859,3,19,4714,0,6,330,0,0,547,0,0,9495,45,0,0,0,0,0
+2023,2,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,4908,10,101,5710,10,27,324,3,4,1082,2,3,12024,0,0,0,0,0,0
+2023,2,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,4093,5,59,3687,9,13,169,0,0,505,0,0,8538,0,0,0,84,0,0
+2023,2,5,0,total,TOTAL,,,Totals,,,128514,226,1745,132745,206,532,4948,6,7,18416,18,22,288865,1343,0,3,2899,0,4
+2024,2,5,0,lab,"Ankara, Turkey",Ankara,Turkey,"Ankara, Turkey",,,2647,9,28,2671,4,12,78,0,0,355,0,0,5751,0,0,0,0,0,0
+2024,2,5,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,,2549,2,35,906,3,1,79,0,1,75,0,0,3609,0,0,0,0,0,0
+2024,2,5,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,,4987,20,84,5386,12,23,132,0,0,434,0,0,11096,52,0,0,105,0,0
+2024,2,5,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,,5436,10,19,11632,12,22,151,0,0,1681,1,0,19592,0,0,0,692,0,0
+2024,2,5,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,,0,0,0,1,0,0,0,0,0,10,0,0,11,0,0,0,0,0,0
+2024,2,5,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,,1759,2,20,1225,0,4,114,0,1,357,0,0,3455,0,0,0,0,0,0
+2024,2,5,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,,10852,10,109,12494,13,61,578,1,0,2666,2,1,28894,1228,0,5,1076,0,1
+2024,2,5,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,,3575,28,204,3214,27,57,251,1,4,293,1,3,7333,0,0,0,0,0,0
+2024,2,5,0,lab,"Doha, Qatar",Doha,Qatar,"Doha, Qatar",,,5486,17,80,3146,14,32,349,0,0,220,0,0,9201,0,0,0,0,0,0
+2024,2,5,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,,5299,8,63,5663,5,28,328,0,0,813,0,0,12103,0,0,0,0,0,0
+2024,2,5,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,,7377,4,93,8886,1,16,395,0,0,813,1,1,17471,0,0,0,0,0,0
+2024,2,5,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,,3278,33,61,3696,34,29,111,0,1,270,0,1,7355,0,0,0,0,0,0
+2024,2,5,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,,1207,0,10,1219,0,3,37,0,0,214,0,0,2791,73,0,0,41,0,0
+2024,2,5,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,,5861,6,49,9154,14,39,160,0,0,1788,0,8,17839,284,0,0,592,0,2
+2024,2,5,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,,1569,0,19,989,1,2,14,0,0,122,0,0,2694,0,0,0,0,0,0
+2024,2,5,0,lab,"London, UK",London,UK,"London, UK",,,2588,0,16,5389,1,17,79,0,0,1182,0,0,9238,0,0,0,0,0,0
+2024,2,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,,3217,33,40,2859,5,23,0,0,0,5,0,0,6081,0,0,0,0,0,0
+2024,2,5,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,,3067,2,37,2485,2,3,94,0,0,282,0,0,5928,0,0,0,0,0,0
+2024,2,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,,6986,15,76,4958,16,24,150,0,0,803,1,0,12957,11,0,0,49,0,0
+2024,2,5,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,,2165,1,57,2044,2,11,42,0,0,223,0,0,4956,256,0,1,226,0,0
+2024,2,5,0,lab,"Paris, France",Paris,France,"Paris, France",,,12550,14,136,9127,4,34,403,0,0,1757,0,1,24253,84,0,0,332,0,1
+2024,2,5,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",,,4072,2,44,1949,0,8,166,0,0,441,0,1,6628,0,0,0,0,0,0
+2024,2,5,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,,5043,3,59,4326,6,23,143,0,0,1119,0,6,10631,0,0,0,0,0,0
+2024,2,5,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,,9928,10,105,11810,7,35,492,0,1,1131,2,1,23474,58,0,1,55,0,0
+2024,2,5,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,,1708,1,18,2005,1,5,119,0,0,348,0,0,4180,0,0,0,0,0,0
+2024,2,5,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,,2936,3,44,3104,4,13,50,0,0,179,0,0,6269,0,0,0,0,0,0
+2024,2,5,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,,2790,3,27,3442,8,4,94,0,0,417,0,0,6743,0,0,0,0,0,0
+2024,2,5,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,,3199,0,16,4298,0,7,127,0,0,923,0,0,8547,0,0,0,0,0,0
+2024,2,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,,3475,11,85,5350,13,29,248,0,1,1102,0,6,10175,0,0,0,0,0,0
+2024,2,5,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,,3388,8,45,4540,6,18,119,0,0,663,1,1,8710,0,0,0,0,0,0
+2024,2,5,0,total,TOTAL,,,Totals,,,129014,255,1679,137948,215,583,5103,2,9,20686,9,30,297965,2046,0,7,3168,0,4

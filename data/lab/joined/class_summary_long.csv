@@ -1,0 +1,240 @@
+year,table_no,page,finding,row_type,class_code,class_name,occurrences,pct_of_findings
+2013,12,11,AAF+ATF,class,S1,Anabolic Agents,3320,63.0
+2013,12,11,AAF+ATF,class,S6,Stimulants,530,10.0
+2013,12,11,AAF+ATF,class,S5,Diuretics and Other Masking Agents,393,7.5
+2013,12,11,AAF+ATF,class,S9,Glucocorticosteroids,330,6.3
+2013,12,11,AAF+ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",202,3.8
+2013,12,11,AAF+ATF,class,S8,Cannabinoids,188,3.6
+2013,12,11,AAF+ATF,class,S3,Beta-2 Agonists,138,2.6
+2013,12,11,AAF+ATF,class,S4,Hormone and Metabolic Modulators,93,1.8
+2013,12,11,AAF+ATF,class,S7,Narcotics,43,0.8
+2013,12,11,AAF+ATF,class,P2,Beta-Blockers,25,0.5
+2013,12,11,AAF+ATF,class,P1,Alcohol,8,0.2
+2013,12,11,AAF+ATF,class,M2,Chemical and Physical Manipulation,1,0.02
+2013,12,11,AAF+ATF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2013,12,11,AAF+ATF,total,ALL,Total,5271,
+2014,11,10,AAF,class,S1,Anabolic Agents,1479,48.0
+2014,11,10,AAF,class,S6,Stimulants,474,15.0
+2014,11,10,AAF,class,S5,Diuretics and Other Masking Agents,389,13.0
+2014,11,10,AAF,class,S9,Glucocorticosteroids,252,8.0
+2014,11,10,AAF,class,S4,Hormone and Metabolic Modulators,145,5.0
+2014,11,10,AAF,class,S3,Beta-2 Agonists,122,4.0
+2014,11,10,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",91,3.0
+2014,11,10,AAF,class,S8,Cannabinoids,73,2.0
+2014,11,10,AAF,class,S7,Narcotics,26,0.8
+2014,11,10,AAF,class,P2,Beta-Blockers,25,0.8
+2014,11,10,AAF,class,M2,Chemical and Physical Manipulation,3,0.1
+2014,11,10,AAF,class,P1,Alcohol,0,0.0
+2014,11,10,AAF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2014,11,10,AAF,total,ALL,Total,3079,
+2014,12,10,ATF,class,S1,Anabolic Agents,333,68.0
+2014,12,10,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",101,21.0
+2014,12,10,ATF,class,OTHER,Other,49,10.0
+2014,12,10,ATF,class,S7,Narcotics,8,2.0
+2014,12,10,ATF,total,ALL,Total,491,
+2015,16,16,AAF,class,S1,Anabolic Agents,1728,50.0
+2015,16,16,AAF,class,S6,Stimulants,528,15.0
+2015,16,16,AAF,class,S5,Diuretics and Other Masking Agents,428,12.0
+2015,16,16,AAF,class,S9,Glucocorticosteroids,215,6.0
+2015,16,16,AAF,class,S4,Hormone and Metabolic Modulators,152,4.0
+2015,16,16,AAF,class,S8,Cannabinoids,127,4.0
+2015,16,16,AAF,class,S3,Beta-2 Agonists,115,3.0
+2015,16,16,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",98,3.0
+2015,16,16,AAF,class,S7,Narcotics,21,1.0
+2015,16,16,AAF,class,P2,Beta-Blockers,19,1.0
+2015,16,16,AAF,class,M2,Chemical and Physical Manipulation,1,0.03
+2015,16,16,AAF,class,P1,Alcohol,0,0.0
+2015,16,16,AAF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2015,16,16,AAF,total,ALL,Total,3432,
+2015,17,16,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",1778,93.0
+2015,17,16,ATF,class,S1,Anabolic Agents,117,6.0
+2015,17,16,ATF,class,S7,Narcotics,6,0.3
+2015,17,16,ATF,class,S4,Hormone and Metabolic Modulators,3,0.2
+2015,17,16,ATF,class,S6,Stimulants,3,0.2
+2015,17,16,ATF,class,OTHER,Other,3,0.2
+2015,17,16,ATF,total,ALL,Total,1910,
+2016,19,20,AAF,class,S1,Anabolic Agents,1804,43.0
+2016,19,20,AAF,class,S4,Hormone and Metabolic Modulators,721,17.0
+2016,19,20,AAF,class,S6,Stimulants,568,13.0
+2016,19,20,AAF,class,S5,Diuretics and Other Masking Agents,499,12.0
+2016,19,20,AAF,class,S9,Glucocorticosteroids,184,4.0
+2016,19,20,AAF,class,S3,Beta-2 Agonists,172,4.0
+2016,19,20,AAF,class,S8,Cannabinoids,110,3.0
+2016,19,20,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",109,3.0
+2016,19,20,AAF,class,S7,Narcotics,49,1.0
+2016,19,20,AAF,class,P2,Beta-Blockers,14,0.3
+2016,19,20,AAF,class,M2,Chemical and Physical Manipulation,4,0.1
+2016,19,20,AAF,class,P1,Alcohol,0,0.0
+2016,19,20,AAF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2016,19,20,AAF,total,ALL,Total,4234,
+2016,20,20,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",460,79.0
+2016,20,20,ATF,class,S1,Anabolic Agents,116,20.0
+2016,20,20,ATF,class,S7,Narcotics,5,0.9
+2016,20,20,ATF,total,ALL,Total,581,
+2017,19,20,AAF,class,S1,Anabolic Agents,1813,44.0
+2017,19,20,AAF,class,S5,Diuretics and Other Masking Agents,614,15.0
+2017,19,20,AAF,class,S6,Stimulants,577,14.0
+2017,19,20,AAF,class,S4,Hormone and Metabolic Modulators,321,8.0
+2017,19,20,AAF,class,S9,Glucocorticosteroids,224,5.0
+2017,19,20,AAF,class,S8,Cannabinoids,154,4.0
+2017,19,20,AAF,class,S3,Beta-2 Agonists,157,4.0
+2017,19,20,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",130,3.0
+2017,19,20,AAF,class,S7,Narcotics,73,2.0
+2017,19,20,AAF,class,P2,Beta-Blockers,12,0.3
+2017,19,20,AAF,class,M2,Chemical and Physical Manipulation,1,0.02
+2017,19,20,AAF,class,P1,Alcohol,0,0.0
+2017,19,20,AAF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2017,19,20,AAF,total,ALL,Total,4076,
+2017,20,20,ATF,class,S1,Anabolic Agents,116,87.0
+2017,20,20,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",16,12.0
+2017,20,20,ATF,class,S9,Glucocorticosteroids,1,0.8
+2017,20,20,ATF,total,ALL,Total,133,
+2018,19,21,AAF,class,S1,Anabolic Agents,1823,44.0
+2018,19,21,AAF,class,S6,Stimulants,605,15.0
+2018,19,21,AAF,class,S5,Diuretics and Other Masking Agents,589,14.0
+2018,19,21,AAF,class,S4,Hormone and Metabolic Modulators,350,9.0
+2018,19,21,AAF,class,S9,Glucocorticosteroids,284,7.0
+2018,19,21,AAF,class,S3,Beta-2 Agonists,164,4.0
+2018,19,21,AAF,class,S8,Cannabinoids,141,3.0
+2018,19,21,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",115,3.0
+2018,19,21,AAF,class,S7,Narcotics,24,1.0
+2018,19,21,AAF,class,P1,Beta-Blockers,18,0.4
+2018,19,21,AAF,class,M1,Enhancement of Oxygen Transfer,3,0.07
+2018,19,21,AAF,class,M2,Chemical and Physical Manipulation,1,0.02
+2018,19,21,AAF,total,ALL,Total,4117,
+2018,20,21,ATF,class,S1,Anabolic Agents,168,64.0
+2018,20,21,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",82,31.0
+2018,20,21,ATF,class,S4,Hormone and Metabolic Modulators,1,0.4
+2018,20,21,ATF,class,S5,Diuretics and Masking Agents,1,0.4
+2018,20,21,ATF,class,S9,Glucocorticosteroids,1,0.4
+2018,20,21,ATF,class,M1,Manipulation of Blood and Blood Components,5,2.0
+2018,20,21,ATF,class,M2,Chemical and Physical Manipulation,3,1.0
+2018,20,21,ATF,class,OTHER,Other,1,0.4
+2018,20,21,ATF,total,ALL,Total,262,
+2019,17,21,AAF,class,S1,Anabolic Agents,1825,44.0
+2019,17,21,AAF,class,S6,Stimulants,611,15.0
+2019,17,21,AAF,class,S5,Diuretics and Other Masking Agents,677,16.0
+2019,17,21,AAF,class,S4,Hormone and Metabolic Modulators,362,9.0
+2019,17,21,AAF,class,S9,Glucocorticosteroids,230,6.0
+2019,17,21,AAF,class,S3,Beta-2 Agonists,153,4.0
+2019,17,21,AAF,class,S8,Cannabinoids,130,3.0
+2019,17,21,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",138,3.0
+2019,17,21,AAF,class,S7,Narcotics,30,1.0
+2019,17,21,AAF,class,P1,Beta-Blockers,20,0.5
+2019,17,21,AAF,class,M1,Enhancement of Oxygen Transfer,2,0.05
+2019,17,21,AAF,class,M2,Chemical and Physical Manipulation,2,0.05
+2019,17,21,AAF,total,ALL,Total,4180,
+2019,18,21,ATF,class,S1,Anabolic Agents,322,82.0
+2019,18,21,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",56,14.0
+2019,18,21,ATF,class,OTHER,Other,7,1.8
+2019,18,21,ATF,class,M2,Chemical and Physical Manipulation,5,1.0
+2019,18,21,ATF,class,S9,Glucocorticosteroids,1,0.3
+2019,18,21,ATF,class,S4,Hormone and Metabolic Modulators,0,0.0
+2019,18,21,ATF,class,S5,Diuretics and Masking Agents,0,0.0
+2019,18,21,ATF,class,M1,Manipulation of Blood and Blood Components,0,0.0
+2019,18,21,ATF,total,ALL,Total,391,
+2020,17,20,AAF,class,S1,Anabolic Agents,704,47.0
+2020,17,20,AAF,class,S6,Stimulants,225,15.0
+2020,17,20,AAF,class,S5,Diuretics and Other Masking Agents,213,14.0
+2020,17,20,AAF,class,S4,Hormone and Metabolic Modulators,127,8.0
+2020,17,20,AAF,class,S9,Glucocorticosteroids,69,5.0
+2020,17,20,AAF,class,S3,Beta-2 Agonists,67,4.0
+2020,17,20,AAF,class,S8,Cannabinoids,42,3.0
+2020,17,20,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",48,3.0
+2020,17,20,AAF,class,S7,Narcotics,4,0.3
+2020,17,20,AAF,class,P1,Beta-Blockers,14,0.9
+2020,17,20,AAF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2020,17,20,AAF,class,M2,Chemical and Physical Manipulation,0,0.0
+2020,17,20,AAF,total,ALL,Total,1513,
+2020,18,20,ATF,class,S1,Anabolic Agents,174,80.0
+2020,18,20,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",40,18.0
+2020,18,20,ATF,class,M2,Chemical and Physical Manipulation,2,1.0
+2020,18,20,ATF,class,S9,Glucocorticosteroids,1,0.5
+2020,18,20,ATF,total,ALL,Total,217,
+2021,19,22,AAF,class,S1,Anabolic Agents,875,40.0
+2021,19,22,AAF,class,S6,Stimulants,348,16.0
+2021,19,22,AAF,class,S5,Diuretics and Other Masking Agents,310,14.0
+2021,19,22,AAF,class,S4,Hormone and Metabolic Modulators,247,11.0
+2021,19,22,AAF,class,S9,Glucocorticoids,124,6.0
+2021,19,22,AAF,class,S3,Beta-2 Agonists,68,3.0
+2021,19,22,AAF,class,S8,Cannabinoids,92,4.0
+2021,19,22,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",98,4.0
+2021,19,22,AAF,class,S7,Narcotics,22,1.0
+2021,19,22,AAF,class,P1,Beta-Blockers,9,0.4
+2021,19,22,AAF,class,M1,Enhancement of Oxygen Transfer,4,0.2
+2021,19,22,AAF,class,M2,Chemical and Physical Manipulation,0,0.0
+2021,19,22,AAF,total,ALL,Total,2197,
+2021,20,22,ATF,class,S1.2,Other Anabolic Agents,113,36.0
+2021,20,22,ATF,class,S1.1,Anabolic Agents,109,35.0
+2021,20,22,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",79,25.0
+2021,20,22,ATF,class,S5,Diuretics and Other Masking Agents,10,3.0
+2021,20,22,ATF,class,S4,Hormone and Metabolic Modulators,1,0.3
+2021,20,22,ATF,class,S7,Narcotics,1,0.3
+2021,20,22,ATF,class,S9,Glucocorticoids,1,0.3
+2021,20,22,ATF,class,M2,Chemical and Physical Manipulation,1,0.3
+2021,20,22,ATF,total,ALL,Total,315,
+2022,19,22,AAF,class,S1,Anabolic Agents,1124,42.0
+2022,19,22,AAF,class,S5,Diuretics and Other Masking Agents,419,16.0
+2022,19,22,AAF,class,S6,Stimulants,412,15.0
+2022,19,22,AAF,class,S4,Hormone and Metabolic Modulators,288,11.0
+2022,19,22,AAF,class,S8,Cannabinoids,134,5.0
+2022,19,22,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",113,4.0
+2022,19,22,AAF,class,S9,Glucocorticoids,73,3.0
+2022,19,22,AAF,class,S3,Beta-2 Agonists,67,3.0
+2022,19,22,AAF,class,S7,Narcotics,33,1.0
+2022,19,22,AAF,class,P1,Beta-Blockers,14,0.5
+2022,19,22,AAF,class,M2,Chemical and Physical Manipulation,3,0.1
+2022,19,22,AAF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2022,19,22,AAF,total,ALL,Total,2680,
+2022,20,22,ATF,class,S1.2,Other Anabolic Agents,167,42.0
+2022,20,22,ATF,class,S1.1,Anabolic Agents,153,39.0
+2022,20,22,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",62,16.0
+2022,20,22,ATF,class,S5,Diuretics and Other Masking Agents,9,2.0
+2022,20,22,ATF,class,S6,Stimulants,1,0.3
+2022,20,22,ATF,class,S9,Glucocorticoids,1,0.3
+2022,20,22,ATF,class,M1,Manipulation of blood and blood components,1,0.3
+2022,20,22,ATF,class,M2,Chemical and Physical Manipulation,1,0.3
+2022,20,22,ATF,total,ALL,Total,395,
+2023,22,23,AAF,class,S1,Anabolic Agents,1372,42.0
+2023,22,23,AAF,class,S5,Diuretics and Other Masking Agents,533,16.0
+2023,22,23,AAF,class,S6,Stimulants,464,14.0
+2023,22,23,AAF,class,S4,Hormone and Metabolic Modulators,323,10.0
+2023,22,23,AAF,class,S8,Cannabinoids,136,4.0
+2023,22,23,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",169,5.0
+2023,22,23,AAF,class,S9,Glucocorticoids,147,5.0
+2023,22,23,AAF,class,S3,Beta-2 Agonists,62,2.0
+2023,22,23,AAF,class,S7,Narcotics,40,1.0
+2023,22,23,AAF,class,P1,Beta-Blockers,20,0.6
+2023,22,23,AAF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2023,22,23,AAF,class,M2,Chemical and Physical Manipulation,0,0.0
+2023,22,23,AAF,class,M3,Gene and Cell Doping,0,0.0
+2023,22,23,AAF,total,ALL,Total,3266,
+2023,23,23,ATF,class,S1.1,Anabolic Agents,154,34.0
+2023,23,23,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",143,31.0
+2023,23,23,ATF,class,S1.2,Other Anabolic Agents,134,29.0
+2023,23,23,ATF,class,S5,Diuretics and Other Masking Agents,21,5.0
+2023,23,23,ATF,class,M2,Chemical and Physical Manipulation,4,0.9
+2023,23,23,ATF,class,S4,Glucocorticoids,2,0.4
+2023,23,23,ATF,total,ALL,Total,458,
+2024,22,23,AAF,class,S1,Anabolic Agents,1172,37.0
+2024,22,23,AAF,class,S5,Diuretics and Other Masking Agents,538,17.0
+2024,22,23,AAF,class,S6,Stimulants,495,16.0
+2024,22,23,AAF,class,S4,Hormone and Metabolic Modulators,281,9.0
+2024,22,23,AAF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",195,6.0
+2024,22,23,AAF,class,S1.2,Other Anabolic Agents,151,5.0
+2024,22,23,AAF,class,S8,Cannabinoids,145,5.0
+2024,22,23,AAF,class,S9,Glucocorticoids,79,2.0
+2024,22,23,AAF,class,S3,Beta-2 Agonists,63,2.0
+2024,22,23,AAF,class,S7,Narcotics,42,1.0
+2024,22,23,AAF,class,P1,Beta-Blockers,10,0.3
+2024,22,23,AAF,class,M2,Chemical and Physical Manipulation,2,0.1
+2024,22,23,AAF,class,M1,Enhancement of Oxygen Transfer,0,0.0
+2024,22,23,AAF,class,M3,Gene and Cell Doping,0,0.0
+2024,22,23,AAF,total,ALL,Total,3173,
+2024,23,23,ATF,class,S1.2,Other Anabolic Agents,189,39.0
+2024,23,23,ATF,class,S1.1,Anabolic Agents,165,34.0
+2024,23,23,ATF,class,S2,"Peptide Hormones, Growth Factors and Related Substances",100,20.0
+2024,23,23,ATF,class,S5,Diuretics and Other Masking Agents,28,6.0
+2024,23,23,ATF,class,M2,Chemical and Physical Manipulation,5,1.0
+2024,23,23,ATF,class,S4,Hormone and Metabolic Modulators,1,0.2
+2024,23,23,ATF,total,ALL,Total,488,

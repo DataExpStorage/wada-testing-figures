@@ -1,0 +1,26 @@
+year,table_no,page,block,row_type,lab,lab_city,lab_country,lab_label_raw,footnotes,urine_ic_samples,urine_ic_atf,urine_ic_aaf,urine_ooc_samples,urine_ooc_atf,urine_ooc_aaf,blood_ic_samples,blood_ic_atf,blood_ic_aaf,blood_ooc_samples,blood_ooc_atf,blood_ooc_aaf,total_samples
+2013,7,6,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,2498,2,101,30184,129,249,0,0,0,114,0,0,32796
+2013,7,6,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,8748,6,199,2057,2,3,1310,1,0,0,0,0,12115
+2013,7,6,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,1055,13,81,15968,242,356,2,0,0,429,0,0,17454
+2013,7,6,0,total,TOTAL,,,,,12301,21,381,48209,373,608,1312,1,0,543,0,0,62365
+2013,7,6,1,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",*,280,0,5,0,0,0,112,0,0,0,0,0,392
+2014,7,6,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,2083,5,69,30040,204,234,0,0,0,615,0,0,32738
+2014,7,6,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,10800,17,0,387,7,0,1580,0,0,28,0,0,12795
+2014,7,6,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,698,0,46,18172,12,493,18,0,0,1121,1,0,20009
+2014,7,6,0,total,TOTAL,,,,,13581,22,115,48599,223,727,1598,0,0,1764,1,0,65542
+2015,7,7,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,3354,5,145,26568,123,253,0,0,0,1520,0,0,31442
+2015,7,7,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,10759,43,0,4093,23,1,0,0,0,1627,0,0,16479
+2015,7,7,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,732,0,50,22721,4,838,151,0,0,2432,0,0,26036
+2015,7,7,0,total,TOTAL,,,,,14845,48,195,53382,150,1092,151,0,0,5579,0,0,73957
+2016,4,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,449,0,47,23587,27,986,0,0,0,2702,0,0,26738
+2016,4,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,11031,0,243,3615,2,80,0,0,0,1642,0,0,16288
+2016,4,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,2572,0,125,23805,8,309,0,0,0,1648,0,0,28025
+2016,4,5,0,total,TOTAL,,,,,14052,0,415,51007,37,1375,0,0,0,5992,0,0,71051
+2017,4,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,476,0,36,24440,0,1015,2,0,0,2748,0,0,27666
+2017,4,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,13150,3,300,4989,0,80,0,0,0,2281,0,0,20420
+2017,4,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,2058,0,121,25011,23,295,0,0,0,1663,0,0,28732
+2017,4,5,0,total,TOTAL,,,,,15684,3,457,54440,23,1390,2,0,0,6692,0,0,76818
+2018,4,5,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,635,0,34,27408,0,1229,8,0,0,2746,0,0,30797
+2018,4,5,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,13450,0,279,5199,0,116,0,0,0,2331,0,0,20980
+2018,4,5,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,2328,0,112,24786,12,356,0,0,0,1772,0,0,28886
+2018,4,5,0,total,TOTAL,,,,,16413,0,425,57393,12,1701,8,0,0,6849,0,0,80663

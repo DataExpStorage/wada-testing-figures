@@ -1,0 +1,416 @@
+year,lab,lab_city,lab_country,abp_only,not_accredited,ic_samples,ooc_samples,abp_samples,lab_report_abp_samples
+2013,"Almaty, Kazakhstan",Almaty,Kazakhstan,,,0,31,31,31
+2013,"Athens, Greece",Athens,Greece,,yes,,,,
+2013,"Bangkok, Thailand",Bangkok,Thailand,,yes,,,,
+2013,"Barcelona, Spain",Barcelona,Spain,,,183,1023,1206,1206
+2013,"Beijing, China",Beijing,China,,,148,392,540,540
+2013,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,143,188,331,331
+2013,"Bogota, Colombia",Bogota,Colombia,,,0,14,14,14
+2013,"Bucharest, Romania",Bucharest,Romania,,yes,,,,
+2013,"Cologne, Germany",Cologne,Germany,,,69,2530,2599,2599
+2013,"Copenhagen, Denmark",Copenhagen,Denmark,yes,,3,29,32,
+2013,"Dresden, Germany",Dresden,Germany,,,13,2428,2441,2441
+2013,"Ghent, Belgium",Ghent,Belgium,,,86,312,398,398
+2013,"Havana, Cuba",Havana,Cuba,,yes,,,,
+2013,"Helsinki, Finland",Helsinki,Finland,,,24,348,372,372
+2013,"JCAC, Japan",JCAC (mobile unit),Japan,yes,,0,0,0,
+2013,"Lausanne, Switzerland",Lausanne,Switzerland,,,1324,1406,2730,2730
+2013,"Lisbon, Portugal",Lisbon,Portugal,,,1,514,515,515
+2013,"London, UK",London,UK,,,4,441,445,445
+2013,"Los Angeles, USA",Los Angeles,USA,,yes,,,,
+2013,"Madrid, Spain",Madrid,Spain,,,0,112,112,112
+2013,"Mexico City, Mexico",Mexico City,Mexico,,,0,27,27,27
+2013,"Montreal, Canada",Montreal,Canada,,,201,373,574,574
+2013,"Moscow, Russia",Moscow,Russia,,,587,3466,4053,4053
+2013,"New Delhi, India",New Delhi,India,,,8,6,14,14
+2013,"Oslo, Norway",Oslo,Norway,,,160,625,785,785
+2013,"Paris, France",Paris,France,,,239,1359,1598,1598
+2013,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,yes,,,,
+2013,"Rome, Italy",Rome,Italy,,,200,179,379,379
+2013,"Salt Lake City, USA",Salt Lake City,USA,,,151,1351,1502,1502
+2013,"Seibersdorf, Austria",Seibersdorf,Austria,,,21,647,668,668
+2013,"Seoul, Korea",Seoul,Korea,,,62,91,153,153
+2013,"Stockholm, Sweden",Stockholm,Sweden,,yes,,,,
+2013,"Sydney, Australia",Sydney,Australia,,,151,1554,1705,1705
+2013,"Tokyo, Japan",Tokyo,Japan,,,6,66,72,72
+2013,"Warsaw, Poland",Warsaw,Poland,,,51,530,581,581
+2014,"Almaty, Kazakhstan",Almaty,Kazakhstan,,,50,109,159,159
+2014,"Athens, Greece",Athens,Greece,,yes,,,,
+2014,"Bangkok, Thailand",Bangkok,Thailand,,yes,,,,
+2014,"Barcelona, Spain",Barcelona,Spain,,,26,533,559,559
+2014,"Beijing, China",Beijing,China,,,1,95,96,96
+2014,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,101,164,265,265
+2014,"Bogota, Colombia",Bogota,Colombia,,,60,225,285,285
+2014,"Bucharest, Romania",Bucharest,Romania,,,0,2,2,2
+2014,"Cologne, Germany",Cologne,Germany,,,321,2782,3103,3103
+2014,"Copenhagen, Denmark",Copenhagen,Denmark,yes,,1,183,184,
+2014,"Doha, Qatar",Doha,Qatar,,,1,69,70,
+2014,"Dresden, Germany",Dresden,Germany,,,307,1654,1961,1961
+2014,"Ghent, Belgium",Ghent,Belgium,,,236,464,700,700
+2014,"Havana, Cuba",Havana,Cuba,,yes,,,,
+2014,"Helsinki, Finland",Helsinki,Finland,,,10,287,297,297
+2014,"JCAC, Japan",JCAC (mobile unit),Japan,yes,,0,11,11,
+2014,"Lausanne, Switzerland",Lausanne,Switzerland,,,1676,1979,3655,3655
+2014,"Lisbon, Portugal",Lisbon,Portugal,,,0,249,249,249
+2014,"London, UK",London,UK,,,11,716,727,727
+2014,"Los Angeles, USA",Los Angeles,USA,,yes,,,,
+2014,"Madrid, Spain",Madrid,Spain,,,452,346,798,798
+2014,"Mexico City, Mexico",Mexico City,Mexico,,,22,4,26,26
+2014,"Montreal, Canada",Montreal,Canada,,,240,472,712,712
+2014,"Moscow, Russia",Moscow,Russia,,,456,1139,1595,1595
+2014,"Sochi, Russia",Sochi,Russia,,,52,59,111,111
+2014,"New Delhi, India",New Delhi,India,,,0,74,74,74
+2014,"Oslo, Norway",Oslo,Norway,,,112,649,761,761
+2014,"Paris, France",Paris,France,,,268,1364,1632,1632
+2014,"Rome, Italy",Rome,Italy,,,49,290,339,339
+2014,"Salt Lake City, USA",Salt Lake City,USA,,,126,1669,1795,1795
+2014,"Seibersdorf, Austria",Seibersdorf,Austria,,,34,748,782,782
+2014,"Seoul, Korea",Seoul,Korea,,,2,45,47,47
+2014,"Stockholm, Sweden",Stockholm,Sweden,,,0,163,163,163
+2014,"Sydney, Australia",Sydney,Australia,,,36,1022,1058,1058
+2014,"Tokyo, Japan",Tokyo,Japan,,,37,188,225,225
+2014,"Warsaw, Poland",Warsaw,Poland,,,50,358,408,408
+2015,"Almaty, Kazakhstan",Almaty,Kazakhstan,,,63,109,172,172
+2015,"Ankara, Turkey",Ankara,Turkey,,,0,0,0,
+2015,"Athens, Greece",Athens,Greece,,,0,0,0,
+2015,"Bangkok, Thailand",Bangkok,Thailand,,,0,0,0,
+2015,"Barcelona, Spain",Barcelona,Spain,,,274,592,866,866
+2015,"Beijing, China",Beijing,China,,,0,1240,1240,1240
+2015,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,109,318,427,427
+2015,"Bogota, Colombia",Bogota,Colombia,,,25,123,148,148
+2015,"Bucharest, Romania",Bucharest,Romania,,,26,20,46,46
+2015,"Cologne, Germany",Cologne,Germany,,,262,3371,3633,3633
+2015,"Copenhagen, Denmark",Copenhagen,Denmark,yes,,14,211,225,
+2015,"New Delhi, India",New Delhi,India,,,59,191,250,250
+2015,"Doha, Qatar",Doha,Qatar,,,30,102,132,132
+2015,"Dresden, Germany",Dresden,Germany,,,85,1239,1324,1324
+2015,"Ghent, Belgium",Ghent,Belgium,,,67,1128,1195,1195
+2015,"Havana, Cuba",Havana,Cuba,,,0,0,0,
+2015,"Helsinki, Finland",Helsinki,Finland,,,15,419,434,434
+2015,"JCAC, Japan",JCAC (mobile unit),Japan,yes,,0,11,11,
+2015,"Lausanne, Switzerland",Lausanne,Switzerland,,,1107,1667,2774,2774
+2015,"Lisbon, Portugal",Lisbon,Portugal,,,11,618,629,629
+2015,"London, UK",London,UK,,,18,714,732,732
+2015,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,
+2015,"Madrid, Spain",Madrid,Spain,,,159,510,669,669
+2015,"Montreal, Canada",Montreal,Canada,,,231,503,734,734
+2015,"Moscow, Russia",Moscow,Russia,,,222,1389,1611,1611
+2015,"Oslo, Norway",Oslo,Norway,,,19,603,622,622
+2015,"Paris, France",Paris,France,,,729,948,1677,1677
+2015,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,2,99,101,101
+2015,"Rome, Italy",Rome,Italy,,,177,239,416,416
+2015,"Seibersdorf, Austria",Seibersdorf,Austria,,,26,751,777,777
+2015,"Seoul, Korea",Seoul,Korea,,,0,50,50,50
+2015,"Stockholm, Sweden",Stockholm,Sweden,,,39,437,476,476
+2015,"Sydney, Australia",Sydney,Australia,,,191,1106,1297,1297
+2015,"Mexico City, Mexico",Mexico City,Mexico,,,0,0,0,0
+2015,"Tokyo, Japan",Tokyo,Japan,,,8,151,159,159
+2015,"Salt Lake City, USA",Salt Lake City,USA,,,251,1718,1969,1969
+2015,"Warsaw, Poland",Warsaw,Poland,,,36,122,158,158
+2015,"Auckland, New Zealand",Auckland,New Zealand,yes,,0,58,58,
+2016,"Almaty, Kazakhstan",Almaty,Kazakhstan,,,39,15,54,54
+2016,"Auckland, New Zealand",Auckland,New Zealand,yes,,0,88,88,
+2016,"Ankara, Turkey",Ankara,Turkey,,,0,0,0,0
+2016,"Athens, Greece",Athens,Greece,,,0,0,0,0
+2016,"Bangkok, Thailand",Bangkok,Thailand,,,0,0,0,0
+2016,"Barcelona, Spain",Barcelona,Spain,,,153,1329,1482,1482
+2016,"Beijing, China",Beijing,China,,,0,551,551,551
+2016,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,66,320,386,386
+2016,"Bogota, Colombia",Bogota,Colombia,,,44,144,188,188
+2016,"Bucharest, Romania",Bucharest,Romania,,,72,21,93,93
+2016,"Cologne, Germany",Cologne,Germany,,,581,4697,5278,5278
+2016,"New Delhi, India",New Delhi,India,,,0,34,34,34
+2016,"Doha, Qatar",Doha,Qatar,,,127,210,337,337
+2016,"Dresden, Germany",Dresden,Germany,,,127,978,1105,1105
+2016,"Ghent, Belgium",Ghent,Belgium,,,227,1234,1461,1461
+2016,"Havana, Cuba",Havana,Cuba,,,0,0,0,0
+2016,"Helsinki, Finland",Helsinki,Finland,,,12,410,422,422
+2016,"JCAC, Japan",JCAC (mobile unit),Japan,yes,,0,9,9,
+2016,"Lausanne, Switzerland",Lausanne,Switzerland,,,963,1740,2703,2703
+2016,"Lisbon, Portugal",Lisbon,Portugal,,,0,168,168,168
+2016,"London, UK",London,UK,,,20,777,797,797
+2016,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2016,"Madrid, Spain",Madrid,Spain,,,50,287,337,337
+2016,"Montreal, Canada",Montreal,Canada,,,192,683,875,875
+2016,"Moscow, Russia",Moscow,Russia,,,9,702,711,
+2016,"Oslo, Norway",Oslo,Norway,,,33,1133,1166,1166
+2016,"Paris, France",Paris,France,,,802,1304,2106,2106
+2016,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,56,660,716,716
+2016,"Rome, Italy",Rome,Italy,,,122,405,527,527
+2016,"Seibersdorf, Austria",Seibersdorf,Austria,,,44,1223,1267,1267
+2016,"Seoul, Korea",Seoul,Korea,,,97,100,197,197
+2016,"Stockholm, Sweden",Stockholm,Sweden,,,9,545,554,554
+2016,"Sydney, Australia",Sydney,Australia,,,29,1371,1400,1400
+2016,"Mexico City, Mexico",Mexico City,Mexico,,,0,11,11,11
+2016,"Tokyo, Japan",Tokyo,Japan,,,6,217,223,223
+2016,"Salt Lake City, USA",Salt Lake City,USA,,,81,2492,2573,2573
+2016,"Warsaw, Poland",Warsaw,Poland,,,38,316,354,354
+2017,"Ankara, Turkey",Ankara,Turkey,,,126,141,267,267
+2017,"Auckland, New Zealand",Auckland,New Zealand,yes,,0,135,135,
+2017,"Athens, Greece",Athens,Greece,,,0,0,0,0
+2017,"Bangkok, Thailand",Bangkok,Thailand,,,0,0,0,0
+2017,"Barcelona, Spain",Barcelona,Spain,,,157,1512,1669,1669
+2017,"Beijing, China",Beijing,China,,,104,777,881,881
+2017,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,42,362,404,
+2017,"Bogota, Colombia",Bogota,Colombia,,,0,88,88,88
+2017,"Bucharest, Romania",Bucharest,Romania,,,0,12,12,12
+2017,"Cologne, Germany",Cologne,Germany,,,98,4313,4411,4411
+2017,"New Delhi, India",New Delhi,India,,,8,37,45,45
+2017,"Doha, Qatar",Doha,Qatar,,,29,25,54,54
+2017,"Dresden, Germany",Dresden,Germany,,,38,1958,1996,1996
+2017,"Ghent, Belgium",Ghent,Belgium,,,378,1281,1659,1659
+2017,"Havana, Cuba",Havana,Cuba,,,0,0,0,0
+2017,"Helsinki, Finland",Helsinki,Finland,,,22,518,540,540
+2017,"Lausanne, Switzerland",Lausanne,Switzerland,,,957,2086,3043,3043
+2017,"Lisbon, Portugal",Lisbon,Portugal,,,0,0,0,
+2017,"London, UK",London,UK,,,13,799,812,811
+2017,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2017,"Madrid, Spain",Madrid,Spain,,,173,458,631,631
+2017,"Montreal, Canada",Montreal,Canada,,,71,541,612,612
+2017,"Moscow, Russia",Moscow,Russia,,,54,1011,1065,
+2017,"Oslo, Norway",Oslo,Norway,,,147,1295,1442,1442
+2017,"Paris, France",Paris,France,,,338,698,1036,1036
+2017,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,3,248,251,251
+2017,"Rome, Italy",Rome,Italy,,,251,458,709,709
+2017,"Seibersdorf, Austria",Seibersdorf,Austria,,,373,1317,1690,1690
+2017,"Seoul, Korea",Seoul,Korea,,,67,132,199,199
+2017,"Stockholm, Sweden",Stockholm,Sweden,,,4,1119,1123,1123
+2017,"Sydney, Australia",Sydney,Australia,,,62,1051,1113,1113
+2017,"Mexico City, Mexico",Mexico City,Mexico,,,0,3,3,3
+2017,"Tokyo, Japan",Tokyo,Japan,,,0,264,264,264
+2017,"Salt Lake City, USA",Salt Lake City,USA,,,74,2551,2625,2624
+2017,"Warsaw, Poland",Warsaw,Poland,,,39,312,351,351
+2018,"Ankara, Turkey",Ankara,Turkey,,,206,372,578,578
+2018,"Auckland, New Zealand",Auckland,New Zealand,yes,,0,119,119,
+2018,"Athens, Greece",Athens,Greece,,,0,0,0,0
+2018,"Bangkok, Thailand",Bangkok,Thailand,,,0,0,0,0
+2018,"Barcelona, Spain",Barcelona,Spain,,,211,1318,1529,1529
+2018,"Beijing, China",Beijing,China,,,2,930,932,932
+2018,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,12,555,567,567
+2018,"Bogota, Colombia",Bogota,Colombia,,,0,118,118,118
+2018,"Bucharest, Romania",Bucharest,Romania,,,0,0,0,
+2018,"Cairo, Egypt",Cairo,Egypt,yes,,0,25,25,
+2018,"Cologne, Germany",Cologne,Germany,,,441,3355,3796,3796
+2018,"New Delhi, India",New Delhi,India,,,1,33,34,34
+2018,"Doha, Qatar",Doha,Qatar,,,11,87,98,98
+2018,"Dresden, Germany",Dresden,Germany,,,212,1569,1781,1781
+2018,"Ghent, Belgium",Ghent,Belgium,,,312,1096,1408,1408
+2018,"Havana, Cuba",Havana,Cuba,,,0,0,0,0
+2018,"Helsinki, Finland",Helsinki,Finland,,,19,499,518,518
+2018,"Lausanne, Switzerland",Lausanne,Switzerland,,,1024,3367,4391,4391
+2018,"Lisbon, Portugal",Lisbon,Portugal,,,0,0,0,
+2018,"London, UK",London,UK,,,22,871,893,893
+2018,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2018,"Madrid, Spain",Madrid,Spain,,,476,822,1298,1298
+2018,"Montreal, Canada",Montreal,Canada,,,22,730,752,752
+2018,"Moscow, Russia",Moscow,Russia,,,312,1451,1763,
+2018,"Nairobi, Kenya",Nairobi,Kenya,yes,,10,335,345,
+2018,"Oslo, Norway",Oslo,Norway,,,17,1113,1130,1130
+2018,"Paris, France",Paris,France,,,263,870,1133,1133
+2018,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,29,182,211,211
+2018,"Rome, Italy",Rome,Italy,,,163,386,549,549
+2018,"Seibersdorf, Austria",Seibersdorf,Austria,,,218,1404,1622,1622
+2018,"Seoul, Korea",Seoul,Korea,,,27,521,548,548
+2018,"Stockholm, Sweden",Stockholm,Sweden,,,4,1079,1083,1083
+2018,"Sydney, Australia",Sydney,Australia,,,3,781,784,784
+2018,"Mexico City, Mexico",Mexico City,Mexico,,,7,29,36,36
+2018,"Tokyo, Japan",Tokyo,Japan,,,0,279,279,279
+2018,"Salt Lake City, USA",Salt Lake City,USA,,,160,2356,2516,2516
+2018,"Warsaw, Poland",Warsaw,Poland,,,10,419,429,429
+2019,"Ankara, Turkey",Ankara,Turkey,,,90,258,348,348
+2019,"Auckland, New Zealand",Auckland,New Zealand,yes,,1,78,79,
+2019,"Athens, Greece",Athens,Greece,,,0,0,0,0
+2019,"Bangkok, Thailand",Bangkok,Thailand,,,0,0,0,0
+2019,"Barcelona, Spain",Barcelona,Spain,,,60,766,826,826
+2019,"Beijing, China",Beijing,China,,,36,1414,1450,1450
+2019,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,8,297,305,305
+2019,"Bucharest, Romania",Bucharest,Romania,,,54,64,118,118
+2019,"Cairo, Egypt",Cairo,Egypt,yes,,0,13,13,
+2019,"Cologne, Germany",Cologne,Germany,,,480,5432,5912,5912
+2019,"New Delhi, India",New Delhi,India,,,26,51,77,77
+2019,"Doha, Qatar",Doha,Qatar,,,86,828,914,914
+2019,"Dresden, Germany",Dresden,Germany,,,163,1180,1343,1343
+2019,"Ghent, Belgium",Ghent,Belgium,,,291,867,1158,1158
+2019,"Havana, Cuba",Havana,Cuba,,,0,0,0,0
+2019,"Helsinki, Finland",Helsinki,Finland,,,0,63,63,63
+2019,"Lausanne, Switzerland",Lausanne,Switzerland,,,854,2615,3469,3469
+2019,"London, UK",London,UK,,,37,1173,1210,1210
+2019,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2019,"Madrid, Spain",Madrid,Spain,,,424,1088,1512,1512
+2019,"Montreal, Canada",Montreal,Canada,,,224,844,1068,1068
+2019,"Moscow, Russia",Moscow,Russia,,,549,1957,2506,
+2019,"Nairobi, Kenya",Nairobi,Kenya,yes,,36,1271,1307,
+2019,"Oslo, Norway",Oslo,Norway,,,57,990,1047,1047
+2019,"Paris, France",Paris,France,,,495,1080,1575,1575
+2019,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,38,319,357,357
+2019,"Rome, Italy",Rome,Italy,,,58,661,719,719
+2019,"Seibersdorf, Austria",Seibersdorf,Austria,,,317,1368,1685,1685
+2019,"Seoul, Korea",Seoul,Korea,,,4,217,221,221
+2019,"Stockholm, Sweden",Stockholm,Sweden,,,73,1209,1282,1282
+2019,"Sydney, Australia",Sydney,Australia,,,3,1035,1038,1038
+2019,"Mexico City, Mexico",Mexico City,Mexico,,,0,21,21,21
+2019,"Tokyo, Japan",Tokyo,Japan,,,11,534,545,545
+2019,"Salt Lake City, USA",Salt Lake City,USA,,,209,3540,3749,3749
+2019,"Warsaw, Poland",Warsaw,Poland,,,125,359,484,484
+2020,"Ankara, Turkey",Ankara,Turkey,,,49,69,118,118
+2020,"Athens, Greece",Athens,Greece,,,0,0,0,
+2020,"Bangkok, Thailand",Bangkok,Thailand,,,0,0,0,
+2020,"Barcelona, Spain",Barcelona,Spain,,,102,488,590,590
+2020,"Beijing, China",Beijing,China,,,10,1572,1582,1582
+2020,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,0,115,115,115
+2020,"Bucharest, Romania",Bucharest,Romania,,,1,62,63,63
+2020,"Cairo, Egypt",Cairo,Egypt,yes,,0,13,13,
+2020,"Cologne, Germany",Cologne,Germany,,,283,3941,4224,4224
+2020,"New Delhi, India",New Delhi,India,,,0,0,0,
+2020,"Doha, Qatar",Doha,Qatar,,,0,46,46,46
+2020,"Dresden, Germany",Dresden,Germany,,,72,817,889,889
+2020,"Ghent, Belgium",Ghent,Belgium,,,112,1058,1170,1170
+2020,"Havana, Cuba",Havana,Cuba,,,0,1,1,1
+2020,"Helsinki, Finland",Helsinki,Finland,,,0,0,0,
+2020,"Lausanne, Switzerland",Lausanne,Switzerland,,,161,2529,2690,2690
+2020,"London, UK",London,UK,,,5,269,274,274
+2020,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2020,"Madrid, Spain",Madrid,Spain,,,204,733,937,937
+2020,"Montreal, Canada",Montreal,Canada,,,23,357,381,381
+2020,"Moscow, Russia",Moscow,Russia,,,16,70,86,
+2020,"Nairobi, Kenya",Nairobi,Kenya,yes,,28,1082,1110,
+2020,"Oslo, Norway",Oslo,Norway,,,64,788,852,852
+2020,"Paris, France",Paris,France,,,362,890,1252,1252
+2020,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,22,95,117,117
+2020,"Rome, Italy",Rome,Italy,,,32,286,318,318
+2020,"Seibersdorf, Austria",Seibersdorf,Austria,,,179,1195,1374,1374
+2020,"Seoul, Korea",Seoul,Korea,,,0,127,127,127
+2020,"Stockholm, Sweden",Stockholm,Sweden,,,131,1198,1329,1329
+2020,"Sydney, Australia",Sydney,Australia,,,38,1042,1080,1080
+2020,"Tokyo, Japan",Tokyo,Japan,,,0,384,384,384
+2020,"Salt Lake City, USA",Salt Lake City,USA,,,43,1255,1298,1298
+2020,"Warsaw, Poland",Warsaw,Poland,,,32,214,246,246
+2021,"Ankara, Turkey",Ankara,Turkey,,,29,213,242,242
+2021,"Bangkok, Thailand",Bangkok,Thailand,,,0,0,0,0
+2021,"Barcelona, Spain",Barcelona,Spain,,,16,997,1013,1013
+2021,"Beijing, China",Beijing,China,,,39,1496,1535,1535
+2021,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,2,78,80,80
+2021,"Bucharest, Romania",Bucharest,Romania,,,2,149,151,151
+2021,"Cairo, Egypt",Cairo,Egypt,yes,,0,97,97,
+2021,"Cologne, Germany",Cologne,Germany,,,405,4590,4995,4995
+2021,"New Delhi, India",New Delhi,India,,,0,0,0,
+2021,"Doha, Qatar",Doha,Qatar,,,8,227,235,235
+2021,"Dresden, Germany",Dresden,Germany,,,42,1033,1075,1075
+2021,"Ghent, Belgium",Ghent,Belgium,,,333,1788,2121,2121
+2021,"Havana, Cuba",Havana,Cuba,,,0,24,24,24
+2021,"Helsinki, Finland",Helsinki,Finland,,,17,330,347,347
+2021,"Lausanne, Switzerland",Lausanne,Switzerland,,,152,2688,2840,2840
+2021,"London, UK",London,UK,,,48,419,467,466
+2021,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2021,"Madrid, Spain",Madrid,Spain,,,251,864,1115,1115
+2021,"Montreal, Canada",Montreal,Canada,,,5,580,585,585
+2021,"Nairobi, Kenya",Nairobi,Kenya,yes,,6,1344,1350,
+2021,"Oslo, Norway",Oslo,Norway,,,86,865,951,951
+2021,"Paris, France",Paris,France,,,383,1100,1483,1483
+2021,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,23,154,177,177
+2021,"Rome, Italy",Rome,Italy,,,47,736,783,783
+2021,"Seibersdorf, Austria",Seibersdorf,Austria,,,341,2228,2569,2569
+2021,"Seoul, Korea",Seoul,Korea,,,0,165,165,165
+2021,"Stockholm, Sweden",Stockholm,Sweden,,,106,1245,1351,1351
+2021,"Sydney, Australia",Sydney,Australia,,,7,600,607,607
+2021,"Tokyo, Japan",Tokyo,Japan,,,18,1287,1305,1305
+2021,"Salt Lake City, USA",Salt Lake City,USA,,,20,2233,2253,2253
+2021,"Warsaw, Poland",Warsaw,Poland,,,308,597,905,905
+2022,"Ankara, Turkey",Ankara,Turkey,,,329,1161,1490,1490
+2022,"Bangkok, Thailand",Bangkok,Thailand,,,1,38,39,39
+2022,"Barcelona, Spain",Barcelona,Spain,,,20,872,892,892
+2022,"Beijing, China",Beijing,China,,,28,1835,1863,1863
+2022,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,6,244,250,250
+2022,"Bucharest, Romania",Bucharest,Romania,,,11,100,111,111
+2022,"Cairo, Egypt",Cairo,Egypt,yes,,1,181,182,
+2022,"Cologne, Germany",Cologne,Germany,,,123,3813,3936,3936
+2022,"New Delhi, India",New Delhi,India,,,7,161,168,168
+2022,"Doha, Qatar",Doha,Qatar,,,2,561,563,563
+2022,"Dresden, Germany",Dresden,Germany,,,55,1009,1064,1064
+2022,"Ghent, Belgium",Ghent,Belgium,,,61,1698,1759,1759
+2022,"Havana, Cuba",Havana,Cuba,,,0,86,86,86
+2022,"Helsinki, Finland",Helsinki,Finland,,,32,477,509,509
+2022,"Lausanne, Switzerland",Lausanne,Switzerland,,,160,2547,2707,2707
+2022,"Lisbon, Portugal",Lisbon,Portugal,,,2,14,16,16
+2022,"London, UK",London,UK,,,3,737,740,740
+2022,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2022,"Madrid, Spain",Madrid,Spain,,,199,1210,1409,1409
+2022,"Montreal, Canada",Montreal,Canada,,,0,425,425,425
+2022,"Nairobi, Kenya",Nairobi,Kenya,yes,,15,1094,1109,
+2022,"Oslo, Norway",Oslo,Norway,,,147,988,1135,1135
+2022,"Panama City, Panama",Panama City,Panama,yes,,1,85,86,
+2022,"Paris, France",Paris,France,,,438,1353,1791,1791
+2022,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,25,192,217,217
+2022,"Rome, Italy",Rome,Italy,,,181,607,788,788
+2022,"Seibersdorf, Austria",Seibersdorf,Austria,,,118,1650,1768,1768
+2022,"Seoul, Korea",Seoul,Korea,,,2,242,244,244
+2022,"Stockholm, Sweden",Stockholm,Sweden,,,23,534,557,557
+2022,"Sydney, Australia",Sydney,Australia,,,103,562,665,665
+2022,"Tokyo, Japan",Tokyo,Japan,,,4,551,555,555
+2022,"Salt Lake City, USA",Salt Lake City,USA,,,116,3231,3347,3347
+2022,"Warsaw, Poland",Warsaw,Poland,,,8,767,775,775
+2023,"Ankara, Turkey",Ankara,Turkey,,,442,1333,1775,1775
+2023,"Bangkok, Thailand",Bangkok,Thailand,,,0,99,99,99
+2023,"Barcelona, Spain",Barcelona,Spain,,,17,1160,1177,1177
+2023,"Beijing, China",Beijing,China,,,43,1447,1490,1490
+2023,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,5,385,390,390
+2023,"Bucharest, Romania",Bucharest,Romania,,,2,107,109,109
+2023,"Cairo, Egypt",Cairo,Egypt,yes,,0,165,165,
+2023,"Cologne, Germany",Cologne,Germany,,,93,3681,3774,3774
+2023,"New Delhi, India",New Delhi,India,,,0,188,188,188
+2023,"Doha, Qatar",Doha,Qatar,,,2,192,194,194
+2023,"Dresden, Germany",Dresden,Germany,,,126,1387,1513,1513
+2023,"Ghent, Belgium",Ghent,Belgium,,,44,1493,1537,1537
+2023,"Havana, Cuba",Havana,Cuba,,,0,76,76,76
+2023,"Helsinki, Finland",Helsinki,Finland,,,41,377,418,418
+2023,"Lausanne, Switzerland",Lausanne,Switzerland,,,65,2647,2712,2712
+2023,"Lisbon, Portugal",Lisbon,Portugal,,,399,361,760,760
+2023,"London, UK",London,UK,,,115,926,1041,1042
+2023,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2023,"Madrid, Spain",Madrid,Spain,,,239,1393,1632,1632
+2023,"Montreal, Canada",Montreal,Canada,,,1,670,671,671
+2023,"Nairobi, Kenya",Nairobi,Kenya,yes,,57,2983,3040,
+2023,"Oslo, Norway",Oslo,Norway,,,64,1155,1219,1219
+2023,"Panama City, Panama",Panama City,Panama,yes,,0,71,71,
+2023,"Paris, France",Paris,France,,,202,1390,1592,1592
+2023,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,6,265,271,271
+2023,"Rome, Italy",Rome,Italy,,,180,615,795,795
+2023,"Seibersdorf, Austria",Seibersdorf,Austria,,,123,2222,2345,2345
+2023,"Seoul, Korea",Seoul,Korea,,,1,279,280,280
+2023,"Stockholm, Sweden",Stockholm,Sweden,,,19,581,600,600
+2023,"Sydney, Australia",Sydney,Australia,,,15,751,766,766
+2023,"Tokyo, Japan",Tokyo,Japan,,,35,825,860,860
+2023,"Salt Lake City, USA",Salt Lake City,USA,,,11,2407,2418,2418
+2023,"Warsaw, Poland",Warsaw,Poland,,,11,627,638,638
+2024,"Ankara, Turkey",Ankara,Turkey,,,495,1564,2059,2059
+2024,"Bangkok, Thailand",Bangkok,Thailand,,,0,106,106,106
+2024,"Barcelona, Spain",Barcelona,Spain,,,33,1465,1498,1498
+2024,"Beijing, China",Beijing,China,,,49,1755,1804,1804
+2024,"Bloemfontein, South Africa",Bloemfontein,South Africa,,,1,398,399,399
+2024,"Bucharest, Romania",Bucharest,Romania,,,4,125,129,129
+2024,"Cairo, Egypt",Cairo,Egypt,yes,,0,90,90,
+2024,"Cologne, Germany",Cologne,Germany,,,280,3337,3617,3617
+2024,"New Delhi, India",New Delhi,India,,,0,318,318,318
+2024,"Doha, Qatar",Doha,Qatar,,,37,209,246,246
+2024,"Dresden, Germany",Dresden,Germany,,,13,942,955,955
+2024,"Ghent, Belgium",Ghent,Belgium,,,57,1764,1821,1821
+2024,"Havana, Cuba",Havana,Cuba,,,5,123,128,128
+2024,"Helsinki, Finland",Helsinki,Finland,,,20,409,429,429
+2024,"Lausanne, Switzerland",Lausanne,Switzerland,,,237,2496,2733,2734
+2024,"Lisbon, Portugal",Lisbon,Portugal,,,38,301,339,341
+2024,"London, UK",London,UK,,,17,685,702,702
+2024,"Los Angeles, USA",Los Angeles,USA,,,0,0,0,0
+2024,"Madrid, Spain",Madrid,Spain,,,283,1135,1418,1418
+2024,"Montreal, Canada",Montreal,Canada,,,5,676,681,681
+2024,"Nairobi, Kenya",Nairobi,Kenya,yes,,65,3861,3926,
+2024,"Oslo, Norway",Oslo,Norway,,,128,988,1116,1116
+2024,"Paris, France",Paris,France,,,98,2133,2231,2231
+2024,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,,31,249,280,280
+2024,"Rome, Italy",Rome,Italy,,,170,617,787,787
+2024,"Seibersdorf, Austria",Seibersdorf,Austria,,,89,1918,2007,2007
+2024,"Seoul, Korea",Seoul,Korea,,,1,290,291,291
+2024,"Stockholm, Sweden",Stockholm,Sweden,,,6,594,600,600
+2024,"Sydney, Australia",Sydney,Australia,,,37,648,685,685
+2024,"Tokyo, Japan",Tokyo,Japan,,,13,861,874,874
+2024,"Salt Lake City, USA",Salt Lake City,USA,,,11,2607,2618,2618
+2024,"Warsaw, Poland",Warsaw,Poland,,,14,839,853,853

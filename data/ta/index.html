@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data – Testing Authority Report</title><meta name="description" content="Cleaned, proofread and joined tables from WADA&#x27;s Testing Authority Report, 2013–2024.">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css"><style>
+:root{color-scheme:light dark;--ink:light-dark(#141a2e,#e8ebf5);--mute:light-dark(#5b6478,#a3aac0);--bg:light-dark(#fff,#0a0d18);
+--card:light-dark(#fff,#121728);--line:light-dark(#dde2ee,#262d44);--zone:light-dark(#eef2ff,#141b33);--link:light-dark(#1240e0,#8aa6ff)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif}
+a{color:var(--link)}header.strip{background:#1240e0;color:#fff;padding:28px 0 24px}header.strip a{color:#fff}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.2}
+h1{font-size:30px;margin:6px 0 8px}h2{font-size:22px;margin:34px 0 10px;padding-left:12px;border-left:4px solid #1240e0}
+h3{font-size:17px;margin:22px 0 6px}nav.top{font-size:14px;opacity:.95}nav.top a{margin-right:16px;text-decoration:none}
+nav.top a:hover{text-decoration:underline}.lede{max-width:820px;font-size:16px;opacity:.95;margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);display:block}
+.card .b{padding:14px 16px 16px}.card h3{margin:0 0 6px}.card p{margin:0;color:var(--mute);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0 14px}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute)}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}.zone{background:var(--zone);border-radius:10px;padding:14px 18px;margin:16px 0}
+.note{color:var(--mute);font-size:13.5px}code{font-size:.92em;background:var(--zone);padding:1px 4px;border-radius:4px}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:10px 0}summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;color:var(--mute);font-size:13px}
+.md table{display:block;overflow-x:auto}.md h1{font-size:24px}.md h2{font-size:19px}
+</style></head><body>
+<header class="strip"><div class="wrap"><nav class="top"><a href="../../index.html">Dashboards</a><a href="../../data/index.html">Data</a><a href="../../method/index.html">Method</a><a href="https://dataexpstorage.github.io/wada-reference-library/">WADA reference library</a></nav><h1>Data – Testing Authority Report</h1><p class="lede">Cleaned, proofread and joined tables from WADA's Testing Authority Report, 2013–2024.</p></div></header>
+<main class="wrap"><p>All files are UTF-8 CSV with a header row. Download them one by one, or the whole section as <a href="../ta.zip">ta.zip</a> (7.1 MB). Files over 25 MB are offered zipped. <b>joined</b> = the printed tables, cleaned and joined across 2013–2024; <b>derived</b> = figures computed from them (definitions below).</p><table><thead><tr><th>Folder</th><th>File</th><th class="n">Rows</th><th class="n">Size</th></tr></thead><tbody><tr><td>joined</td><td><a href="joined/ta_all_long.csv.zip">ta_all_long.csv</a> (zipped)</td><td class="n">521,430</td><td class="n">3.0 MB</td></tr><tr><td>joined</td><td><a href="joined/ta_by_year.csv">ta_by_year.csv</a></td><td class="n">2,046</td><td class="n">167 KB</td></tr><tr><td>joined</td><td><a href="joined/ta_category_long.csv">ta_category_long.csv</a></td><td class="n">29,085</td><td class="n">3.4 MB</td></tr><tr><td>joined</td><td><a href="joined/ta_category_wide.csv">ta_category_wide.csv</a></td><td class="n">2,085</td><td class="n">297 KB</td></tr><tr><td>joined</td><td><a href="joined/ta_names.csv">ta_names.csv</a></td><td class="n">979</td><td class="n">70 KB</td></tr><tr><td>joined</td><td><a href="joined/ta_sport_by_who.csv">ta_sport_by_who.csv</a></td><td class="n">1,303</td><td class="n">67 KB</td></tr><tr><td>joined</td><td><a href="joined/ta_sport_long.csv.zip">ta_sport_long.csv</a> (zipped)</td><td class="n">424,972</td><td class="n">2.3 MB</td></tr><tr><td>joined</td><td><a href="joined/ta_sport_wide.csv">ta_sport_wide.csv</a></td><td class="n">28,983</td><td class="n">4.8 MB</td></tr><tr><td>joined</td><td><a href="joined/ta_tests_by_ta.csv">ta_tests_by_ta.csv</a></td><td class="n">9,464</td><td class="n">828 KB</td></tr><tr><td>joined</td><td><a href="joined/ta_tests_long.csv">ta_tests_long.csv</a></td><td class="n">67,373</td><td class="n">9.6 MB</td></tr><tr><td>joined</td><td><a href="joined/ta_tests_wide.csv">ta_tests_wide.csv</a></td><td class="n">9,630</td><td class="n">1.6 MB</td></tr><tr><td>derived</td><td><a href="derived/nado_athletics_rank.csv">nado_athletics_rank.csv</a></td><td class="n">117</td><td class="n">9 KB</td></tr><tr><td>derived</td><td><a href="derived/nado_programme.csv">nado_programme.csv</a></td><td class="n">1,208</td><td class="n">118 KB</td></tr><tr><td>derived</td><td><a href="derived/nado_sport_year.csv">nado_sport_year.csv</a></td><td class="n">21,476</td><td class="n">1.8 MB</td></tr><tr><td>derived</td><td><a href="derived/programmes_by_year.csv">programmes_by_year.csv</a></td><td class="n">28</td><td class="n">2 KB</td></tr><tr><td>derived</td><td><a href="derived/who_by_sport_year.csv">who_by_sport_year.csv</a></td><td class="n">1,256</td><td class="n">73 KB</td></tr><tr><td>derived</td><td><a href="derived/who_olympic_by_year.csv">who_olympic_by_year.csv</a></td><td class="n">36</td><td class="n">2 KB</td></tr></tbody></table><h2>Data dictionary</h2><p class="note">Also as <a href="joined/data_dictionary.md">Markdown</a>.</p><div class="md"><h1>WADA Testing Figures – Testing Authority Report: data dictionary</h1>
+<p>Source: WADA <em>Anti-Doping Testing Figures</em> annual reports 2013–2024, Testing Authority Report
+section. <strong>Scope:</strong></p>
+<ul>
+<li>the category tables for <strong>ASOIF IFs</strong>, <strong>AIOWF/WOF IFs</strong> (2013: one combined "Olympic IFs" table),
+  <strong>NADOs</strong> ("NADOs and NOCs acting as a NADO" from 2019) and <strong>NOCs</strong> (own table 2013–2016);</li>
+<li>the <strong>per-sport tables</strong> "Sports governed by ASOIF IFs" and "… AIOWF/WOF IFs" (2013: "Olympic Sport – …"),
+  with <strong>every</strong> testing authority that tested the sport;</li>
+<li>the <strong>"Tests conducted per testing authority"</strong> tables (GC/C/IRMS, ERA/EPO, hGH, HBT, HBOC, GHRF, GnRH,
+  insulins, IGF-1, DBS, steroid esters, blood steroidal markers, endocrine profile); extracted in full and checked
+  against their Totals, but the joined files keep only ASOIF, AIOWF/WOF, NADO and NOC rows (plus the Totals rows).</li>
+<li>Table 1 (Summary) is extracted for checking only.</li>
+</ul>
+<p>Names are standardised together with the ABP section, from the printed names and ADAMS codes of both
+sections, so the two dashboards use the same names and labels (this linked the 2013 French national
+federations, printed without codes in the TA Report, to their later English names).</p>
+<h2>Conventions (all files)</h2>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>year</code>, <code>table_no</code>, <code>page</code></td>
+<td>Report year, table number in that year's Testing Authority Report, page in the <strong>original</strong> PDF.</td>
+</tr>
+<tr>
+<td><code>row_type</code></td>
+<td><code>ta</code> = one testing authority; <code>total</code> = the printed Totals row (kept for checking; <strong>sum <code>ta</code> rows</strong>).</td>
+</tr>
+<tr>
+<td><code>ta_label</code> / <code>ta</code></td>
+<td><code>ta_label</code> is the name as printed (footnote marks removed). <code>ta</code> is the standardised name: names are linked through the ADAMS code and a list of renames, and the most recent printed name is used unless a shorter display name is set. Examples: IAAF → IAAF - AIU → World Athletics (AIU); FINA → World Aquatics; FISA → World Rowing; ITU → World Triathlon; FIBT → IBSF; 2013 names without codes linked by hand (e.g. "United States Anti-Doping Agency" → "US Anti-Doping Agency").</td>
+</tr>
+<tr>
+<td><code>adams_code</code></td>
+<td>ADAMS code as printed: category tables from 2014, test and sport tables from 2015.</td>
+</tr>
+<tr>
+<td><code>category</code></td>
+<td><code>ASOIF</code>, <code>AIOWF</code> (WOF from 2023), <code>NADO</code>, <code>NOC</code>, or <code>OTHER</code> (IOC and major event organisers, regional ADOs, national federations, leagues, other ADOs). WADA prints the category in the per-sport and test tables only from 2019 (<code>ta_category_printed</code>: also <code>ARISF</code>, <code>AIMS</code>, <code>RADO</code>, <code>OTHER-CS</code>…, kept as printed).</td>
+</tr>
+<tr>
+<td><code>category_source</code></td>
+<td>How <code>category</code> was set: <code>printed</code> (2019+), <code>category table</code> (the TA appears in the same year's ASOIF / AIOWF / NADO / NOC table, matched by ADAMS code, or by name in 2013–2014) or <code>not in a category table</code> (→ <code>OTHER</code>); empty on Totals rows and in the category tables themselves.</td>
+</tr>
+<tr>
+<td>Counts</td>
+<td>A printed <code>-</code> or a blank cell means <strong>0</strong>.</td>
+</tr>
+<tr>
+<td>Percentages</td>
+<td>In percent units (<code>0.7</code> = 0.7 %). <code>-</code>, blank or <code>n/a</code> → <strong>empty</strong>.</td>
+</tr>
+<tr>
+<td>Empty cell in a joined file</td>
+<td>The column <strong>did not exist that year</strong> (ATF columns until 2020, DBS columns from 2021). Not the same as 0.</td>
+</tr>
+<tr>
+<td><code>matrix</code> / <code>competition</code></td>
+<td><code>urine</code>, <code>blood</code>, <code>dbs</code>; <code>ic</code>, <code>ooc</code>, <code>total</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2>Files</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Rows</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ta_category_wide.csv</code></td>
+<td>one per TA per category table</td>
+<td>As printed: urine/blood/DBS × IC/OOC × samples/ATF/AAF, <code>total_samples</code>, <code>pct_atf</code>, <code>pct_aaf</code>. <code>table_type</code>: <code>cat_if_olympic</code> (2013), <code>cat_if_asoif</code>, <code>cat_if_aiowf</code>, <code>cat_nado</code>, <code>cat_noc</code>.</td>
+</tr>
+<tr>
+<td><code>ta_sport_wide.csv</code></td>
+<td>one per TA per sport table</td>
+<td><code>group</code>, <code>sport</code>, <code>sport_label</code> (printed), the same count columns, <code>total_samples</code>, <code>pct_aaf</code>, and <code>pct_share</code> (2013 only: the bare "%" column, each TA's share of the sport's samples). <code>who</code>: see below.</td>
+</tr>
+<tr>
+<td><code>ta_tests_wide.csv</code></td>
+<td>one per TA per test table and matrix</td>
+<td><code>test</code> / <code>test_label</code>, <code>matrix</code>, <code>ic_samples</code>, <code>ic_aaf</code>, <code>ooc_samples</code>, <code>ooc_aaf</code>, <code>total_samples</code>, <code>total_aaf</code>, <code>pct_aaf</code>. Note that "samples" here are tests with that method.</td>
+</tr>
+<tr>
+<td><code>ta_*_long.csv</code>, <code>ta_all_long.csv</code></td>
+<td>one per value</td>
+<td>Tidy form of the three wide files: <code>metric</code> (<code>samples</code>, <code>atf</code>, <code>aaf</code>, <code>total_samples</code>…), <code>value</code>.</td>
+</tr>
+<tr>
+<td><code>ta_by_year.csv</code></td>
+<td>one per TA (category tables) per year</td>
+<td><code>samples</code>, <code>urine_samples</code>, <code>blood_samples</code>, <code>dbs_samples</code>, <code>ic_samples</code>, <code>ooc_samples</code>, <code>aaf</code>, <code>atf</code>, <code>pct_aaf</code> (recomputed), <code>specialised_tests</code> (sum over the test tables).</td>
+</tr>
+<tr>
+<td><code>ta_sport_by_who.csv</code></td>
+<td>one per sport × tester group × year</td>
+<td><code>who</code>, samples by matrix and competition, <code>aaf</code>, <code>n_testing_authorities</code>.</td>
+</tr>
+<tr>
+<td><code>ta_names.csv</code></td>
+<td>one per standardised testing authority</td>
+<td><code>categories</code>, <code>first_year</code>, <code>last_year</code>, latest <code>adams_code</code>; for NADOs and NOCs also <code>country</code> (IOC code), <code>short_name</code> and <code>label</code> (e.g. <code>ADAK (KEN)</code>, as used in the dashboard charts), and <code>other_printed_names</code> with the years each other name was printed.</td>
+</tr>
+<tr>
+<td><code>ta_tests_by_ta.csv</code></td>
+<td>one per TA × test × matrix × year</td>
+<td><code>tests</code>, <code>ic_tests</code>, <code>ooc_tests</code>, <code>aaf</code> (ASOIF, AIOWF, NADO and NOC rows only).</td>
+</tr>
+</tbody>
+</table>
+<h2>Tester groups (<code>who</code>)</h2>
+<table>
+<thead>
+<tr>
+<th><code>who</code></th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Own IF</code></td>
+<td>The international federation that governs the sport: Athletics → World Athletics (AIU), Cycling → UCI, Aquatics → World Aquatics…</td>
+</tr>
+<tr>
+<td><code>Other IF</code></td>
+<td>Another ASOIF or AIOWF/WOF federation testing in the sport (e.g. ITF rows in Table Tennis 2013).</td>
+</tr>
+<tr>
+<td><code>NADO</code></td>
+<td>National anti-doping organisation (from 2019 including NOCs acting as a NADO).</td>
+</tr>
+<tr>
+<td><code>NOC</code></td>
+<td>National Olympic Committee listed in WADA's NOC table (2013–2016).</td>
+</tr>
+<tr>
+<td><code>Other</code></td>
+<td>Everyone else (<code>category</code> = <code>OTHER</code>, <code>ARISF</code>, <code>AIMS</code>, <code>RADO</code>…).</td>
+</tr>
+</tbody>
+</table>
+<h2>Judgement calls</h2>
+<ul>
+<li><strong>2013 Olympic IFs</strong> are split into ASOIF and AIOWF by federation.</li>
+<li><strong>Categories before 2019</strong> come from the same year's category tables. A TA not listed in any of the four
+  category tables counts as <code>OTHER</code>, which includes national federations and Chinese sport bodies (e.g.
+  "CHN-National Federations in China") that do not appear separately from 2019. So the NADO and Other series
+  have a small break between 2018 and 2019.</li>
+<li><strong>NOCs 2013–2016</strong> stay a separate category (an editorial decision). A TA printed as NADO but listed in that
+  year's NOC table is <code>NOC</code>.</li>
+<li><strong>Italy:</strong> CONI (2013 "Comitato Olimpico Nazionale Italiano", 2014 "Italian National Olympic Committee",
+  listed in the NADO tables) is linked to NADO Italia ("Italian National Anti-Doping Agency", 2015+), because it
+  ran the Italian NADO until then.</li>
+<li><strong>One NADO per country</strong>: where a country's
+  anti-doping body was renamed or replaced and the bodies never appear in the same year, they are one <code>ta</code> under the
+  current name, e.g. Ethiopian Anti doping Organization (2016–2021) → Ethiopian Anti-doping Authority; Estonian
+  Anti-Doping Agency → Estonian Center for Integrity in Sports; ASADA → Sport Integrity Australia; Antidoping
+  Switzerland → Swiss Sport Integrity; Swedish Sports Confederation → Anti-Doping Sweden; Drug Free Sport NZ →
+  Integrity Sport and Recreation Commission; Indonesia (three bodies); Peru (three names); 44 groups in all. Name
+  variants of the same NOC in the 2013–2016 NOC tables are merged the same way. <strong>Kept separate</strong> because they
+  appear in the same years: Belgium (NADO Flanders, French Community, German-speaking Community, Brussels COCOM; the
+  German-speaking Community's 2013 "Ministerium der Deutschsprachige Gemeinschaft Belgien" is merged into NADO-DG
+  Eupen, editorial decision 2026-12-19), Mexico (CONADE and the Anti-Doping Committee, 2013–2016), Guatemala (NADO and NOC), Lebanon (2018), Mauritius
+  (ministry unit and NOC, 2022–2024), Puerto Rico, Suriname, Chinese Taipei and Mongolia (NOC and NADO in the same
+  year). <strong>Morocco</strong> is also kept apart: its National Olympic Committee (NOC table 2014–2016, NADO table 2019–2020)
+  is a different body from the Morocco Anti-Doping Agency (2021+), and merging would put the agency's name on NOC rows.
+  <code>other_printed_names</code> in <code>ta_names.csv</code> lists every earlier name with its years.</li>
+<li><strong>Kept apart on purpose</strong> (<code>no_link</code>): Ironman (World Triathlon Corporation) and World Triathlon (2022 mislabel);
+  US Anti-Doping Agency / IPC and Portugal / Finland (2024 steroid-ester table prints swapped codes).</li>
+<li><strong>% AAF:</strong> in some 2021–2024 rows WADA's printed % counts urine AAFs only (QA warning "% AAF urine only");
+  <code>ta_by_year.pct_aaf</code> is recomputed from all AAFs.</li>
+<li><strong>IF totals:</strong> an IF's category-table row covers all its testing; its per-sport rows can add up to less
+  (disciplines or events outside the Olympic sport tables). These are QA warnings, not errors.</li>
+</ul>
+<h2>Proofreading (see the Method page)</h2>
+<p>Checks: row totals (IC + OOC + matrices = Total), % AAF and % share, column sums against each Totals row,
+category Totals against Table 1 (Summary), each per-sport table's Totals against the Sport Report total for that
+sport, an IF's per-sport rows against its category row, and cross-year jumps.</p>
+<p>Result: <strong>0 unexplained errors</strong>. 24 source inconsistencies are kept as printed and listed on the Method page, e.g. 2014 Aquatics (UKAD and Anti-Doping Norway Totals swapped), 2022 China and
+Romania off by one, 2020 Summary off by one, and six sport-years where the Testing Authority and Sport reports
+differ by 2–15 samples (Athletics 2015: 30,306 vs 30,308). No overrides were needed.</p>
+<p><strong>ABP modules.</strong> The blood steroidal markers and endocrine profile test tables (2023–2024) stay in these files as printed, but the dashboard leaves them out of its special analyses: they are shown on the ABP dashboard as the BSP and END modules (see <code>data/abp/joined/data_dictionary.md</code>).</p>
+<p><strong>Dashboard (2026-12-19).</strong> Four sections: Summary statistics (who collects the samples in the focus sport, NADOs, IFs), Special analyses (one method across all testing authorities, with a year-by-year table and a heatmap), Testing authority profile (facts, special analyses by year, year-by-year table) and Raw data (rankings with their own year selector, an activity heatmap for IFs / NADOs / NOCs, a table for all testing authorities and the per-sport tester-group table). "Other testing authorities" in the special analyses is the printed Totals of <code>ta_tests_wide.csv</code> (row_type <code>total</code>) minus the IF, NADO and NOC rows. "Urine special tests" are special analysis tests on urine samples (<code>ta_tests_by_ta.csv</code>, matrix <code>urine</code>) summed over the methods, excluding GnRH; "per 100 urine" relates them to the urine samples of <code>ta_by_year.csv</code>. Rank (share) compares a testing authority with the others of its kind (IFs, NADOs or NOCs) by samples.</p>
+<p><strong>IFs and NADOs analysis (2026-12-19).</strong> The files in <code>data/ta/derived/</code> give IF vs NADO comparisons and the testing programmes of the NADOs with Athletics AAFs from these files, for the AAF dashboard; definitions in <code>data/ta/derived/README.md</code>.</p></div><h2>Derived figures</h2><p class="note">Also as <a href="derived/README.md">Markdown</a>.</p><div class="md"><h1>Derived Testing Authority figures: IFs and NADOs</h1>
+<p>These files are derived from the joined Testing Authority data (<code>data/ta/joined/</code>) for the "IFs and NADOs" section of the AAF dashboard ("WADA adverse analytical findings – what the lab data show"). WADA does not print these sums and shares, but each one adds up printed numbers; nothing here is estimated.</p>
+<h2>What the data can and cannot say</h2>
+<ul>
+<li>An AAF counts for the <strong>testing authority that ordered the test</strong>. WADA publishes neither the athletes' nationality nor substance classes by testing authority, so a NADO's AAFs are not "its country's athletes' AAFs".</li>
+<li>The per-sport tables cover the Olympic sports only (ASOIF and AIOWF/WOF), so a NADO's programme by sport is its <strong>Olympic-sport</strong> programme. Its whole programme (all sports, including non-Olympic ones) comes from the NADO category table and has no sport split.</li>
+<li>Special analyses per testing authority are printed for all sports together (no sport split).</li>
+</ul>
+<h2>Groups (editorial decision 2026-12-19)</h2>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Meaning (<code>who</code> in <code>data/ta/joined/ta_sport_wide.csv</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IF</td>
+<td>The sport's own international federation (<code>Own IF</code>), e.g. World Athletics (AIU), UCI</td>
+</tr>
+<tr>
+<td>NADO</td>
+<td>National anti-doping organisations; from 2019 including NOCs acting as a NADO (<code>NADO</code>)</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>NOCs 2013–2016, other federations, the IOC and major event organisers, others (<code>NOC</code>, <code>Other IF</code>, <code>Other</code>)</td>
+</tr>
+</tbody>
+</table>
+<p>Before 2019 WADA does not print the category of each testing authority; it comes from the same year's category tables, so the NADO / Other boundary shifts slightly in 2019 (see <code>data/ta/joined/data_dictionary.md</code>). Programme figures use the category tables: "IF" = all ASOIF + AIOWF/WOF members.</p>
+<p><strong>Top NADOs in Athletics:</strong> ranked by Athletics AAFs summed over 2013–2024 (India 379, Russia 176, USA 176, China 162, Kenya 108 from 2017, France 104, South Africa 98, Turkey 67, Italy 52, Germany 48). The dashboard shows the top 10 and lets any NADO with at least one Athletics AAF be selected.</p>
+<p><strong>Urine special tests per 100 urine samples:</strong> special analysis tests on urine (<code>ta_tests_by_ta.csv</code>), GnRH, blood steroidal markers and endocrine profile left out, per 100 urine samples of the category table, as on the other dashboards.</p>
+<h2>Files</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Rows</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>who_by_sport_year.csv</code></td>
+<td>sport × group × year</td>
+<td><code>samples</code>, <code>ic</code>, <code>ooc</code>, <code>urine</code>, <code>blood_dbs</code>, <code>aaf</code>, <code>aaf_rate</code> (AAFs per 100 samples), <code>ooc_share</code>, <code>blood_dbs_share</code> (%)</td>
+</tr>
+<tr>
+<td><code>who_olympic_by_year.csv</code></td>
+<td>group × year</td>
+<td>The same, summed over all Olympic sports</td>
+</tr>
+<tr>
+<td><code>programmes_by_year.csv</code></td>
+<td>group (IF, NADO, NOC) × year</td>
+<td>Whole programmes from the category tables: <code>tas</code> (bodies listed), samples and splits, <code>aaf</code>, rates, <code>urine_special</code>, <code>urine_special_per_100</code></td>
+</tr>
+<tr>
+<td><code>nado_athletics_rank.csv</code></td>
+<td>NADO with ≥ 1 Athletics AAF</td>
+<td><code>aaf</code>, <code>samples</code>, <code>aaf_rate</code> in Athletics 2013–2024, <code>first_year</code>, <code>last_year</code>, <code>years</code>, AAFs in the latest year</td>
+</tr>
+<tr>
+<td><code>nado_sport_year.csv</code></td>
+<td>NADO × Olympic sport × year (same NADOs)</td>
+<td>samples, IC/OOC, urine, blood + DBS, AAFs, rates</td>
+</tr>
+<tr>
+<td><code>nado_programme.csv</code></td>
+<td>NADO × year (same NADOs)</td>
+<td><code>programme_*</code> (category table, all sports), <code>olympic_*</code> (sum of the per-sport tables), <code>urine_special</code>, <code>tests:&lt;family&gt;</code> (special analysis tests by family, all sports; families as on the AAF dashboard)</td>
+</tr>
+</tbody>
+</table>
+<h2>Checks (2024)</h2>
+<ul>
+<li>Athletics: IF 9,701 samples / 69 AAFs, NADOs 33,018 / 246, Other 1,325 / 4 (319 in all; the Sport Report prints 320).</li>
+<li>India (NADA): whole programme 7,113 / 260; Olympic sports 5,299 / 179; Athletics 1,862 / 76 (rank 1 of 31 sports).</li>
+<li>Whole programmes: 37 Olympic IFs 66,983 samples / 267 AAFs (0.40 per 100); 190 NADOs 212,394 / 1,791 (0.84 per 100).</li>
+</ul></div></main>
+<footer><div class="wrap">Independent, unofficial compilation of the <i>Anti-Doping Testing Figures</i> published by the World Anti-Doping Agency (WADA). Not affiliated with or endorsed by WADA. The authoritative figures are always WADA's own reports on <a href="https://www.wada-ama.org/en/resources/anti-doping-stats/anti-doping-testing-figures-report">wada-ama.org</a>.<br>Compiled data, data dictionaries and dashboards:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; please cite WADA as the source of the figures and this site
+for the compilation. Data version v03 (19 December 2026). Repository: <a href="https://github.com/DataExpStorage/wada-testing-figures">github.com/DataExpStorage/wada-testing-figures</a>.</div></footer>
+</body></html>

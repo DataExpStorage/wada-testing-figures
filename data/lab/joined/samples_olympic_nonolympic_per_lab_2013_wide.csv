@@ -1,0 +1,69 @@
+year,sport_group,table_no,page,block,row_type,lab,lab_city,lab_country,lab_label_raw,footnotes,urine_ic_samples,urine_ic_atf,urine_ic_aaf,urine_ooc_samples,urine_ooc_atf,urine_ooc_aaf,blood_ic_samples,blood_ic_aaf,blood_ooc_samples,blood_ooc_atf,blood_ooc_aaf,total_samples
+2013,Olympic sports,8,7,0,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,"Almaty, Kazakhstan",,646,2,9,2128,11,11,0,0,0,0,0,2774
+2013,Olympic sports,8,7,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,3356,35,51,703,9,6,70,0,0,0,0,4129
+2013,Olympic sports,8,7,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,1530,2,9,902,1,3,0,0,0,0,0,2432
+2013,Olympic sports,8,7,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,1443,3,18,1760,18,7,203,0,41,0,0,3447
+2013,Olympic sports,8,7,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,5894,30,20,8401,19,18,55,0,190,0,0,14540
+2013,Olympic sports,8,7,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,2653,12,55,679,6,11,0,0,5,0,0,3337
+2013,Olympic sports,8,7,0,lab,"Bogota, Colombia",Bogota,Colombia,"Bogota, Colombia",,3050,3,20,101,0,0,59,0,11,0,0,3221
+2013,Olympic sports,8,7,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,1995,14,6,1312,15,3,25,0,110,0,0,3442
+2013,Olympic sports,8,7,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,8261,52,188,6679,48,100,173,0,578,0,0,15691
+2013,Olympic sports,8,7,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,3823,2,123,1704,1,8,47,0,159,0,0,5733
+2013,Olympic sports,8,7,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,3934,6,15,4127,1,3,0,0,118,0,0,8179
+2013,Olympic sports,8,7,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,3560,96,56,1469,34,1,0,0,10,0,0,5039
+2013,Olympic sports,8,7,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,1055,9,4,1135,23,2,0,0,113,0,0,2303
+2013,Olympic sports,8,7,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,1319,28,6,1215,38,2,0,0,17,0,0,2551
+2013,Olympic sports,8,7,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,2135,17,26,3035,60,8,151,0,150,0,0,5471
+2013,Olympic sports,8,7,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,1919,26,18,820,22,2,0,0,202,0,0,2941
+2013,Olympic sports,8,7,0,lab,"London, UK",London,UK,"London, UK",,2772,1,11,1612,0,12,269,0,370,0,0,5023
+2013,Olympic sports,8,7,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,3243,16,57,2079,19,10,0,0,0,0,0,5322
+2013,Olympic sports,8,7,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,2816,20,37,1039,3,3,65,1,17,0,0,3937
+2013,Olympic sports,8,7,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,5196,14,80,1641,0,12,181,1,333,1,0,7351
+2013,Olympic sports,8,7,0,lab,"Moscow, Russia",Moscow,Russia,"Moscow, Russia",,7931,132,146,7066,191,37,169,0,92,0,0,15258
+2013,Olympic sports,8,7,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,1746,69,29,1419,83,2,28,0,17,0,0,3210
+2013,Olympic sports,8,7,0,lab,"Paris, France",Paris,France,"Paris, France",,6072,49,118,1715,1,7,347,1,207,0,0,8341
+2013,Olympic sports,8,7,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",***,2302,2,14,24,0,0,0,0,0,0,0,2326
+2013,Olympic sports,8,7,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,7210,105,72,1150,57,1,258,0,213,0,0,8831
+2013,Olympic sports,8,7,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,3880,46,33,2423,47,10,10,0,186,0,0,6499
+2013,Olympic sports,8,7,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,1567,0,5,1251,0,1,0,0,0,0,0,2818
+2013,Olympic sports,8,7,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,1252,19,33,1574,60,17,14,0,40,0,0,2880
+2013,Olympic sports,8,7,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,1457,2,15,2159,3,1,39,0,85,0,0,3740
+2013,Olympic sports,8,7,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",****,775,16,60,206,10,4,0,0,13,0,0,994
+2013,Olympic sports,8,7,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,3121,1,5,2864,0,1,12,0,47,0,0,6044
+2013,Olympic sports,8,7,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,1795,35,13,2726,39,9,64,0,487,0,0,5072
+2013,Olympic sports,8,7,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,2209,15,39,1393,17,4,4,0,20,0,0,3626
+2013,Olympic sports,8,7,0,total,TOTAL,,,Totals,,101917,879,1391,68511,836,316,2243,3,3831,1,0,176502
+2013,Non-Olympic sports,9,8,0,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,"Almaty, Kazakhstan",,29,0,0,154,0,1,0,0,0,0,0,183
+2013,Non-Olympic sports,9,8,0,lab,"Athens, Greece",Athens,Greece,"Athens, Greece",,380,1,25,154,2,2,0,0,0,0,0,534
+2013,Non-Olympic sports,9,8,0,lab,"Bangkok, Thailand",Bangkok,Thailand,"Bangkok, Thailand",,430,0,13,365,0,1,0,0,0,0,0,795
+2013,Non-Olympic sports,9,8,0,lab,"Barcelona, Spain",Barcelona,Spain,"Barcelona, Spain",,147,0,4,93,0,3,0,0,7,0,0,247
+2013,Non-Olympic sports,9,8,0,lab,"Beijing, China",Beijing,China,"Beijing, China",,435,4,7,589,0,1,0,0,0,0,0,1024
+2013,Non-Olympic sports,9,8,0,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,"Bloemfontein, South Africa",,280,1,24,75,0,1,0,0,6,0,0,361
+2013,Non-Olympic sports,9,8,0,lab,"Bogota, Colombia",Bogota,Colombia,"Bogota, Colombia",,575,1,15,60,0,0,10,0,0,0,0,645
+2013,Non-Olympic sports,9,8,0,lab,"Bucharest, Romania",Bucharest,Romania,"Bucharest, Romania",,228,2,4,190,0,3,5,0,0,0,0,423
+2013,Non-Olympic sports,9,8,0,lab,"Cologne, Germany",Cologne,Germany,"Cologne, Germany",,1200,5,51,693,4,5,0,0,36,0,0,1929
+2013,Non-Olympic sports,9,8,0,lab,"New Delhi, India",New Delhi,India,"New Delhi, India",,606,1,33,356,0,3,0,0,0,0,0,962
+2013,Non-Olympic sports,9,8,0,lab,"Dresden, Germany",Dresden,Germany,"Dresden, Germany",,633,0,18,338,1,0,0,0,0,0,0,971
+2013,Non-Olympic sports,9,8,0,lab,"Ghent, Belgium",Ghent,Belgium,"Ghent, Belgium",,810,10,32,233,8,26,0,0,0,0,0,1043
+2013,Non-Olympic sports,9,8,0,lab,"Havana, Cuba",Havana,Cuba,"Havana, Cuba",,190,4,17,327,13,1,0,0,28,0,0,545
+2013,Non-Olympic sports,9,8,0,lab,"Helsinki, Finland",Helsinki,Finland,"Helsinki, Finland",,609,9,12,478,20,4,0,0,10,0,0,1097
+2013,Non-Olympic sports,9,8,0,lab,"Lausanne, Switzerland",Lausanne,Switzerland,"Lausanne, Switzerland",,356,5,18,321,4,0,0,0,17,0,0,694
+2013,Non-Olympic sports,9,8,0,lab,"Lisbon, Portugal",Lisbon,Portugal,"Lisbon, Portugal",,349,4,5,108,5,0,0,0,1,0,0,458
+2013,Non-Olympic sports,9,8,0,lab,"London, UK",London,UK,"London, UK",,697,14,13,560,3,1,126,0,122,0,0,1505
+2013,Non-Olympic sports,9,8,0,lab,"Los Angeles, USA",Los Angeles,USA,"Los Angeles, USA",,184,3,5,261,4,7,0,0,0,0,0,445
+2013,Non-Olympic sports,9,8,0,lab,"Madrid, Spain",Madrid,Spain,"Madrid, Spain",,484,2,16,179,0,1,0,0,0,0,0,663
+2013,Non-Olympic sports,9,8,0,lab,"Montreal, Canada",Montreal,Canada,"Montreal, Canada",,735,1,42,341,2,6,23,0,18,0,0,1117
+2013,Non-Olympic sports,9,8,0,lab,"Moscow, Russia",Moscow,Russia,"Moscow, Russia",,2317,20,86,1295,34,26,1,0,7,0,0,3620
+2013,Non-Olympic sports,9,8,0,lab,"Oslo, Norway",Oslo,Norway,"Oslo, Norway",,378,12,7,334,23,4,10,8,0,0,0,722
+2013,Non-Olympic sports,9,8,0,lab,"Paris, France",Paris,France,"Paris, France",,1204,7,40,89,0,4,14,0,22,0,0,1329
+2013,Non-Olympic sports,9,8,0,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,"Rio de Janeiro, Brazil",**,22,0,5,3,0,0,0,0,0,0,0,25
+2013,Non-Olympic sports,9,8,0,lab,"Rome, Italy",Rome,Italy,"Rome, Italy",,699,4,14,23,4,0,15,0,0,0,0,737
+2013,Non-Olympic sports,9,8,0,lab,"Seibersdorf, Austria",Seibersdorf,Austria,"Seibersdorf, Austria",,443,1,21,207,1,4,0,0,8,0,0,658
+2013,Non-Olympic sports,9,8,0,lab,"Seoul, Korea",Seoul,Korea,"Seoul, Korea",,1007,0,9,968,0,10,0,0,0,0,0,1975
+2013,Non-Olympic sports,9,8,0,lab,"Stockholm, Sweden",Stockholm,Sweden,"Stockholm, Sweden",,404,13,20,657,33,9,3,0,8,0,0,1072
+2013,Non-Olympic sports,9,8,0,lab,"Sydney, Australia",Sydney,Australia,"Sydney, Australia",,1221,3,20,1410,1,4,4,0,81,0,0,2716
+2013,Non-Olympic sports,9,8,0,lab,"Mexico City, Mexico",Mexico City,Mexico,"Mexico City, Mexico",***,141,6,13,183,5,32,0,0,0,0,0,324
+2013,Non-Olympic sports,9,8,0,lab,"Tokyo, Japan",Tokyo,Japan,"Tokyo, Japan",,728,1,7,404,0,3,0,0,2,0,0,1134
+2013,Non-Olympic sports,9,8,0,lab,"Salt Lake City, USA",Salt Lake City,USA,"Salt Lake City, USA",,277,8,15,443,8,4,12,0,19,0,0,751
+2013,Non-Olympic sports,9,8,0,lab,"Warsaw, Poland",Warsaw,Poland,"Warsaw, Poland",,276,5,45,31,0,0,0,0,0,0,0,307
+2013,Non-Olympic sports,9,8,0,total,TOTAL,,,Totals,,18474,147,656,11922,175,166,223,8,392,0,0,31011

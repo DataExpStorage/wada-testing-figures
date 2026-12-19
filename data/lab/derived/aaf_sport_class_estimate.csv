@@ -1,0 +1,4477 @@
+year,sport,class_code,findings,est_ic,est_ooc
+2014,Aquatics,M1,0,0.0,0.0
+2014,Aquatics,M2,0,0.0,0.0
+2014,Aquatics,P,0,0.0,0.0
+2014,Aquatics,S1,19,11.881,7.119
+2014,Aquatics,S2,1,0.625,0.375
+2014,Aquatics,S3,7,4.377,2.623
+2014,Aquatics,S4,1,0.625,0.375
+2014,Aquatics,S5,14,8.754,5.246
+2014,Aquatics,S6,20,20.0,0.0
+2014,Aquatics,S7,0,0.0,0.0
+2014,Aquatics,S8,0,0.0,0.0
+2014,Aquatics,S9,7,7.0,0.0
+2014,Archery,M1,0,0.0,0.0
+2014,Archery,M2,0,0.0,0.0
+2014,Archery,P,2,2.0,0.0
+2014,Archery,S1,0,0.0,0.0
+2014,Archery,S2,0,0.0,0.0
+2014,Archery,S3,0,0.0,0.0
+2014,Archery,S4,0,0.0,0.0
+2014,Archery,S5,6,4.857,1.143
+2014,Archery,S6,0,0.0,0.0
+2014,Archery,S7,0,0.0,0.0
+2014,Archery,S8,0,0.0,0.0
+2014,Archery,S9,0,0.0,0.0
+2014,Athletics,M1,0,0.0,0.0
+2014,Athletics,M2,1,0.717,0.283
+2014,Athletics,P,0,0.0,0.0
+2014,Athletics,S1,158,113.251,44.749
+2014,Athletics,S2,26,18.636,7.364
+2014,Athletics,S3,12,8.601,3.399
+2014,Athletics,S4,8,5.734,2.266
+2014,Athletics,S5,20,14.336,5.664
+2014,Athletics,S6,40,40.0,0.0
+2014,Athletics,S7,3,3.0,0.0
+2014,Athletics,S8,1,1.0,0.0
+2014,Athletics,S9,28,28.0,0.0
+2014,Badminton,M1,0,0.0,0.0
+2014,Badminton,M2,0,0.0,0.0
+2014,Badminton,P,0,0.0,0.0
+2014,Badminton,S1,0,0.0,0.0
+2014,Badminton,S2,0,0.0,0.0
+2014,Badminton,S3,1,1.0,0.0
+2014,Badminton,S4,0,0.0,0.0
+2014,Badminton,S5,0,0.0,0.0
+2014,Badminton,S6,0,0.0,0.0
+2014,Badminton,S7,0,0.0,0.0
+2014,Badminton,S8,1,1.0,0.0
+2014,Badminton,S9,1,1.0,0.0
+2014,Basketball,M1,0,0.0,0.0
+2014,Basketball,M2,0,0.0,0.0
+2014,Basketball,P,0,0.0,0.0
+2014,Basketball,S1,7,4.676,2.324
+2014,Basketball,S2,0,0.0,0.0
+2014,Basketball,S3,1,0.668,0.332
+2014,Basketball,S4,4,2.672,1.328
+2014,Basketball,S5,2,1.336,0.664
+2014,Basketball,S6,18,18.0,0.0
+2014,Basketball,S7,1,1.0,0.0
+2014,Basketball,S8,6,6.0,0.0
+2014,Basketball,S9,4,4.0,0.0
+2014,Biathlon,M1,0,0.0,0.0
+2014,Biathlon,M2,0,0.0,0.0
+2014,Biathlon,P,0,0.0,0.0
+2014,Biathlon,S1,4,2.424,1.576
+2014,Biathlon,S2,2,1.212,0.788
+2014,Biathlon,S3,0,0.0,0.0
+2014,Biathlon,S4,3,1.818,1.182
+2014,Biathlon,S5,0,0.0,0.0
+2014,Biathlon,S6,1,1.0,0.0
+2014,Biathlon,S7,0,0.0,0.0
+2014,Biathlon,S8,0,0.0,0.0
+2014,Biathlon,S9,3,3.0,0.0
+2014,Bobsleigh,M1,0,0.0,0.0
+2014,Bobsleigh,M2,0,0.0,0.0
+2014,Bobsleigh,P,0,0.0,0.0
+2014,Bobsleigh,S1,3,1.625,1.375
+2014,Bobsleigh,S2,1,0.542,0.458
+2014,Bobsleigh,S3,0,0.0,0.0
+2014,Bobsleigh,S4,3,1.625,1.375
+2014,Bobsleigh,S5,1,0.542,0.458
+2014,Bobsleigh,S6,3,3.0,0.0
+2014,Bobsleigh,S7,0,0.0,0.0
+2014,Bobsleigh,S8,0,0.0,0.0
+2014,Bobsleigh,S9,0,0.0,0.0
+2014,Boxing,M1,0,0.0,0.0
+2014,Boxing,M2,0,0.0,0.0
+2014,Boxing,P,0,0.0,0.0
+2014,Boxing,S1,27,16.238,10.762
+2014,Boxing,S2,1,0.601,0.399
+2014,Boxing,S3,4,2.406,1.594
+2014,Boxing,S4,1,0.601,0.399
+2014,Boxing,S5,19,11.427,7.573
+2014,Boxing,S6,13,13.0,0.0
+2014,Boxing,S7,1,1.0,0.0
+2014,Boxing,S8,3,3.0,0.0
+2014,Boxing,S9,7,7.0,0.0
+2014,Canoe,M1,0,0.0,0.0
+2014,Canoe,M2,0,0.0,0.0
+2014,Canoe,P,0,0.0,0.0
+2014,Canoe,S1,17,9.609,7.391
+2014,Canoe,S2,0,0.0,0.0
+2014,Canoe,S3,1,0.565,0.435
+2014,Canoe,S4,2,1.13,0.87
+2014,Canoe,S5,1,0.565,0.435
+2014,Canoe,S6,5,5.0,0.0
+2014,Canoe,S7,0,0.0,0.0
+2014,Canoe,S8,1,1.0,0.0
+2014,Canoe,S9,3,3.0,0.0
+2014,Curling,M1,0,0.0,0.0
+2014,Curling,M2,0,0.0,0.0
+2014,Curling,P,0,0.0,0.0
+2014,Curling,S1,0,0.0,0.0
+2014,Curling,S2,0,0.0,0.0
+2014,Curling,S3,1,1.0,0.0
+2014,Curling,S4,0,0.0,0.0
+2014,Curling,S5,0,0.0,0.0
+2014,Curling,S6,0,0.0,0.0
+2014,Curling,S7,0,0.0,0.0
+2014,Curling,S8,0,0.0,0.0
+2014,Curling,S9,0,0.0,0.0
+2014,Cycling,M1,0,0.0,0.0
+2014,Cycling,M2,2,1.795,0.205
+2014,Cycling,P,0,0.0,0.0
+2014,Cycling,S1,91,81.671,9.329
+2014,Cycling,S2,44,39.49,4.51
+2014,Cycling,S3,18,16.155,1.845
+2014,Cycling,S4,5,4.487,0.513
+2014,Cycling,S5,11,9.872,1.128
+2014,Cycling,S6,59,59.0,0.0
+2014,Cycling,S7,2,2.0,0.0
+2014,Cycling,S8,1,1.0,0.0
+2014,Cycling,S9,65,65.0,0.0
+2014,Equestrian,M1,0,0.0,0.0
+2014,Equestrian,M2,0,0.0,0.0
+2014,Equestrian,P,0,0.0,0.0
+2014,Equestrian,S1,2,0.818,1.182
+2014,Equestrian,S2,0,0.0,0.0
+2014,Equestrian,S3,0,0.0,0.0
+2014,Equestrian,S4,0,0.0,0.0
+2014,Equestrian,S5,2,0.818,1.182
+2014,Equestrian,S6,9,9.0,0.0
+2014,Equestrian,S7,0,0.0,0.0
+2014,Equestrian,S8,0,0.0,0.0
+2014,Equestrian,S9,0,0.0,0.0
+2014,Fencing,M1,0,0.0,0.0
+2014,Fencing,M2,0,0.0,0.0
+2014,Fencing,P,0,0.0,0.0
+2014,Fencing,S1,3,0.5,2.5
+2014,Fencing,S2,0,0.0,0.0
+2014,Fencing,S3,0,0.0,0.0
+2014,Fencing,S4,0,0.0,0.0
+2014,Fencing,S5,0,0.0,0.0
+2014,Fencing,S6,0,0.0,0.0
+2014,Fencing,S7,0,0.0,0.0
+2014,Fencing,S8,0,0.0,0.0
+2014,Fencing,S9,2,2.0,0.0
+2014,Field Hockey,M1,0,0.0,0.0
+2014,Field Hockey,M2,0,0.0,0.0
+2014,Field Hockey,P,0,0.0,0.0
+2014,Field Hockey,S1,2,0.667,1.333
+2014,Field Hockey,S2,0,0.0,0.0
+2014,Field Hockey,S3,0,0.0,0.0
+2014,Field Hockey,S4,1,0.333,0.667
+2014,Field Hockey,S5,0,0.0,0.0
+2014,Field Hockey,S6,2,2.0,0.0
+2014,Field Hockey,S7,0,0.0,0.0
+2014,Field Hockey,S8,2,2.0,0.0
+2014,Field Hockey,S9,1,1.0,0.0
+2014,Football,M1,0,0.0,0.0
+2014,Football,M2,0,0.0,0.0
+2014,Football,P,0,0.0,0.0
+2014,Football,S1,66,44.978,21.022
+2014,Football,S2,0,0.0,0.0
+2014,Football,S3,11,7.496,3.504
+2014,Football,S4,7,4.77,2.23
+2014,Football,S5,5,3.407,1.593
+2014,Football,S6,42,42.0,0.0
+2014,Football,S7,0,0.0,0.0
+2014,Football,S8,2,2.0,0.0
+2014,Football,S9,24,24.0,0.0
+2014,Golf,M1,0,0.0,0.0
+2014,Golf,M2,0,0.0,0.0
+2014,Golf,P,2,2.0,0.0
+2014,Golf,S1,0,0.0,0.0
+2014,Golf,S2,0,0.0,0.0
+2014,Golf,S3,0,0.0,0.0
+2014,Golf,S4,0,0.0,0.0
+2014,Golf,S5,5,5.0,0.0
+2014,Golf,S6,0,0.0,0.0
+2014,Golf,S7,0,0.0,0.0
+2014,Golf,S8,0,0.0,0.0
+2014,Golf,S9,5,5.0,0.0
+2014,Gymnastics,M1,0,0.0,0.0
+2014,Gymnastics,M2,0,0.0,0.0
+2014,Gymnastics,P,0,0.0,0.0
+2014,Gymnastics,S1,1,1.0,0.0
+2014,Gymnastics,S2,0,0.0,0.0
+2014,Gymnastics,S3,1,1.0,0.0
+2014,Gymnastics,S4,0,0.0,0.0
+2014,Gymnastics,S5,1,1.0,0.0
+2014,Gymnastics,S6,6,6.0,0.0
+2014,Gymnastics,S7,0,0.0,0.0
+2014,Gymnastics,S8,1,1.0,0.0
+2014,Gymnastics,S9,0,0.0,0.0
+2014,Handball,M1,0,0.0,0.0
+2014,Handball,M2,0,0.0,0.0
+2014,Handball,P,0,0.0,0.0
+2014,Handball,S1,7,4.244,2.756
+2014,Handball,S2,0,0.0,0.0
+2014,Handball,S3,9,5.457,3.543
+2014,Handball,S4,0,0.0,0.0
+2014,Handball,S5,1,0.606,0.394
+2014,Handball,S6,10,10.0,0.0
+2014,Handball,S7,0,0.0,0.0
+2014,Handball,S8,2,2.0,0.0
+2014,Handball,S9,0,0.0,0.0
+2014,Ice Hockey,M1,0,0.0,0.0
+2014,Ice Hockey,M2,0,0.0,0.0
+2014,Ice Hockey,P,0,0.0,0.0
+2014,Ice Hockey,S1,11,6.503,4.497
+2014,Ice Hockey,S2,0,0.0,0.0
+2014,Ice Hockey,S3,7,4.138,2.862
+2014,Ice Hockey,S4,1,0.591,0.409
+2014,Ice Hockey,S5,2,1.182,0.818
+2014,Ice Hockey,S6,17,17.0,0.0
+2014,Ice Hockey,S7,1,1.0,0.0
+2014,Ice Hockey,S8,2,2.0,0.0
+2014,Ice Hockey,S9,3,3.0,0.0
+2014,Judo,M1,0,0.0,0.0
+2014,Judo,M2,0,0.0,0.0
+2014,Judo,P,0,0.0,0.0
+2014,Judo,S1,20,13.25,6.75
+2014,Judo,S2,0,0.0,0.0
+2014,Judo,S3,3,1.988,1.012
+2014,Judo,S4,1,0.663,0.337
+2014,Judo,S5,8,5.3,2.7
+2014,Judo,S6,10,10.0,0.0
+2014,Judo,S7,0,0.0,0.0
+2014,Judo,S8,1,1.0,0.0
+2014,Judo,S9,5,5.0,0.0
+2014,Luge,M1,0,0.0,0.0
+2014,Luge,M2,0,0.0,0.0
+2014,Luge,P,0,0.0,0.0
+2014,Luge,S1,0,0.0,0.0
+2014,Luge,S2,0,0.0,0.0
+2014,Luge,S3,0,0.0,0.0
+2014,Luge,S4,0,0.0,0.0
+2014,Luge,S5,0,0.0,0.0
+2014,Luge,S6,0,0.0,0.0
+2014,Luge,S7,0,0.0,0.0
+2014,Luge,S8,0,0.0,0.0
+2014,Luge,S9,1,1.0,0.0
+2014,Modern Pentathlon,M1,0,0.0,0.0
+2014,Modern Pentathlon,M2,0,0.0,0.0
+2014,Modern Pentathlon,P,0,0.0,0.0
+2014,Modern Pentathlon,S1,0,0.0,0.0
+2014,Modern Pentathlon,S2,0,0.0,0.0
+2014,Modern Pentathlon,S3,0,0.0,0.0
+2014,Modern Pentathlon,S4,0,0.0,0.0
+2014,Modern Pentathlon,S5,1,0.0,1.0
+2014,Modern Pentathlon,S6,3,3.0,0.0
+2014,Modern Pentathlon,S7,0,0.0,0.0
+2014,Modern Pentathlon,S8,0,0.0,0.0
+2014,Modern Pentathlon,S9,0,0.0,0.0
+2014,Rowing,M1,0,0.0,0.0
+2014,Rowing,M2,0,0.0,0.0
+2014,Rowing,P,0,0.0,0.0
+2014,Rowing,S1,7,4.278,2.722
+2014,Rowing,S2,0,0.0,0.0
+2014,Rowing,S3,1,0.611,0.389
+2014,Rowing,S4,1,0.611,0.389
+2014,Rowing,S5,6,3.667,2.333
+2014,Rowing,S6,13,13.0,0.0
+2014,Rowing,S7,0,0.0,0.0
+2014,Rowing,S8,0,0.0,0.0
+2014,Rowing,S9,0,0.0,0.0
+2014,Rugby,M1,0,0.0,0.0
+2014,Rugby,M2,0,0.0,0.0
+2014,Rugby,P,0,0.0,0.0
+2014,Rugby,S1,39,22.421,16.579
+2014,Rugby,S2,0,0.0,0.0
+2014,Rugby,S3,4,2.3,1.7
+2014,Rugby,S4,6,3.449,2.551
+2014,Rugby,S5,3,1.725,1.275
+2014,Rugby,S6,9,9.0,0.0
+2014,Rugby,S7,2,2.0,0.0
+2014,Rugby,S8,2,2.0,0.0
+2014,Rugby,S9,5,5.0,0.0
+2014,Sailing,M1,0,0.0,0.0
+2014,Sailing,M2,0,0.0,0.0
+2014,Sailing,P,0,0.0,0.0
+2014,Sailing,S1,0,0.0,0.0
+2014,Sailing,S2,0,0.0,0.0
+2014,Sailing,S3,0,0.0,0.0
+2014,Sailing,S4,1,1.0,0.0
+2014,Sailing,S5,0,0.0,0.0
+2014,Sailing,S6,1,1.0,0.0
+2014,Sailing,S7,0,0.0,0.0
+2014,Sailing,S8,1,1.0,0.0
+2014,Sailing,S9,0,0.0,0.0
+2014,Shooting,M1,0,0.0,0.0
+2014,Shooting,M2,0,0.0,0.0
+2014,Shooting,P,12,12.0,0.0
+2014,Shooting,S1,4,2.87,1.13
+2014,Shooting,S2,0,0.0,0.0
+2014,Shooting,S3,0,0.0,0.0
+2014,Shooting,S4,0,0.0,0.0
+2014,Shooting,S5,8,5.739,2.261
+2014,Shooting,S6,2,2.0,0.0
+2014,Shooting,S7,0,0.0,0.0
+2014,Shooting,S8,0,0.0,0.0
+2014,Shooting,S9,0,0.0,0.0
+2014,Skating,M1,0,0.0,0.0
+2014,Skating,M2,0,0.0,0.0
+2014,Skating,P,0,0.0,0.0
+2014,Skating,S1,4,3.475,0.525
+2014,Skating,S2,0,0.0,0.0
+2014,Skating,S3,4,3.475,0.525
+2014,Skating,S4,1,0.869,0.131
+2014,Skating,S5,0,0.0,0.0
+2014,Skating,S6,2,2.0,0.0
+2014,Skating,S7,0,0.0,0.0
+2014,Skating,S8,0,0.0,0.0
+2014,Skating,S9,2,2.0,0.0
+2014,Skiing,M1,0,0.0,0.0
+2014,Skiing,M2,0,0.0,0.0
+2014,Skiing,P,0,0.0,0.0
+2014,Skiing,S1,1,0.923,0.077
+2014,Skiing,S2,4,3.692,0.308
+2014,Skiing,S3,1,0.923,0.077
+2014,Skiing,S4,4,3.692,0.308
+2014,Skiing,S5,3,2.769,0.231
+2014,Skiing,S6,3,3.0,0.0
+2014,Skiing,S7,0,0.0,0.0
+2014,Skiing,S8,0,0.0,0.0
+2014,Skiing,S9,24,24.0,0.0
+2014,Table Tennis,M1,0,0.0,0.0
+2014,Table Tennis,M2,0,0.0,0.0
+2014,Table Tennis,P,0,0.0,0.0
+2014,Table Tennis,S1,0,0.0,0.0
+2014,Table Tennis,S2,0,0.0,0.0
+2014,Table Tennis,S3,0,0.0,0.0
+2014,Table Tennis,S4,0,0.0,0.0
+2014,Table Tennis,S5,0,0.0,0.0
+2014,Table Tennis,S6,2,2.0,0.0
+2014,Table Tennis,S7,0,0.0,0.0
+2014,Table Tennis,S8,0,0.0,0.0
+2014,Table Tennis,S9,3,3.0,0.0
+2014,Taekwondo,M1,0,0.0,0.0
+2014,Taekwondo,M2,0,0.0,0.0
+2014,Taekwondo,P,0,0.0,0.0
+2014,Taekwondo,S1,10,8.518,1.482
+2014,Taekwondo,S2,1,0.852,0.148
+2014,Taekwondo,S3,2,1.704,0.296
+2014,Taekwondo,S4,0,0.0,0.0
+2014,Taekwondo,S5,10,8.518,1.482
+2014,Taekwondo,S6,1,1.0,0.0
+2014,Taekwondo,S7,0,0.0,0.0
+2014,Taekwondo,S8,0,0.0,0.0
+2014,Taekwondo,S9,1,1.0,0.0
+2014,Tennis,M1,0,0.0,0.0
+2014,Tennis,M2,0,0.0,0.0
+2014,Tennis,P,0,0.0,0.0
+2014,Tennis,S1,4,2.3,1.7
+2014,Tennis,S2,2,1.15,0.85
+2014,Tennis,S3,0,0.0,0.0
+2014,Tennis,S4,1,0.575,0.425
+2014,Tennis,S5,1,0.575,0.425
+2014,Tennis,S6,7,7.0,0.0
+2014,Tennis,S7,0,0.0,0.0
+2014,Tennis,S8,0,0.0,0.0
+2014,Tennis,S9,2,2.0,0.0
+2014,Triathlon,M1,0,0.0,0.0
+2014,Triathlon,M2,0,0.0,0.0
+2014,Triathlon,P,0,0.0,0.0
+2014,Triathlon,S1,3,3.0,0.0
+2014,Triathlon,S2,0,0.0,0.0
+2014,Triathlon,S3,7,7.0,0.0
+2014,Triathlon,S4,3,3.0,0.0
+2014,Triathlon,S5,1,1.0,0.0
+2014,Triathlon,S6,6,6.0,0.0
+2014,Triathlon,S7,0,0.0,0.0
+2014,Triathlon,S8,0,0.0,0.0
+2014,Triathlon,S9,4,4.0,0.0
+2014,Volleyball,M1,0,0.0,0.0
+2014,Volleyball,M2,0,0.0,0.0
+2014,Volleyball,P,0,0.0,0.0
+2014,Volleyball,S1,5,3.125,1.875
+2014,Volleyball,S2,0,0.0,0.0
+2014,Volleyball,S3,2,1.25,0.75
+2014,Volleyball,S4,0,0.0,0.0
+2014,Volleyball,S5,1,0.625,0.375
+2014,Volleyball,S6,5,5.0,0.0
+2014,Volleyball,S7,0,0.0,0.0
+2014,Volleyball,S8,2,2.0,0.0
+2014,Volleyball,S9,0,0.0,0.0
+2014,Weightlifting,M1,0,0.0,0.0
+2014,Weightlifting,M2,0,0.0,0.0
+2014,Weightlifting,P,0,0.0,0.0
+2014,Weightlifting,S1,151,105.895,45.105
+2014,Weightlifting,S2,1,0.701,0.299
+2014,Weightlifting,S3,3,2.104,0.896
+2014,Weightlifting,S4,10,7.013,2.987
+2014,Weightlifting,S5,32,22.441,9.559
+2014,Weightlifting,S6,15,15.0,0.0
+2014,Weightlifting,S7,0,0.0,0.0
+2014,Weightlifting,S8,1,1.0,0.0
+2014,Weightlifting,S9,8,8.0,0.0
+2014,Wrestling,M1,0,0.0,0.0
+2014,Wrestling,M2,0,0.0,0.0
+2014,Wrestling,P,0,0.0,0.0
+2014,Wrestling,S1,40,29.016,10.984
+2014,Wrestling,S2,0,0.0,0.0
+2014,Wrestling,S3,2,1.451,0.549
+2014,Wrestling,S4,3,2.176,0.824
+2014,Wrestling,S5,16,11.607,4.393
+2014,Wrestling,S6,4,4.0,0.0
+2014,Wrestling,S7,0,0.0,0.0
+2014,Wrestling,S8,1,1.0,0.0
+2014,Wrestling,S9,1,1.0,0.0
+2015,Aquatics,M1,0,0.0,0.0
+2015,Aquatics,M2,0,0.0,0.0
+2015,Aquatics,P,0,0.0,0.0
+2015,Aquatics,S1,16,9.444,6.556
+2015,Aquatics,S2,0,0.0,0.0
+2015,Aquatics,S3,10,5.903,4.097
+2015,Aquatics,S4,2,1.181,0.819
+2015,Aquatics,S5,4,2.361,1.639
+2015,Aquatics,S6,15,15.0,0.0
+2015,Aquatics,S7,0,0.0,0.0
+2015,Aquatics,S8,4,4.0,0.0
+2015,Aquatics,S9,8,8.0,0.0
+2015,Archery,M1,0,0.0,0.0
+2015,Archery,M2,0,0.0,0.0
+2015,Archery,P,0,0.0,0.0
+2015,Archery,S1,4,3.333,0.667
+2015,Archery,S2,0,0.0,0.0
+2015,Archery,S3,0,0.0,0.0
+2015,Archery,S4,1,0.833,0.167
+2015,Archery,S5,1,0.833,0.167
+2015,Archery,S6,1,1.0,0.0
+2015,Archery,S7,0,0.0,0.0
+2015,Archery,S8,0,0.0,0.0
+2015,Archery,S9,0,0.0,0.0
+2015,Athletics,M1,0,0.0,0.0
+2015,Athletics,M2,1,0.641,0.359
+2015,Athletics,P,0,0.0,0.0
+2015,Athletics,S1,145,92.982,52.018
+2015,Athletics,S2,26,16.673,9.327
+2015,Athletics,S3,11,7.054,3.946
+2015,Athletics,S4,20,12.825,7.175
+2015,Athletics,S5,33,21.161,11.839
+2015,Athletics,S6,47,47.0,0.0
+2015,Athletics,S7,1,1.0,0.0
+2015,Athletics,S8,3,3.0,0.0
+2015,Athletics,S9,29,29.0,0.0
+2015,Badminton,M1,0,0.0,0.0
+2015,Badminton,M2,0,0.0,0.0
+2015,Badminton,P,0,0.0,0.0
+2015,Badminton,S1,0,0.0,0.0
+2015,Badminton,S2,0,0.0,0.0
+2015,Badminton,S3,0,0.0,0.0
+2015,Badminton,S4,0,0.0,0.0
+2015,Badminton,S5,2,0.5,1.5
+2015,Badminton,S6,1,1.0,0.0
+2015,Badminton,S7,0,0.0,0.0
+2015,Badminton,S8,0,0.0,0.0
+2015,Badminton,S9,0,0.0,0.0
+2015,Basketball,M1,0,0.0,0.0
+2015,Basketball,M2,0,0.0,0.0
+2015,Basketball,P,0,0.0,0.0
+2015,Basketball,S1,30,25.503,4.497
+2015,Basketball,S2,0,0.0,0.0
+2015,Basketball,S3,1,0.85,0.15
+2015,Basketball,S4,2,1.7,0.3
+2015,Basketball,S5,4,3.4,0.6
+2015,Basketball,S6,15,15.0,0.0
+2015,Basketball,S7,0,0.0,0.0
+2015,Basketball,S8,14,14.0,0.0
+2015,Basketball,S9,5,5.0,0.0
+2015,Biathlon,M1,0,0.0,0.0
+2015,Biathlon,M2,0,0.0,0.0
+2015,Biathlon,P,0,0.0,0.0
+2015,Biathlon,S1,2,1.0,1.0
+2015,Biathlon,S2,0,0.0,0.0
+2015,Biathlon,S3,0,0.0,0.0
+2015,Biathlon,S4,0,0.0,0.0
+2015,Biathlon,S5,0,0.0,0.0
+2015,Biathlon,S6,0,0.0,0.0
+2015,Biathlon,S7,0,0.0,0.0
+2015,Biathlon,S8,0,0.0,0.0
+2015,Biathlon,S9,1,1.0,0.0
+2015,Bobsleigh,M1,0,0.0,0.0
+2015,Bobsleigh,M2,0,0.0,0.0
+2015,Bobsleigh,P,0,0.0,0.0
+2015,Bobsleigh,S1,1,0.0,1.0
+2015,Bobsleigh,S2,0,0.0,0.0
+2015,Bobsleigh,S3,0,0.0,0.0
+2015,Bobsleigh,S4,0,0.0,0.0
+2015,Bobsleigh,S5,0,0.0,0.0
+2015,Bobsleigh,S6,1,1.0,0.0
+2015,Bobsleigh,S7,0,0.0,0.0
+2015,Bobsleigh,S8,0,0.0,0.0
+2015,Bobsleigh,S9,0,0.0,0.0
+2015,Boxing,M1,0,0.0,0.0
+2015,Boxing,M2,0,0.0,0.0
+2015,Boxing,P,0,0.0,0.0
+2015,Boxing,S1,39,30.062,8.938
+2015,Boxing,S2,0,0.0,0.0
+2015,Boxing,S3,4,3.083,0.917
+2015,Boxing,S4,6,4.625,1.375
+2015,Boxing,S5,28,21.583,6.417
+2015,Boxing,S6,14,14.0,0.0
+2015,Boxing,S7,0,0.0,0.0
+2015,Boxing,S8,8,8.0,0.0
+2015,Boxing,S9,1,1.0,0.0
+2015,Canoe,M1,0,0.0,0.0
+2015,Canoe,M2,0,0.0,0.0
+2015,Canoe,P,0,0.0,0.0
+2015,Canoe,S1,15,10.06,4.94
+2015,Canoe,S2,1,0.671,0.329
+2015,Canoe,S3,1,0.671,0.329
+2015,Canoe,S4,6,4.024,1.976
+2015,Canoe,S5,1,0.671,0.329
+2015,Canoe,S6,6,6.0,0.0
+2015,Canoe,S7,1,1.0,0.0
+2015,Canoe,S8,2,2.0,0.0
+2015,Canoe,S9,2,2.0,0.0
+2015,Curling,M1,0,0.0,0.0
+2015,Curling,M2,0,0.0,0.0
+2015,Curling,P,0,0.0,0.0
+2015,Curling,S1,1,1.0,0.0
+2015,Curling,S2,0,0.0,0.0
+2015,Curling,S3,0,0.0,0.0
+2015,Curling,S4,0,0.0,0.0
+2015,Curling,S5,0,0.0,0.0
+2015,Curling,S6,0,0.0,0.0
+2015,Curling,S7,0,0.0,0.0
+2015,Curling,S8,0,0.0,0.0
+2015,Curling,S9,0,0.0,0.0
+2015,Cycling,M1,0,0.0,0.0
+2015,Cycling,M2,0,0.0,0.0
+2015,Cycling,P,0,0.0,0.0
+2015,Cycling,S1,89,68.145,20.855
+2015,Cycling,S2,36,27.564,8.436
+2015,Cycling,S3,21,16.079,4.921
+2015,Cycling,S4,4,3.063,0.937
+2015,Cycling,S5,22,16.845,5.155
+2015,Cycling,S6,53,53.0,0.0
+2015,Cycling,S7,3,3.0,0.0
+2015,Cycling,S8,3,3.0,0.0
+2015,Cycling,S9,67,67.0,0.0
+2015,Equestrian,M1,0,0.0,0.0
+2015,Equestrian,M2,0,0.0,0.0
+2015,Equestrian,P,0,0.0,0.0
+2015,Equestrian,S1,1,0.333,0.667
+2015,Equestrian,S2,0,0.0,0.0
+2015,Equestrian,S3,0,0.0,0.0
+2015,Equestrian,S4,1,0.333,0.667
+2015,Equestrian,S5,1,0.333,0.667
+2015,Equestrian,S6,4,4.0,0.0
+2015,Equestrian,S7,0,0.0,0.0
+2015,Equestrian,S8,1,1.0,0.0
+2015,Equestrian,S9,1,1.0,0.0
+2015,Fencing,M1,0,0.0,0.0
+2015,Fencing,M2,0,0.0,0.0
+2015,Fencing,P,0,0.0,0.0
+2015,Fencing,S1,3,3.0,0.0
+2015,Fencing,S2,0,0.0,0.0
+2015,Fencing,S3,0,0.0,0.0
+2015,Fencing,S4,0,0.0,0.0
+2015,Fencing,S5,2,2.0,0.0
+2015,Fencing,S6,0,0.0,0.0
+2015,Fencing,S7,0,0.0,0.0
+2015,Fencing,S8,1,1.0,0.0
+2015,Fencing,S9,0,0.0,0.0
+2015,Field Hockey,M1,0,0.0,0.0
+2015,Field Hockey,M2,0,0.0,0.0
+2015,Field Hockey,P,0,0.0,0.0
+2015,Field Hockey,S1,3,1.8,1.2
+2015,Field Hockey,S2,0,0.0,0.0
+2015,Field Hockey,S3,1,0.6,0.4
+2015,Field Hockey,S4,0,0.0,0.0
+2015,Field Hockey,S5,1,0.6,0.4
+2015,Field Hockey,S6,0,0.0,0.0
+2015,Field Hockey,S7,0,0.0,0.0
+2015,Field Hockey,S8,1,1.0,0.0
+2015,Field Hockey,S9,0,0.0,0.0
+2015,Football,M1,0,0.0,0.0
+2015,Football,M2,0,0.0,0.0
+2015,Football,P,0,0.0,0.0
+2015,Football,S1,61,55.354,5.646
+2015,Football,S2,1,0.907,0.093
+2015,Football,S3,10,9.074,0.926
+2015,Football,S4,6,5.445,0.555
+2015,Football,S5,16,14.519,1.481
+2015,Football,S6,45,45.0,0.0
+2015,Football,S7,2,2.0,0.0
+2015,Football,S8,12,12.0,0.0
+2015,Football,S9,21,21.0,0.0
+2015,Golf,M1,0,0.0,0.0
+2015,Golf,M2,0,0.0,0.0
+2015,Golf,P,1,1.0,0.0
+2015,Golf,S1,4,2.24,1.76
+2015,Golf,S2,0,0.0,0.0
+2015,Golf,S3,0,0.0,0.0
+2015,Golf,S4,1,0.56,0.44
+2015,Golf,S5,0,0.0,0.0
+2015,Golf,S6,2,2.0,0.0
+2015,Golf,S7,0,0.0,0.0
+2015,Golf,S8,2,2.0,0.0
+2015,Golf,S9,1,1.0,0.0
+2015,Gymnastics,M1,0,0.0,0.0
+2015,Gymnastics,M2,0,0.0,0.0
+2015,Gymnastics,P,0,0.0,0.0
+2015,Gymnastics,S1,1,0.783,0.217
+2015,Gymnastics,S2,0,0.0,0.0
+2015,Gymnastics,S3,0,0.0,0.0
+2015,Gymnastics,S4,0,0.0,0.0
+2015,Gymnastics,S5,5,3.917,1.083
+2015,Gymnastics,S6,6,6.0,0.0
+2015,Gymnastics,S7,0,0.0,0.0
+2015,Gymnastics,S8,0,0.0,0.0
+2015,Gymnastics,S9,1,1.0,0.0
+2015,Handball,M1,0,0.0,0.0
+2015,Handball,M2,0,0.0,0.0
+2015,Handball,P,0,0.0,0.0
+2015,Handball,S1,14,6.267,7.733
+2015,Handball,S2,0,0.0,0.0
+2015,Handball,S3,3,1.343,1.657
+2015,Handball,S4,2,0.895,1.105
+2015,Handball,S5,2,0.895,1.105
+2015,Handball,S6,2,2.0,0.0
+2015,Handball,S7,0,0.0,0.0
+2015,Handball,S8,3,3.0,0.0
+2015,Handball,S9,3,3.0,0.0
+2015,Ice Hockey,M1,0,0.0,0.0
+2015,Ice Hockey,M2,0,0.0,0.0
+2015,Ice Hockey,P,0,0.0,0.0
+2015,Ice Hockey,S1,2,1.531,0.469
+2015,Ice Hockey,S2,0,0.0,0.0
+2015,Ice Hockey,S3,5,3.827,1.173
+2015,Ice Hockey,S4,0,0.0,0.0
+2015,Ice Hockey,S5,2,1.531,0.469
+2015,Ice Hockey,S6,20,20.0,0.0
+2015,Ice Hockey,S7,0,0.0,0.0
+2015,Ice Hockey,S8,5,5.0,0.0
+2015,Ice Hockey,S9,4,4.0,0.0
+2015,Judo,M1,0,0.0,0.0
+2015,Judo,M2,0,0.0,0.0
+2015,Judo,P,0,0.0,0.0
+2015,Judo,S1,6,3.557,2.443
+2015,Judo,S2,0,0.0,0.0
+2015,Judo,S3,1,0.593,0.407
+2015,Judo,S4,1,0.593,0.407
+2015,Judo,S5,16,9.486,6.514
+2015,Judo,S6,9,9.0,0.0
+2015,Judo,S7,0,0.0,0.0
+2015,Judo,S8,4,4.0,0.0
+2015,Judo,S9,1,1.0,0.0
+2015,Rowing,M1,0,0.0,0.0
+2015,Rowing,M2,0,0.0,0.0
+2015,Rowing,P,0,0.0,0.0
+2015,Rowing,S1,14,8.361,5.639
+2015,Rowing,S2,0,0.0,0.0
+2015,Rowing,S3,4,2.389,1.611
+2015,Rowing,S4,1,0.597,0.403
+2015,Rowing,S5,12,7.167,4.833
+2015,Rowing,S6,10,10.0,0.0
+2015,Rowing,S7,0,0.0,0.0
+2015,Rowing,S8,0,0.0,0.0
+2015,Rowing,S9,1,1.0,0.0
+2015,Rugby,M1,0,0.0,0.0
+2015,Rugby,M2,0,0.0,0.0
+2015,Rugby,P,0,0.0,0.0
+2015,Rugby,S1,43,23.084,19.916
+2015,Rugby,S2,0,0.0,0.0
+2015,Rugby,S3,4,2.147,1.853
+2015,Rugby,S4,4,2.147,1.853
+2015,Rugby,S5,6,3.221,2.779
+2015,Rugby,S6,20,20.0,0.0
+2015,Rugby,S7,1,1.0,0.0
+2015,Rugby,S8,12,12.0,0.0
+2015,Rugby,S9,6,6.0,0.0
+2015,Sailing,M1,0,0.0,0.0
+2015,Sailing,M2,0,0.0,0.0
+2015,Sailing,P,0,0.0,0.0
+2015,Sailing,S1,0,0.0,0.0
+2015,Sailing,S2,0,0.0,0.0
+2015,Sailing,S3,0,0.0,0.0
+2015,Sailing,S4,0,0.0,0.0
+2015,Sailing,S5,1,0.0,1.0
+2015,Sailing,S6,1,1.0,0.0
+2015,Sailing,S7,0,0.0,0.0
+2015,Sailing,S8,0,0.0,0.0
+2015,Sailing,S9,2,2.0,0.0
+2015,Shooting,M1,0,0.0,0.0
+2015,Shooting,M2,0,0.0,0.0
+2015,Shooting,P,8,8.0,0.0
+2015,Shooting,S1,1,0.619,0.381
+2015,Shooting,S2,0,0.0,0.0
+2015,Shooting,S3,1,0.619,0.381
+2015,Shooting,S4,1,0.619,0.381
+2015,Shooting,S5,6,3.714,2.286
+2015,Shooting,S6,5,5.0,0.0
+2015,Shooting,S7,1,1.0,0.0
+2015,Shooting,S8,1,1.0,0.0
+2015,Shooting,S9,0,0.0,0.0
+2015,Skating,M1,0,0.0,0.0
+2015,Skating,M2,0,0.0,0.0
+2015,Skating,P,0,0.0,0.0
+2015,Skating,S1,1,0.0,1.0
+2015,Skating,S2,0,0.0,0.0
+2015,Skating,S3,0,0.0,0.0
+2015,Skating,S4,0,0.0,0.0
+2015,Skating,S5,1,0.0,1.0
+2015,Skating,S6,4,4.0,0.0
+2015,Skating,S7,0,0.0,0.0
+2015,Skating,S8,0,0.0,0.0
+2015,Skating,S9,1,1.0,0.0
+2015,Skiing,M1,0,0.0,0.0
+2015,Skiing,M2,0,0.0,0.0
+2015,Skiing,P,0,0.0,0.0
+2015,Skiing,S1,1,0.7,0.3
+2015,Skiing,S2,0,0.0,0.0
+2015,Skiing,S3,3,2.1,0.9
+2015,Skiing,S4,0,0.0,0.0
+2015,Skiing,S5,0,0.0,0.0
+2015,Skiing,S6,2,2.0,0.0
+2015,Skiing,S7,0,0.0,0.0
+2015,Skiing,S8,0,0.0,0.0
+2015,Skiing,S9,6,6.0,0.0
+2015,Table Tennis,M1,0,0.0,0.0
+2015,Table Tennis,M2,0,0.0,0.0
+2015,Table Tennis,P,0,0.0,0.0
+2015,Table Tennis,S1,0,0.0,0.0
+2015,Table Tennis,S2,0,0.0,0.0
+2015,Table Tennis,S3,0,0.0,0.0
+2015,Table Tennis,S4,0,0.0,0.0
+2015,Table Tennis,S5,0,0.0,0.0
+2015,Table Tennis,S6,1,1.0,0.0
+2015,Table Tennis,S7,0,0.0,0.0
+2015,Table Tennis,S8,0,0.0,0.0
+2015,Table Tennis,S9,4,4.0,0.0
+2015,Taekwondo,M1,0,0.0,0.0
+2015,Taekwondo,M2,0,0.0,0.0
+2015,Taekwondo,P,0,0.0,0.0
+2015,Taekwondo,S1,9,6.882,2.118
+2015,Taekwondo,S2,1,0.765,0.235
+2015,Taekwondo,S3,0,0.0,0.0
+2015,Taekwondo,S4,0,0.0,0.0
+2015,Taekwondo,S5,7,5.353,1.647
+2015,Taekwondo,S6,2,2.0,0.0
+2015,Taekwondo,S7,0,0.0,0.0
+2015,Taekwondo,S8,1,1.0,0.0
+2015,Taekwondo,S9,1,1.0,0.0
+2015,Tennis,M1,0,0.0,0.0
+2015,Tennis,M2,0,0.0,0.0
+2015,Tennis,P,0,0.0,0.0
+2015,Tennis,S1,4,0.571,3.429
+2015,Tennis,S2,1,0.143,0.857
+2015,Tennis,S3,0,0.0,0.0
+2015,Tennis,S4,1,0.143,0.857
+2015,Tennis,S5,2,0.286,1.714
+2015,Tennis,S6,11,11.0,0.0
+2015,Tennis,S7,0,0.0,0.0
+2015,Tennis,S8,2,2.0,0.0
+2015,Tennis,S9,3,3.0,0.0
+2015,Triathlon,M1,0,0.0,0.0
+2015,Triathlon,M2,0,0.0,0.0
+2015,Triathlon,P,0,0.0,0.0
+2015,Triathlon,S1,5,3.864,1.136
+2015,Triathlon,S2,0,0.0,0.0
+2015,Triathlon,S3,3,2.318,0.682
+2015,Triathlon,S4,0,0.0,0.0
+2015,Triathlon,S5,3,2.318,0.682
+2015,Triathlon,S6,8,8.0,0.0
+2015,Triathlon,S7,1,1.0,0.0
+2015,Triathlon,S8,0,0.0,0.0
+2015,Triathlon,S9,5,5.0,0.0
+2015,Volleyball,M1,0,0.0,0.0
+2015,Volleyball,M2,0,0.0,0.0
+2015,Volleyball,P,0,0.0,0.0
+2015,Volleyball,S1,11,8.744,2.256
+2015,Volleyball,S2,0,0.0,0.0
+2015,Volleyball,S3,0,0.0,0.0
+2015,Volleyball,S4,0,0.0,0.0
+2015,Volleyball,S5,2,1.59,0.41
+2015,Volleyball,S6,9,9.0,0.0
+2015,Volleyball,S7,0,0.0,0.0
+2015,Volleyball,S8,4,4.0,0.0
+2015,Volleyball,S9,2,2.0,0.0
+2015,Weightlifting,M1,0,0.0,0.0
+2015,Weightlifting,M2,0,0.0,0.0
+2015,Weightlifting,P,0,0.0,0.0
+2015,Weightlifting,S1,261,177.414,83.586
+2015,Weightlifting,S2,8,5.438,2.562
+2015,Weightlifting,S3,0,0.0,0.0
+2015,Weightlifting,S4,15,10.196,4.804
+2015,Weightlifting,S5,18,12.235,5.765
+2015,Weightlifting,S6,23,23.0,0.0
+2015,Weightlifting,S7,2,2.0,0.0
+2015,Weightlifting,S8,2,2.0,0.0
+2015,Weightlifting,S9,4,4.0,0.0
+2015,Wrestling,M1,0,0.0,0.0
+2015,Wrestling,M2,0,0.0,0.0
+2015,Wrestling,P,0,0.0,0.0
+2015,Wrestling,S1,31,21.951,9.049
+2015,Wrestling,S2,2,1.416,0.584
+2015,Wrestling,S3,0,0.0,0.0
+2015,Wrestling,S4,1,0.708,0.292
+2015,Wrestling,S5,17,12.038,4.962
+2015,Wrestling,S6,14,14.0,0.0
+2015,Wrestling,S7,0,0.0,0.0
+2015,Wrestling,S8,1,1.0,0.0
+2015,Wrestling,S9,5,5.0,0.0
+2016,Aquatics,M1,0,0.0,0.0
+2016,Aquatics,M2,0,0.0,0.0
+2016,Aquatics,P,0,0.0,0.0
+2016,Aquatics,S1,36,17.817,18.183
+2016,Aquatics,S2,5,2.475,2.525
+2016,Aquatics,S3,19,9.404,9.596
+2016,Aquatics,S4,37,18.312,18.688
+2016,Aquatics,S5,13,6.434,6.566
+2016,Aquatics,S6,29,29.0,0.0
+2016,Aquatics,S7,0,0.0,0.0
+2016,Aquatics,S8,4,4.0,0.0
+2016,Aquatics,S9,9,9.0,0.0
+2016,Archery,M1,0,0.0,0.0
+2016,Archery,M2,0,0.0,0.0
+2016,Archery,P,2,2.0,0.0
+2016,Archery,S1,2,0.5,1.5
+2016,Archery,S2,0,0.0,0.0
+2016,Archery,S3,0,0.0,0.0
+2016,Archery,S4,0,0.0,0.0
+2016,Archery,S5,3,0.75,2.25
+2016,Archery,S6,3,3.0,0.0
+2016,Archery,S7,0,0.0,0.0
+2016,Archery,S8,0,0.0,0.0
+2016,Archery,S9,0,0.0,0.0
+2016,Athletics,M1,0,0.0,0.0
+2016,Athletics,M2,2,1.04,0.96
+2016,Athletics,P,0,0.0,0.0
+2016,Athletics,S1,143,74.335,68.665
+2016,Athletics,S2,28,14.555,13.445
+2016,Athletics,S3,12,6.238,5.762
+2016,Athletics,S4,139,72.256,66.744
+2016,Athletics,S5,20,10.397,9.603
+2016,Athletics,S6,40,40.0,0.0
+2016,Athletics,S7,1,1.0,0.0
+2016,Athletics,S8,1,1.0,0.0
+2016,Athletics,S9,36,36.0,0.0
+2016,Badminton,M1,0,0.0,0.0
+2016,Badminton,M2,0,0.0,0.0
+2016,Badminton,P,0,0.0,0.0
+2016,Badminton,S1,2,0.667,1.333
+2016,Badminton,S2,0,0.0,0.0
+2016,Badminton,S3,1,0.333,0.667
+2016,Badminton,S4,0,0.0,0.0
+2016,Badminton,S5,0,0.0,0.0
+2016,Badminton,S6,1,1.0,0.0
+2016,Badminton,S7,0,0.0,0.0
+2016,Badminton,S8,1,1.0,0.0
+2016,Badminton,S9,1,1.0,0.0
+2016,Basketball,M1,0,0.0,0.0
+2016,Basketball,M2,0,0.0,0.0
+2016,Basketball,P,0,0.0,0.0
+2016,Basketball,S1,15,11.144,3.856
+2016,Basketball,S2,0,0.0,0.0
+2016,Basketball,S3,4,2.972,1.028
+2016,Basketball,S4,3,2.229,0.771
+2016,Basketball,S5,5,3.715,1.285
+2016,Basketball,S6,14,14.0,0.0
+2016,Basketball,S7,0,0.0,0.0
+2016,Basketball,S8,15,15.0,0.0
+2016,Basketball,S9,3,3.0,0.0
+2016,Biathlon,M1,0,0.0,0.0
+2016,Biathlon,M2,0,0.0,0.0
+2016,Biathlon,P,0,0.0,0.0
+2016,Biathlon,S1,0,0.0,0.0
+2016,Biathlon,S2,0,0.0,0.0
+2016,Biathlon,S3,0,0.0,0.0
+2016,Biathlon,S4,14,6.125,7.875
+2016,Biathlon,S5,2,0.875,1.125
+2016,Biathlon,S6,0,0.0,0.0
+2016,Biathlon,S7,0,0.0,0.0
+2016,Biathlon,S8,0,0.0,0.0
+2016,Biathlon,S9,0,0.0,0.0
+2016,Bobsleigh,M1,0,0.0,0.0
+2016,Bobsleigh,M2,0,0.0,0.0
+2016,Bobsleigh,P,0,0.0,0.0
+2016,Bobsleigh,S1,1,0.667,0.333
+2016,Bobsleigh,S2,0,0.0,0.0
+2016,Bobsleigh,S3,0,0.0,0.0
+2016,Bobsleigh,S4,5,3.333,1.667
+2016,Bobsleigh,S5,0,0.0,0.0
+2016,Bobsleigh,S6,0,0.0,0.0
+2016,Bobsleigh,S7,0,0.0,0.0
+2016,Bobsleigh,S8,0,0.0,0.0
+2016,Bobsleigh,S9,0,0.0,0.0
+2016,Boxing,M1,0,0.0,0.0
+2016,Boxing,M2,0,0.0,0.0
+2016,Boxing,P,0,0.0,0.0
+2016,Boxing,S1,38,27.445,10.555
+2016,Boxing,S2,1,0.722,0.278
+2016,Boxing,S3,6,4.333,1.667
+2016,Boxing,S4,24,17.333,6.667
+2016,Boxing,S5,20,14.445,5.555
+2016,Boxing,S6,17,17.0,0.0
+2016,Boxing,S7,0,0.0,0.0
+2016,Boxing,S8,2,2.0,0.0
+2016,Boxing,S9,1,1.0,0.0
+2016,Canoe,M1,0,0.0,0.0
+2016,Canoe,M2,0,0.0,0.0
+2016,Canoe,P,0,0.0,0.0
+2016,Canoe,S1,21,6.971,14.029
+2016,Canoe,S2,2,0.664,1.336
+2016,Canoe,S3,1,0.332,0.668
+2016,Canoe,S4,49,16.265,32.735
+2016,Canoe,S5,1,0.332,0.668
+2016,Canoe,S6,3,3.0,0.0
+2016,Canoe,S7,1,1.0,0.0
+2016,Canoe,S8,0,0.0,0.0
+2016,Canoe,S9,0,0.0,0.0
+2016,Cycling,M1,0,0.0,0.0
+2016,Cycling,M2,0,0.0,0.0
+2016,Cycling,P,0,0.0,0.0
+2016,Cycling,S1,91,69.807,21.193
+2016,Cycling,S2,46,35.287,10.713
+2016,Cycling,S3,20,15.342,4.658
+2016,Cycling,S4,35,26.849,8.151
+2016,Cycling,S5,14,10.739,3.261
+2016,Cycling,S6,59,59.0,0.0
+2016,Cycling,S7,7,7.0,0.0
+2016,Cycling,S8,2,2.0,0.0
+2016,Cycling,S9,36,36.0,0.0
+2016,Equestrian,M1,0,0.0,0.0
+2016,Equestrian,M2,0,0.0,0.0
+2016,Equestrian,P,0,0.0,0.0
+2016,Equestrian,S1,0,0.0,0.0
+2016,Equestrian,S2,0,0.0,0.0
+2016,Equestrian,S3,0,0.0,0.0
+2016,Equestrian,S4,0,0.0,0.0
+2016,Equestrian,S5,3,1.0,2.0
+2016,Equestrian,S6,1,1.0,0.0
+2016,Equestrian,S7,0,0.0,0.0
+2016,Equestrian,S8,0,0.0,0.0
+2016,Equestrian,S9,1,1.0,0.0
+2016,Fencing,M1,0,0.0,0.0
+2016,Fencing,M2,0,0.0,0.0
+2016,Fencing,P,0,0.0,0.0
+2016,Fencing,S1,0,0.0,0.0
+2016,Fencing,S2,0,0.0,0.0
+2016,Fencing,S3,2,1.429,0.571
+2016,Fencing,S4,0,0.0,0.0
+2016,Fencing,S5,2,1.429,0.571
+2016,Fencing,S6,2,2.0,0.0
+2016,Fencing,S7,0,0.0,0.0
+2016,Fencing,S8,1,1.0,0.0
+2016,Fencing,S9,1,1.0,0.0
+2016,Field Hockey,M1,0,0.0,0.0
+2016,Field Hockey,M2,0,0.0,0.0
+2016,Field Hockey,P,0,0.0,0.0
+2016,Field Hockey,S1,6,6.0,0.0
+2016,Field Hockey,S2,0,0.0,0.0
+2016,Field Hockey,S3,0,0.0,0.0
+2016,Field Hockey,S4,1,1.0,0.0
+2016,Field Hockey,S5,1,1.0,0.0
+2016,Field Hockey,S6,1,1.0,0.0
+2016,Field Hockey,S7,0,0.0,0.0
+2016,Field Hockey,S8,1,1.0,0.0
+2016,Field Hockey,S9,1,1.0,0.0
+2016,Football,M1,0,0.0,0.0
+2016,Football,M2,1,0.782,0.218
+2016,Football,P,0,0.0,0.0
+2016,Football,S1,75,58.646,16.354
+2016,Football,S2,2,1.564,0.436
+2016,Football,S3,5,3.91,1.09
+2016,Football,S4,11,8.601,2.399
+2016,Football,S5,7,5.474,1.526
+2016,Football,S6,42,42.0,0.0
+2016,Football,S7,0,0.0,0.0
+2016,Football,S8,13,13.0,0.0
+2016,Football,S9,29,29.0,0.0
+2016,Golf,M1,0,0.0,0.0
+2016,Golf,M2,0,0.0,0.0
+2016,Golf,P,0,0.0,0.0
+2016,Golf,S1,1,1.0,0.0
+2016,Golf,S2,0,0.0,0.0
+2016,Golf,S3,0,0.0,0.0
+2016,Golf,S4,0,0.0,0.0
+2016,Golf,S5,0,0.0,0.0
+2016,Golf,S6,2,2.0,0.0
+2016,Golf,S7,0,0.0,0.0
+2016,Golf,S8,0,0.0,0.0
+2016,Golf,S9,0,0.0,0.0
+2016,Gymnastics,M1,0,0.0,0.0
+2016,Gymnastics,M2,0,0.0,0.0
+2016,Gymnastics,P,0,0.0,0.0
+2016,Gymnastics,S1,0,0.0,0.0
+2016,Gymnastics,S2,0,0.0,0.0
+2016,Gymnastics,S3,0,0.0,0.0
+2016,Gymnastics,S4,2,0.889,1.111
+2016,Gymnastics,S5,4,1.778,2.222
+2016,Gymnastics,S6,13,13.0,0.0
+2016,Gymnastics,S7,0,0.0,0.0
+2016,Gymnastics,S8,1,1.0,0.0
+2016,Gymnastics,S9,0,0.0,0.0
+2016,Handball,M1,0,0.0,0.0
+2016,Handball,M2,0,0.0,0.0
+2016,Handball,P,0,0.0,0.0
+2016,Handball,S1,2,0.812,1.188
+2016,Handball,S2,0,0.0,0.0
+2016,Handball,S3,3,1.219,1.781
+2016,Handball,S4,0,0.0,0.0
+2016,Handball,S5,1,0.406,0.594
+2016,Handball,S6,8,8.0,0.0
+2016,Handball,S7,3,3.0,0.0
+2016,Handball,S8,2,2.0,0.0
+2016,Handball,S9,0,0.0,0.0
+2016,Ice Hockey,M1,0,0.0,0.0
+2016,Ice Hockey,M2,0,0.0,0.0
+2016,Ice Hockey,P,0,0.0,0.0
+2016,Ice Hockey,S1,6,4.812,1.188
+2016,Ice Hockey,S2,0,0.0,0.0
+2016,Ice Hockey,S3,8,6.415,1.585
+2016,Ice Hockey,S4,9,7.217,1.783
+2016,Ice Hockey,S5,0,0.0,0.0
+2016,Ice Hockey,S6,9,9.0,0.0
+2016,Ice Hockey,S7,0,0.0,0.0
+2016,Ice Hockey,S8,7,7.0,0.0
+2016,Ice Hockey,S9,2,2.0,0.0
+2016,Judo,M1,0,0.0,0.0
+2016,Judo,M2,0,0.0,0.0
+2016,Judo,P,0,0.0,0.0
+2016,Judo,S1,21,14.221,6.779
+2016,Judo,S2,1,0.677,0.323
+2016,Judo,S3,3,2.032,0.968
+2016,Judo,S4,15,10.158,4.842
+2016,Judo,S5,15,10.158,4.842
+2016,Judo,S6,3,3.0,0.0
+2016,Judo,S7,0,0.0,0.0
+2016,Judo,S8,0,0.0,0.0
+2016,Judo,S9,0,0.0,0.0
+2016,Luge,M1,0,0.0,0.0
+2016,Luge,M2,0,0.0,0.0
+2016,Luge,P,0,0.0,0.0
+2016,Luge,S1,0,0.0,0.0
+2016,Luge,S2,0,0.0,0.0
+2016,Luge,S3,0,0.0,0.0
+2016,Luge,S4,0,0.0,0.0
+2016,Luge,S5,1,1.0,0.0
+2016,Luge,S6,0,0.0,0.0
+2016,Luge,S7,0,0.0,0.0
+2016,Luge,S8,0,0.0,0.0
+2016,Luge,S9,0,0.0,0.0
+2016,Modern Pentathlon,M1,0,0.0,0.0
+2016,Modern Pentathlon,M2,0,0.0,0.0
+2016,Modern Pentathlon,P,0,0.0,0.0
+2016,Modern Pentathlon,S1,2,1.429,0.571
+2016,Modern Pentathlon,S2,0,0.0,0.0
+2016,Modern Pentathlon,S3,0,0.0,0.0
+2016,Modern Pentathlon,S4,2,1.429,0.571
+2016,Modern Pentathlon,S5,3,2.143,0.857
+2016,Modern Pentathlon,S6,0,0.0,0.0
+2016,Modern Pentathlon,S7,0,0.0,0.0
+2016,Modern Pentathlon,S8,0,0.0,0.0
+2016,Modern Pentathlon,S9,0,0.0,0.0
+2016,Rowing,M1,0,0.0,0.0
+2016,Rowing,M2,0,0.0,0.0
+2016,Rowing,P,0,0.0,0.0
+2016,Rowing,S1,7,1.346,5.654
+2016,Rowing,S2,0,0.0,0.0
+2016,Rowing,S3,3,0.577,2.423
+2016,Rowing,S4,12,2.308,9.692
+2016,Rowing,S5,4,0.769,3.231
+2016,Rowing,S6,8,8.0,0.0
+2016,Rowing,S7,0,0.0,0.0
+2016,Rowing,S8,0,0.0,0.0
+2016,Rowing,S9,1,1.0,0.0
+2016,Rugby,M1,0,0.0,0.0
+2016,Rugby,M2,0,0.0,0.0
+2016,Rugby,P,0,0.0,0.0
+2016,Rugby,S1,53,27.787,25.213
+2016,Rugby,S2,2,1.049,0.951
+2016,Rugby,S3,10,5.243,4.757
+2016,Rugby,S4,13,6.816,6.184
+2016,Rugby,S5,6,3.146,2.854
+2016,Rugby,S6,11,11.0,0.0
+2016,Rugby,S7,2,2.0,0.0
+2016,Rugby,S8,4,4.0,0.0
+2016,Rugby,S9,10,10.0,0.0
+2016,Sailing,M1,0,0.0,0.0
+2016,Sailing,M2,0,0.0,0.0
+2016,Sailing,P,0,0.0,0.0
+2016,Sailing,S1,1,0.333,0.667
+2016,Sailing,S2,0,0.0,0.0
+2016,Sailing,S3,1,0.333,0.667
+2016,Sailing,S4,0,0.0,0.0
+2016,Sailing,S5,1,0.333,0.667
+2016,Sailing,S6,2,2.0,0.0
+2016,Sailing,S7,0,0.0,0.0
+2016,Sailing,S8,1,1.0,0.0
+2016,Sailing,S9,0,0.0,0.0
+2016,Shooting,M1,0,0.0,0.0
+2016,Shooting,M2,0,0.0,0.0
+2016,Shooting,P,0,0.0,0.0
+2016,Shooting,S1,0,0.0,0.0
+2016,Shooting,S2,0,0.0,0.0
+2016,Shooting,S3,0,0.0,0.0
+2016,Shooting,S4,2,1.25,0.75
+2016,Shooting,S5,2,1.25,0.75
+2016,Shooting,S6,2,2.0,0.0
+2016,Shooting,S7,0,0.0,0.0
+2016,Shooting,S8,0,0.0,0.0
+2016,Shooting,S9,0,0.0,0.0
+2016,Skating,M1,0,0.0,0.0
+2016,Skating,M2,0,0.0,0.0
+2016,Skating,P,0,0.0,0.0
+2016,Skating,S1,2,1.654,0.346
+2016,Skating,S2,1,0.827,0.173
+2016,Skating,S3,0,0.0,0.0
+2016,Skating,S4,21,17.37,3.63
+2016,Skating,S5,0,0.0,0.0
+2016,Skating,S6,4,4.0,0.0
+2016,Skating,S7,0,0.0,0.0
+2016,Skating,S8,0,0.0,0.0
+2016,Skating,S9,0,0.0,0.0
+2016,Skiing,M1,0,0.0,0.0
+2016,Skiing,M2,0,0.0,0.0
+2016,Skiing,P,0,0.0,0.0
+2016,Skiing,S1,1,0.0,1.0
+2016,Skiing,S2,0,0.0,0.0
+2016,Skiing,S3,2,0.0,2.0
+2016,Skiing,S4,5,0.0,5.0
+2016,Skiing,S5,1,0.0,1.0
+2016,Skiing,S6,3,3.0,0.0
+2016,Skiing,S7,0,0.0,0.0
+2016,Skiing,S8,0,0.0,0.0
+2016,Skiing,S9,1,1.0,0.0
+2016,Table Tennis,M1,0,0.0,0.0
+2016,Table Tennis,M2,0,0.0,0.0
+2016,Table Tennis,P,0,0.0,0.0
+2016,Table Tennis,S1,0,0.0,0.0
+2016,Table Tennis,S2,0,0.0,0.0
+2016,Table Tennis,S3,0,0.0,0.0
+2016,Table Tennis,S4,1,0.0,1.0
+2016,Table Tennis,S5,0,0.0,0.0
+2016,Table Tennis,S6,1,1.0,0.0
+2016,Table Tennis,S7,0,0.0,0.0
+2016,Table Tennis,S8,0,0.0,0.0
+2016,Table Tennis,S9,0,0.0,0.0
+2016,Taekwondo,M1,0,0.0,0.0
+2016,Taekwondo,M2,0,0.0,0.0
+2016,Taekwondo,P,0,0.0,0.0
+2016,Taekwondo,S1,10,7.643,2.357
+2016,Taekwondo,S2,0,0.0,0.0
+2016,Taekwondo,S3,0,0.0,0.0
+2016,Taekwondo,S4,7,5.35,1.65
+2016,Taekwondo,S5,11,8.407,2.593
+2016,Taekwondo,S6,2,2.0,0.0
+2016,Taekwondo,S7,1,1.0,0.0
+2016,Taekwondo,S8,1,1.0,0.0
+2016,Taekwondo,S9,1,1.0,0.0
+2016,Tennis,M1,0,0.0,0.0
+2016,Tennis,M2,0,0.0,0.0
+2016,Tennis,P,0,0.0,0.0
+2016,Tennis,S1,19,15.737,3.263
+2016,Tennis,S2,0,0.0,0.0
+2016,Tennis,S3,1,0.828,0.172
+2016,Tennis,S4,9,7.455,1.545
+2016,Tennis,S5,1,0.828,0.172
+2016,Tennis,S6,1,1.0,0.0
+2016,Tennis,S7,0,0.0,0.0
+2016,Tennis,S8,1,1.0,0.0
+2016,Tennis,S9,2,2.0,0.0
+2016,Triathlon,M1,0,0.0,0.0
+2016,Triathlon,M2,1,0.73,0.27
+2016,Triathlon,P,0,0.0,0.0
+2016,Triathlon,S1,8,5.842,2.158
+2016,Triathlon,S2,3,2.191,0.809
+2016,Triathlon,S3,9,6.572,2.428
+2016,Triathlon,S4,6,4.381,1.619
+2016,Triathlon,S5,2,1.46,0.54
+2016,Triathlon,S6,4,4.0,0.0
+2016,Triathlon,S7,0,0.0,0.0
+2016,Triathlon,S8,0,0.0,0.0
+2016,Triathlon,S9,5,5.0,0.0
+2016,Volleyball,M1,0,0.0,0.0
+2016,Volleyball,M2,0,0.0,0.0
+2016,Volleyball,P,0,0.0,0.0
+2016,Volleyball,S1,21,13.642,7.358
+2016,Volleyball,S2,0,0.0,0.0
+2016,Volleyball,S3,0,0.0,0.0
+2016,Volleyball,S4,5,3.248,1.752
+2016,Volleyball,S5,3,1.949,1.051
+2016,Volleyball,S6,3,3.0,0.0
+2016,Volleyball,S7,0,0.0,0.0
+2016,Volleyball,S8,1,1.0,0.0
+2016,Volleyball,S9,2,2.0,0.0
+2016,Weightlifting,M1,0,0.0,0.0
+2016,Weightlifting,M2,0,0.0,0.0
+2016,Weightlifting,P,0,0.0,0.0
+2016,Weightlifting,S1,111,69.775,41.225
+2016,Weightlifting,S2,5,3.143,1.857
+2016,Weightlifting,S3,6,3.772,2.228
+2016,Weightlifting,S4,42,26.401,15.599
+2016,Weightlifting,S5,11,6.915,4.085
+2016,Weightlifting,S6,20,20.0,0.0
+2016,Weightlifting,S7,0,0.0,0.0
+2016,Weightlifting,S8,2,2.0,0.0
+2016,Weightlifting,S9,4,4.0,0.0
+2016,Wrestling,M1,0,0.0,0.0
+2016,Wrestling,M2,0,0.0,0.0
+2016,Wrestling,P,0,0.0,0.0
+2016,Wrestling,S1,56,39.172,16.828
+2016,Wrestling,S2,1,0.699,0.301
+2016,Wrestling,S3,2,1.399,0.601
+2016,Wrestling,S4,68,47.566,20.434
+2016,Wrestling,S5,21,14.689,6.311
+2016,Wrestling,S6,7,7.0,0.0
+2016,Wrestling,S7,1,1.0,0.0
+2016,Wrestling,S8,2,2.0,0.0
+2016,Wrestling,S9,0,0.0,0.0
+2017,Aquatics,M1,0,0.0,0.0
+2017,Aquatics,M2,0,0.0,0.0
+2017,Aquatics,P,0,0.0,0.0
+2017,Aquatics,S1,32,16.745,15.255
+2017,Aquatics,S2,1,0.523,0.477
+2017,Aquatics,S3,8,4.186,3.814
+2017,Aquatics,S4,5,2.616,2.384
+2017,Aquatics,S5,7,3.663,3.337
+2017,Aquatics,S6,18,18.0,0.0
+2017,Aquatics,S7,1,1.0,0.0
+2017,Aquatics,S8,1,1.0,0.0
+2017,Aquatics,S9,4,4.0,0.0
+2017,Archery,M1,0,0.0,0.0
+2017,Archery,M2,0,0.0,0.0
+2017,Archery,P,3,3.0,0.0
+2017,Archery,S1,0,0.0,0.0
+2017,Archery,S2,0,0.0,0.0
+2017,Archery,S3,0,0.0,0.0
+2017,Archery,S4,0,0.0,0.0
+2017,Archery,S5,2,0.0,2.0
+2017,Archery,S6,0,0.0,0.0
+2017,Archery,S7,0,0.0,0.0
+2017,Archery,S8,0,0.0,0.0
+2017,Archery,S9,0,0.0,0.0
+2017,Athletics,M1,0,0.0,0.0
+2017,Athletics,M2,0,0.0,0.0
+2017,Athletics,P,0,0.0,0.0
+2017,Athletics,S1,149,100.669,48.331
+2017,Athletics,S2,43,29.052,13.948
+2017,Athletics,S3,18,12.161,5.839
+2017,Athletics,S4,27,18.242,8.758
+2017,Athletics,S5,24,16.215,7.785
+2017,Athletics,S6,30,30.0,0.0
+2017,Athletics,S7,3,3.0,0.0
+2017,Athletics,S8,7,7.0,0.0
+2017,Athletics,S9,32,32.0,0.0
+2017,Badminton,M1,0,0.0,0.0
+2017,Badminton,M2,0,0.0,0.0
+2017,Badminton,P,0,0.0,0.0
+2017,Badminton,S1,0,0.0,0.0
+2017,Badminton,S2,0,0.0,0.0
+2017,Badminton,S3,0,0.0,0.0
+2017,Badminton,S4,0,0.0,0.0
+2017,Badminton,S5,0,0.0,0.0
+2017,Badminton,S6,1,1.0,0.0
+2017,Badminton,S7,0,0.0,0.0
+2017,Badminton,S8,0,0.0,0.0
+2017,Badminton,S9,0,0.0,0.0
+2017,Basketball,M1,0,0.0,0.0
+2017,Basketball,M2,0,0.0,0.0
+2017,Basketball,P,0,0.0,0.0
+2017,Basketball,S1,7,5.368,1.632
+2017,Basketball,S2,0,0.0,0.0
+2017,Basketball,S3,6,4.601,1.399
+2017,Basketball,S4,3,2.301,0.699
+2017,Basketball,S5,0,0.0,0.0
+2017,Basketball,S6,16,16.0,0.0
+2017,Basketball,S7,0,0.0,0.0
+2017,Basketball,S8,10,10.0,0.0
+2017,Basketball,S9,4,4.0,0.0
+2017,Biathlon,M1,0,0.0,0.0
+2017,Biathlon,M2,0,0.0,0.0
+2017,Biathlon,P,0,0.0,0.0
+2017,Biathlon,S1,0,0.0,0.0
+2017,Biathlon,S2,0,0.0,0.0
+2017,Biathlon,S3,0,0.0,0.0
+2017,Biathlon,S4,0,0.0,0.0
+2017,Biathlon,S5,1,1.0,0.0
+2017,Biathlon,S6,0,0.0,0.0
+2017,Biathlon,S7,0,0.0,0.0
+2017,Biathlon,S8,0,0.0,0.0
+2017,Biathlon,S9,0,0.0,0.0
+2017,Bobsleigh,M1,0,0.0,0.0
+2017,Bobsleigh,M2,0,0.0,0.0
+2017,Bobsleigh,P,0,0.0,0.0
+2017,Bobsleigh,S1,0,0.0,0.0
+2017,Bobsleigh,S2,0,0.0,0.0
+2017,Bobsleigh,S3,0,0.0,0.0
+2017,Bobsleigh,S4,1,0.333,0.667
+2017,Bobsleigh,S5,2,0.667,1.333
+2017,Bobsleigh,S6,7,7.0,0.0
+2017,Bobsleigh,S7,0,0.0,0.0
+2017,Bobsleigh,S8,0,0.0,0.0
+2017,Bobsleigh,S9,0,0.0,0.0
+2017,Boxing,M1,0,0.0,0.0
+2017,Boxing,M2,0,0.0,0.0
+2017,Boxing,P,0,0.0,0.0
+2017,Boxing,S1,19,11.261,7.739
+2017,Boxing,S2,1,0.593,0.407
+2017,Boxing,S3,6,3.556,2.444
+2017,Boxing,S4,9,5.334,3.666
+2017,Boxing,S5,29,17.189,11.811
+2017,Boxing,S6,7,7.0,0.0
+2017,Boxing,S7,3,3.0,0.0
+2017,Boxing,S8,7,7.0,0.0
+2017,Boxing,S9,4,4.0,0.0
+2017,Canoe,M1,0,0.0,0.0
+2017,Canoe,M2,0,0.0,0.0
+2017,Canoe,P,0,0.0,0.0
+2017,Canoe,S1,18,10.224,7.776
+2017,Canoe,S2,2,1.136,0.864
+2017,Canoe,S3,1,0.568,0.432
+2017,Canoe,S4,2,1.136,0.864
+2017,Canoe,S5,2,1.136,0.864
+2017,Canoe,S6,1,1.0,0.0
+2017,Canoe,S7,0,0.0,0.0
+2017,Canoe,S8,0,0.0,0.0
+2017,Canoe,S9,1,1.0,0.0
+2017,Cycling,M1,0,0.0,0.0
+2017,Cycling,M2,0,0.0,0.0
+2017,Cycling,P,0,0.0,0.0
+2017,Cycling,S1,110,88.685,21.315
+2017,Cycling,S2,48,38.699,9.301
+2017,Cycling,S3,24,19.349,4.651
+2017,Cycling,S4,20,16.125,3.875
+2017,Cycling,S5,20,16.125,3.875
+2017,Cycling,S6,67,67.0,0.0
+2017,Cycling,S7,14,14.0,0.0
+2017,Cycling,S8,3,3.0,0.0
+2017,Cycling,S9,59,59.0,0.0
+2017,Equestrian,M1,0,0.0,0.0
+2017,Equestrian,M2,0,0.0,0.0
+2017,Equestrian,P,0,0.0,0.0
+2017,Equestrian,S1,1,1.0,0.0
+2017,Equestrian,S2,0,0.0,0.0
+2017,Equestrian,S3,0,0.0,0.0
+2017,Equestrian,S4,1,1.0,0.0
+2017,Equestrian,S5,1,1.0,0.0
+2017,Equestrian,S6,5,5.0,0.0
+2017,Equestrian,S7,0,0.0,0.0
+2017,Equestrian,S8,0,0.0,0.0
+2017,Equestrian,S9,0,0.0,0.0
+2017,Fencing,M1,0,0.0,0.0
+2017,Fencing,M2,0,0.0,0.0
+2017,Fencing,P,0,0.0,0.0
+2017,Fencing,S1,1,0.611,0.389
+2017,Fencing,S2,0,0.0,0.0
+2017,Fencing,S3,1,0.611,0.389
+2017,Fencing,S4,0,0.0,0.0
+2017,Fencing,S5,1,0.611,0.389
+2017,Fencing,S6,1,1.0,0.0
+2017,Fencing,S7,0,0.0,0.0
+2017,Fencing,S8,1,1.0,0.0
+2017,Fencing,S9,2,2.0,0.0
+2017,Field Hockey,M1,0,0.0,0.0
+2017,Field Hockey,M2,0,0.0,0.0
+2017,Field Hockey,P,0,0.0,0.0
+2017,Field Hockey,S1,9,5.85,3.15
+2017,Field Hockey,S2,0,0.0,0.0
+2017,Field Hockey,S3,0,0.0,0.0
+2017,Field Hockey,S4,1,0.65,0.35
+2017,Field Hockey,S5,0,0.0,0.0
+2017,Field Hockey,S6,3,3.0,0.0
+2017,Field Hockey,S7,0,0.0,0.0
+2017,Field Hockey,S8,0,0.0,0.0
+2017,Field Hockey,S9,1,1.0,0.0
+2017,Football,M1,0,0.0,0.0
+2017,Football,M2,0,0.0,0.0
+2017,Football,P,0,0.0,0.0
+2017,Football,S1,45,29.365,15.635
+2017,Football,S2,4,2.61,1.39
+2017,Football,S3,10,6.525,3.475
+2017,Football,S4,3,1.958,1.042
+2017,Football,S5,20,13.051,6.949
+2017,Football,S6,41,41.0,0.0
+2017,Football,S7,7,7.0,0.0
+2017,Football,S8,15,15.0,0.0
+2017,Football,S9,38,38.0,0.0
+2017,Golf,M1,0,0.0,0.0
+2017,Golf,M2,0,0.0,0.0
+2017,Golf,P,1,1.0,0.0
+2017,Golf,S1,1,1.0,0.0
+2017,Golf,S2,0,0.0,0.0
+2017,Golf,S3,0,0.0,0.0
+2017,Golf,S4,0,0.0,0.0
+2017,Golf,S5,0,0.0,0.0
+2017,Golf,S6,0,0.0,0.0
+2017,Golf,S7,0,0.0,0.0
+2017,Golf,S8,1,1.0,0.0
+2017,Golf,S9,1,1.0,0.0
+2017,Gymnastics,M1,0,0.0,0.0
+2017,Gymnastics,M2,0,0.0,0.0
+2017,Gymnastics,P,0,0.0,0.0
+2017,Gymnastics,S1,1,0.644,0.356
+2017,Gymnastics,S2,0,0.0,0.0
+2017,Gymnastics,S3,0,0.0,0.0
+2017,Gymnastics,S4,0,0.0,0.0
+2017,Gymnastics,S5,8,5.156,2.844
+2017,Gymnastics,S6,7,7.0,0.0
+2017,Gymnastics,S7,0,0.0,0.0
+2017,Gymnastics,S8,0,0.0,0.0
+2017,Gymnastics,S9,0,0.0,0.0
+2017,Handball,M1,0,0.0,0.0
+2017,Handball,M2,0,0.0,0.0
+2017,Handball,P,0,0.0,0.0
+2017,Handball,S1,9,6.5,2.5
+2017,Handball,S2,0,0.0,0.0
+2017,Handball,S3,2,1.444,0.556
+2017,Handball,S4,3,2.167,0.833
+2017,Handball,S5,1,0.722,0.278
+2017,Handball,S6,6,6.0,0.0
+2017,Handball,S7,3,3.0,0.0
+2017,Handball,S8,1,1.0,0.0
+2017,Handball,S9,0,0.0,0.0
+2017,Ice Hockey,M1,0,0.0,0.0
+2017,Ice Hockey,M2,0,0.0,0.0
+2017,Ice Hockey,P,0,0.0,0.0
+2017,Ice Hockey,S1,4,2.995,1.005
+2017,Ice Hockey,S2,0,0.0,0.0
+2017,Ice Hockey,S3,5,3.744,1.256
+2017,Ice Hockey,S4,4,2.995,1.005
+2017,Ice Hockey,S5,1,0.749,0.251
+2017,Ice Hockey,S6,17,17.0,0.0
+2017,Ice Hockey,S7,0,0.0,0.0
+2017,Ice Hockey,S8,1,1.0,0.0
+2017,Ice Hockey,S9,2,2.0,0.0
+2017,Judo,M1,0,0.0,0.0
+2017,Judo,M2,0,0.0,0.0
+2017,Judo,P,0,0.0,0.0
+2017,Judo,S1,23,15.899,7.101
+2017,Judo,S2,0,0.0,0.0
+2017,Judo,S3,0,0.0,0.0
+2017,Judo,S4,8,5.53,2.47
+2017,Judo,S5,13,8.986,4.014
+2017,Judo,S6,12,12.0,0.0
+2017,Judo,S7,1,1.0,0.0
+2017,Judo,S8,1,1.0,0.0
+2017,Judo,S9,2,2.0,0.0
+2017,Luge,M1,0,0.0,0.0
+2017,Luge,M2,0,0.0,0.0
+2017,Luge,P,0,0.0,0.0
+2017,Luge,S1,0,0.0,0.0
+2017,Luge,S2,0,0.0,0.0
+2017,Luge,S3,0,0.0,0.0
+2017,Luge,S4,0,0.0,0.0
+2017,Luge,S5,0,0.0,0.0
+2017,Luge,S6,1,1.0,0.0
+2017,Luge,S7,0,0.0,0.0
+2017,Luge,S8,0,0.0,0.0
+2017,Luge,S9,0,0.0,0.0
+2017,Modern Pentathlon,M1,0,0.0,0.0
+2017,Modern Pentathlon,M2,0,0.0,0.0
+2017,Modern Pentathlon,P,0,0.0,0.0
+2017,Modern Pentathlon,S1,1,1.0,0.0
+2017,Modern Pentathlon,S2,0,0.0,0.0
+2017,Modern Pentathlon,S3,0,0.0,0.0
+2017,Modern Pentathlon,S4,0,0.0,0.0
+2017,Modern Pentathlon,S5,0,0.0,0.0
+2017,Modern Pentathlon,S6,0,0.0,0.0
+2017,Modern Pentathlon,S7,0,0.0,0.0
+2017,Modern Pentathlon,S8,1,1.0,0.0
+2017,Modern Pentathlon,S9,0,0.0,0.0
+2017,Rowing,M1,0,0.0,0.0
+2017,Rowing,M2,0,0.0,0.0
+2017,Rowing,P,0,0.0,0.0
+2017,Rowing,S1,14,7.543,6.457
+2017,Rowing,S2,1,0.539,0.461
+2017,Rowing,S3,1,0.539,0.461
+2017,Rowing,S4,3,1.616,1.384
+2017,Rowing,S5,9,4.849,4.151
+2017,Rowing,S6,3,3.0,0.0
+2017,Rowing,S7,0,0.0,0.0
+2017,Rowing,S8,0,0.0,0.0
+2017,Rowing,S9,2,2.0,0.0
+2017,Rugby,M1,0,0.0,0.0
+2017,Rugby,M2,0,0.0,0.0
+2017,Rugby,P,0,0.0,0.0
+2017,Rugby,S1,47,30.166,16.834
+2017,Rugby,S2,1,0.642,0.358
+2017,Rugby,S3,6,3.851,2.149
+2017,Rugby,S4,6,3.851,2.149
+2017,Rugby,S5,3,1.926,1.074
+2017,Rugby,S6,22,22.0,0.0
+2017,Rugby,S7,12,12.0,0.0
+2017,Rugby,S8,5,5.0,0.0
+2017,Rugby,S9,8,8.0,0.0
+2017,Sailing,M1,0,0.0,0.0
+2017,Sailing,M2,0,0.0,0.0
+2017,Sailing,P,0,0.0,0.0
+2017,Sailing,S1,1,0.0,1.0
+2017,Sailing,S2,0,0.0,0.0
+2017,Sailing,S3,0,0.0,0.0
+2017,Sailing,S4,0,0.0,0.0
+2017,Sailing,S5,1,0.0,1.0
+2017,Sailing,S6,0,0.0,0.0
+2017,Sailing,S7,0,0.0,0.0
+2017,Sailing,S8,1,1.0,0.0
+2017,Sailing,S9,0,0.0,0.0
+2017,Shooting,M1,0,0.0,0.0
+2017,Shooting,M2,0,0.0,0.0
+2017,Shooting,P,1,1.0,0.0
+2017,Shooting,S1,4,3.58,0.42
+2017,Shooting,S2,0,0.0,0.0
+2017,Shooting,S3,2,1.79,0.21
+2017,Shooting,S4,1,0.895,0.105
+2017,Shooting,S5,4,3.58,0.42
+2017,Shooting,S6,2,2.0,0.0
+2017,Shooting,S7,0,0.0,0.0
+2017,Shooting,S8,1,1.0,0.0
+2017,Shooting,S9,0,0.0,0.0
+2017,Skating,M1,0,0.0,0.0
+2017,Skating,M2,0,0.0,0.0
+2017,Skating,P,0,0.0,0.0
+2017,Skating,S1,3,1.0,2.0
+2017,Skating,S2,0,0.0,0.0
+2017,Skating,S3,0,0.0,0.0
+2017,Skating,S4,1,0.333,0.667
+2017,Skating,S5,2,0.667,1.333
+2017,Skating,S6,1,1.0,0.0
+2017,Skating,S7,0,0.0,0.0
+2017,Skating,S8,1,1.0,0.0
+2017,Skating,S9,0,0.0,0.0
+2017,Skiing,M1,0,0.0,0.0
+2017,Skiing,M2,0,0.0,0.0
+2017,Skiing,P,0,0.0,0.0
+2017,Skiing,S1,0,0.0,0.0
+2017,Skiing,S2,1,0.6,0.4
+2017,Skiing,S3,1,0.6,0.4
+2017,Skiing,S4,4,2.4,1.6
+2017,Skiing,S5,4,2.4,1.6
+2017,Skiing,S6,3,3.0,0.0
+2017,Skiing,S7,0,0.0,0.0
+2017,Skiing,S8,2,2.0,0.0
+2017,Skiing,S9,0,0.0,0.0
+2017,Table Tennis,M1,0,0.0,0.0
+2017,Table Tennis,M2,0,0.0,0.0
+2017,Table Tennis,P,0,0.0,0.0
+2017,Table Tennis,S1,0,0.0,0.0
+2017,Table Tennis,S2,0,0.0,0.0
+2017,Table Tennis,S3,0,0.0,0.0
+2017,Table Tennis,S4,1,0.0,1.0
+2017,Table Tennis,S5,0,0.0,0.0
+2017,Table Tennis,S6,0,0.0,0.0
+2017,Table Tennis,S7,1,1.0,0.0
+2017,Table Tennis,S8,1,1.0,0.0
+2017,Table Tennis,S9,0,0.0,0.0
+2017,Taekwondo,M1,0,0.0,0.0
+2017,Taekwondo,M2,0,0.0,0.0
+2017,Taekwondo,P,0,0.0,0.0
+2017,Taekwondo,S1,5,4.097,0.903
+2017,Taekwondo,S2,0,0.0,0.0
+2017,Taekwondo,S3,1,0.819,0.181
+2017,Taekwondo,S4,1,0.819,0.181
+2017,Taekwondo,S5,5,4.097,0.903
+2017,Taekwondo,S6,1,1.0,0.0
+2017,Taekwondo,S7,0,0.0,0.0
+2017,Taekwondo,S8,0,0.0,0.0
+2017,Taekwondo,S9,0,0.0,0.0
+2017,Tennis,M1,0,0.0,0.0
+2017,Tennis,M2,0,0.0,0.0
+2017,Tennis,P,0,0.0,0.0
+2017,Tennis,S1,3,2.671,0.329
+2017,Tennis,S2,0,0.0,0.0
+2017,Tennis,S3,0,0.0,0.0
+2017,Tennis,S4,2,1.781,0.219
+2017,Tennis,S5,5,4.452,0.548
+2017,Tennis,S6,16,16.0,0.0
+2017,Tennis,S7,1,1.0,0.0
+2017,Tennis,S8,3,3.0,0.0
+2017,Tennis,S9,4,4.0,0.0
+2017,Triathlon,M1,0,0.0,0.0
+2017,Triathlon,M2,0,0.0,0.0
+2017,Triathlon,P,0,0.0,0.0
+2017,Triathlon,S1,6,3.706,2.294
+2017,Triathlon,S2,3,1.853,1.147
+2017,Triathlon,S3,4,2.471,1.529
+2017,Triathlon,S4,0,0.0,0.0
+2017,Triathlon,S5,4,2.471,1.529
+2017,Triathlon,S6,4,4.0,0.0
+2017,Triathlon,S7,0,0.0,0.0
+2017,Triathlon,S8,0,0.0,0.0
+2017,Triathlon,S9,5,5.0,0.0
+2017,Volleyball,M1,0,0.0,0.0
+2017,Volleyball,M2,0,0.0,0.0
+2017,Volleyball,P,0,0.0,0.0
+2017,Volleyball,S1,11,6.378,4.622
+2017,Volleyball,S2,0,0.0,0.0
+2017,Volleyball,S3,3,1.739,1.261
+2017,Volleyball,S4,0,0.0,0.0
+2017,Volleyball,S5,3,1.739,1.261
+2017,Volleyball,S6,5,5.0,0.0
+2017,Volleyball,S7,0,0.0,0.0
+2017,Volleyball,S8,1,1.0,0.0
+2017,Volleyball,S9,2,2.0,0.0
+2017,Weightlifting,M1,0,0.0,0.0
+2017,Weightlifting,M2,0,0.0,0.0
+2017,Weightlifting,P,0,0.0,0.0
+2017,Weightlifting,S1,129,85.412,43.588
+2017,Weightlifting,S2,3,1.986,1.014
+2017,Weightlifting,S3,8,5.297,2.703
+2017,Weightlifting,S4,12,7.945,4.055
+2017,Weightlifting,S5,25,16.553,8.447
+2017,Weightlifting,S6,23,23.0,0.0
+2017,Weightlifting,S7,1,1.0,0.0
+2017,Weightlifting,S8,2,2.0,0.0
+2017,Weightlifting,S9,3,3.0,0.0
+2017,Wrestling,M1,0,0.0,0.0
+2017,Wrestling,M2,0,0.0,0.0
+2017,Wrestling,P,0,0.0,0.0
+2017,Wrestling,S1,46,35.75,10.25
+2017,Wrestling,S2,2,1.554,0.446
+2017,Wrestling,S3,4,3.109,0.891
+2017,Wrestling,S4,13,10.103,2.897
+2017,Wrestling,S5,18,13.989,4.011
+2017,Wrestling,S6,15,15.0,0.0
+2017,Wrestling,S7,0,0.0,0.0
+2017,Wrestling,S8,6,6.0,0.0
+2017,Wrestling,S9,3,3.0,0.0
+2018,Aquatics,M1,0,0.0,0.0
+2018,Aquatics,M2,0,0.0,0.0
+2018,Aquatics,P,0,0.0,0.0
+2018,Aquatics,S1,23,13.043,9.957
+2018,Aquatics,S2,1,0.567,0.433
+2018,Aquatics,S3,10,5.671,4.329
+2018,Aquatics,S4,8,4.537,3.463
+2018,Aquatics,S5,9,5.104,3.896
+2018,Aquatics,S6,26,26.0,0.0
+2018,Aquatics,S7,0,0.0,0.0
+2018,Aquatics,S8,1,1.0,0.0
+2018,Aquatics,S9,7,7.0,0.0
+2018,Archery,M1,0,0.0,0.0
+2018,Archery,M2,0,0.0,0.0
+2018,Archery,P,1,1.0,0.0
+2018,Archery,S1,1,0.583,0.417
+2018,Archery,S2,0,0.0,0.0
+2018,Archery,S3,0,0.0,0.0
+2018,Archery,S4,0,0.0,0.0
+2018,Archery,S5,2,1.167,0.833
+2018,Archery,S6,0,0.0,0.0
+2018,Archery,S7,0,0.0,0.0
+2018,Archery,S8,1,1.0,0.0
+2018,Archery,S9,0,0.0,0.0
+2018,Athletics,M1,0,0.0,0.0
+2018,Athletics,M2,0,0.0,0.0
+2018,Athletics,P,0,0.0,0.0
+2018,Athletics,S1,117,86.344,30.656
+2018,Athletics,S2,26,19.187,6.813
+2018,Athletics,S3,9,6.642,2.358
+2018,Athletics,S4,29,21.401,7.599
+2018,Athletics,S5,17,12.546,4.454
+2018,Athletics,S6,35,35.0,0.0
+2018,Athletics,S7,1,1.0,0.0
+2018,Athletics,S8,2,2.0,0.0
+2018,Athletics,S9,43,43.0,0.0
+2018,Badminton,M1,0,0.0,0.0
+2018,Badminton,M2,0,0.0,0.0
+2018,Badminton,P,0,0.0,0.0
+2018,Badminton,S1,1,0.0,1.0
+2018,Badminton,S2,0,0.0,0.0
+2018,Badminton,S3,0,0.0,0.0
+2018,Badminton,S4,0,0.0,0.0
+2018,Badminton,S5,0,0.0,0.0
+2018,Badminton,S6,0,0.0,0.0
+2018,Badminton,S7,0,0.0,0.0
+2018,Badminton,S8,0,0.0,0.0
+2018,Badminton,S9,0,0.0,0.0
+2018,Basketball,M1,0,0.0,0.0
+2018,Basketball,M2,0,0.0,0.0
+2018,Basketball,P,0,0.0,0.0
+2018,Basketball,S1,6,2.549,3.451
+2018,Basketball,S2,2,0.85,1.15
+2018,Basketball,S3,4,1.699,2.301
+2018,Basketball,S4,1,0.425,0.575
+2018,Basketball,S5,2,0.85,1.15
+2018,Basketball,S6,16,16.0,0.0
+2018,Basketball,S7,2,2.0,0.0
+2018,Basketball,S8,11,11.0,0.0
+2018,Basketball,S9,9,9.0,0.0
+2018,Biathlon,M1,0,0.0,0.0
+2018,Biathlon,M2,0,0.0,0.0
+2018,Biathlon,P,0,0.0,0.0
+2018,Biathlon,S1,0,0.0,0.0
+2018,Biathlon,S2,0,0.0,0.0
+2018,Biathlon,S3,0,0.0,0.0
+2018,Biathlon,S4,1,0.4,0.6
+2018,Biathlon,S5,4,1.6,2.4
+2018,Biathlon,S6,0,0.0,0.0
+2018,Biathlon,S7,0,0.0,0.0
+2018,Biathlon,S8,0,0.0,0.0
+2018,Biathlon,S9,0,0.0,0.0
+2018,Bobsleigh,M1,0,0.0,0.0
+2018,Bobsleigh,M2,0,0.0,0.0
+2018,Bobsleigh,P,0,0.0,0.0
+2018,Bobsleigh,S1,4,0.104,3.896
+2018,Bobsleigh,S2,0,0.0,0.0
+2018,Bobsleigh,S3,0,0.0,0.0
+2018,Bobsleigh,S4,1,0.026,0.974
+2018,Bobsleigh,S5,2,0.052,1.948
+2018,Bobsleigh,S6,2,2.0,0.0
+2018,Bobsleigh,S7,0,0.0,0.0
+2018,Bobsleigh,S8,3,3.0,0.0
+2018,Bobsleigh,S9,3,3.0,0.0
+2018,Boxing,M1,0,0.0,0.0
+2018,Boxing,M2,0,0.0,0.0
+2018,Boxing,P,0,0.0,0.0
+2018,Boxing,S1,32,23.881,8.119
+2018,Boxing,S2,0,0.0,0.0
+2018,Boxing,S3,4,2.985,1.015
+2018,Boxing,S4,9,6.716,2.284
+2018,Boxing,S5,26,19.403,6.597
+2018,Boxing,S6,13,13.0,0.0
+2018,Boxing,S7,2,2.0,0.0
+2018,Boxing,S8,9,9.0,0.0
+2018,Boxing,S9,2,2.0,0.0
+2018,Canoe,M1,0,0.0,0.0
+2018,Canoe,M2,0,0.0,0.0
+2018,Canoe,P,0,0.0,0.0
+2018,Canoe,S1,17,9.618,7.382
+2018,Canoe,S2,1,0.566,0.434
+2018,Canoe,S3,0,0.0,0.0
+2018,Canoe,S4,4,2.263,1.737
+2018,Canoe,S5,7,3.96,3.04
+2018,Canoe,S6,5,5.0,0.0
+2018,Canoe,S7,0,0.0,0.0
+2018,Canoe,S8,0,0.0,0.0
+2018,Canoe,S9,0,0.0,0.0
+2018,Curling,M1,0,0.0,0.0
+2018,Curling,M2,0,0.0,0.0
+2018,Curling,P,0,0.0,0.0
+2018,Curling,S1,0,0.0,0.0
+2018,Curling,S2,0,0.0,0.0
+2018,Curling,S3,0,0.0,0.0
+2018,Curling,S4,2,0.6,1.4
+2018,Curling,S5,3,0.9,2.1
+2018,Curling,S6,0,0.0,0.0
+2018,Curling,S7,0,0.0,0.0
+2018,Curling,S8,1,1.0,0.0
+2018,Curling,S9,1,1.0,0.0
+2018,Cycling,M1,3,2.38,0.62
+2018,Cycling,M2,0,0.0,0.0
+2018,Cycling,P,0,0.0,0.0
+2018,Cycling,S1,100,79.317,20.683
+2018,Cycling,S2,53,42.038,10.962
+2018,Cycling,S3,32,25.382,6.618
+2018,Cycling,S4,21,16.657,4.343
+2018,Cycling,S5,25,19.829,5.171
+2018,Cycling,S6,71,71.0,0.0
+2018,Cycling,S7,5,5.0,0.0
+2018,Cycling,S8,6,6.0,0.0
+2018,Cycling,S9,75,75.0,0.0
+2018,Equestrian,M1,0,0.0,0.0
+2018,Equestrian,M2,0,0.0,0.0
+2018,Equestrian,P,0,0.0,0.0
+2018,Equestrian,S1,3,2.19,0.81
+2018,Equestrian,S2,0,0.0,0.0
+2018,Equestrian,S3,0,0.0,0.0
+2018,Equestrian,S4,2,1.46,0.54
+2018,Equestrian,S5,4,2.921,1.079
+2018,Equestrian,S6,4,4.0,0.0
+2018,Equestrian,S7,0,0.0,0.0
+2018,Equestrian,S8,0,0.0,0.0
+2018,Equestrian,S9,4,4.0,0.0
+2018,Fencing,M1,0,0.0,0.0
+2018,Fencing,M2,0,0.0,0.0
+2018,Fencing,P,0,0.0,0.0
+2018,Fencing,S1,2,0.0,2.0
+2018,Fencing,S2,0,0.0,0.0
+2018,Fencing,S3,0,0.0,0.0
+2018,Fencing,S4,0,0.0,0.0
+2018,Fencing,S5,1,0.0,1.0
+2018,Fencing,S6,1,1.0,0.0
+2018,Fencing,S7,0,0.0,0.0
+2018,Fencing,S8,0,0.0,0.0
+2018,Fencing,S9,0,0.0,0.0
+2018,Field Hockey,M1,0,0.0,0.0
+2018,Field Hockey,M2,0,0.0,0.0
+2018,Field Hockey,P,0,0.0,0.0
+2018,Field Hockey,S1,13,7.841,5.159
+2018,Field Hockey,S2,0,0.0,0.0
+2018,Field Hockey,S3,0,0.0,0.0
+2018,Field Hockey,S4,1,0.603,0.397
+2018,Field Hockey,S5,0,0.0,0.0
+2018,Field Hockey,S6,4,4.0,0.0
+2018,Field Hockey,S7,1,1.0,0.0
+2018,Field Hockey,S8,1,1.0,0.0
+2018,Field Hockey,S9,0,0.0,0.0
+2018,Football,M1,0,0.0,0.0
+2018,Football,M2,0,0.0,0.0
+2018,Football,P,0,0.0,0.0
+2018,Football,S1,22,11.88,10.12
+2018,Football,S2,0,0.0,0.0
+2018,Football,S3,14,7.56,6.44
+2018,Football,S4,4,2.16,1.84
+2018,Football,S5,20,10.8,9.2
+2018,Football,S6,49,49.0,0.0
+2018,Football,S7,1,1.0,0.0
+2018,Football,S8,4,4.0,0.0
+2018,Football,S9,24,24.0,0.0
+2018,Golf,M1,0,0.0,0.0
+2018,Golf,M2,0,0.0,0.0
+2018,Golf,P,2,2.0,0.0
+2018,Golf,S1,0,0.0,0.0
+2018,Golf,S2,0,0.0,0.0
+2018,Golf,S3,0,0.0,0.0
+2018,Golf,S4,0,0.0,0.0
+2018,Golf,S5,0,0.0,0.0
+2018,Golf,S6,2,2.0,0.0
+2018,Golf,S7,0,0.0,0.0
+2018,Golf,S8,0,0.0,0.0
+2018,Golf,S9,1,1.0,0.0
+2018,Gymnastics,M1,0,0.0,0.0
+2018,Gymnastics,M2,0,0.0,0.0
+2018,Gymnastics,P,0,0.0,0.0
+2018,Gymnastics,S1,1,0.556,0.444
+2018,Gymnastics,S2,0,0.0,0.0
+2018,Gymnastics,S3,1,0.556,0.444
+2018,Gymnastics,S4,0,0.0,0.0
+2018,Gymnastics,S5,3,1.667,1.333
+2018,Gymnastics,S6,4,4.0,0.0
+2018,Gymnastics,S7,0,0.0,0.0
+2018,Gymnastics,S8,0,0.0,0.0
+2018,Gymnastics,S9,1,1.0,0.0
+2018,Handball,M1,0,0.0,0.0
+2018,Handball,M2,0,0.0,0.0
+2018,Handball,P,0,0.0,0.0
+2018,Handball,S1,7,5.661,1.339
+2018,Handball,S2,0,0.0,0.0
+2018,Handball,S3,5,4.043,0.957
+2018,Handball,S4,4,3.235,0.765
+2018,Handball,S5,7,5.661,1.339
+2018,Handball,S6,11,11.0,0.0
+2018,Handball,S7,0,0.0,0.0
+2018,Handball,S8,8,8.0,0.0
+2018,Handball,S9,2,2.0,0.0
+2018,Ice Hockey,M1,0,0.0,0.0
+2018,Ice Hockey,M2,0,0.0,0.0
+2018,Ice Hockey,P,0,0.0,0.0
+2018,Ice Hockey,S1,2,1.461,0.539
+2018,Ice Hockey,S2,0,0.0,0.0
+2018,Ice Hockey,S3,8,5.845,2.155
+2018,Ice Hockey,S4,7,5.115,1.885
+2018,Ice Hockey,S5,2,1.461,0.539
+2018,Ice Hockey,S6,8,8.0,0.0
+2018,Ice Hockey,S7,0,0.0,0.0
+2018,Ice Hockey,S8,1,1.0,0.0
+2018,Ice Hockey,S9,1,1.0,0.0
+2018,Judo,M1,0,0.0,0.0
+2018,Judo,M2,0,0.0,0.0
+2018,Judo,P,0,0.0,0.0
+2018,Judo,S1,16,8.34,7.66
+2018,Judo,S2,1,0.521,0.479
+2018,Judo,S3,3,1.564,1.436
+2018,Judo,S4,4,2.085,1.915
+2018,Judo,S5,14,7.298,6.702
+2018,Judo,S6,14,14.0,0.0
+2018,Judo,S7,0,0.0,0.0
+2018,Judo,S8,3,3.0,0.0
+2018,Judo,S9,2,2.0,0.0
+2018,Luge,M1,0,0.0,0.0
+2018,Luge,M2,0,0.0,0.0
+2018,Luge,P,0,0.0,0.0
+2018,Luge,S1,0,0.0,0.0
+2018,Luge,S2,0,0.0,0.0
+2018,Luge,S3,0,0.0,0.0
+2018,Luge,S4,0,0.0,0.0
+2018,Luge,S5,0,0.0,0.0
+2018,Luge,S6,3,3.0,0.0
+2018,Luge,S7,0,0.0,0.0
+2018,Luge,S8,0,0.0,0.0
+2018,Luge,S9,0,0.0,0.0
+2018,Modern Pentathlon,M1,0,0.0,0.0
+2018,Modern Pentathlon,M2,0,0.0,0.0
+2018,Modern Pentathlon,P,0,0.0,0.0
+2018,Modern Pentathlon,S1,1,1.0,0.0
+2018,Modern Pentathlon,S2,0,0.0,0.0
+2018,Modern Pentathlon,S3,0,0.0,0.0
+2018,Modern Pentathlon,S4,1,1.0,0.0
+2018,Modern Pentathlon,S5,0,0.0,0.0
+2018,Modern Pentathlon,S6,1,1.0,0.0
+2018,Modern Pentathlon,S7,0,0.0,0.0
+2018,Modern Pentathlon,S8,0,0.0,0.0
+2018,Modern Pentathlon,S9,0,0.0,0.0
+2018,Rowing,M1,0,0.0,0.0
+2018,Rowing,M2,0,0.0,0.0
+2018,Rowing,P,0,0.0,0.0
+2018,Rowing,S1,9,7.409,1.591
+2018,Rowing,S2,0,0.0,0.0
+2018,Rowing,S3,4,3.293,0.707
+2018,Rowing,S4,2,1.646,0.354
+2018,Rowing,S5,5,4.116,0.884
+2018,Rowing,S6,9,9.0,0.0
+2018,Rowing,S7,0,0.0,0.0
+2018,Rowing,S8,2,2.0,0.0
+2018,Rowing,S9,2,2.0,0.0
+2018,Rugby,M1,0,0.0,0.0
+2018,Rugby,M2,0,0.0,0.0
+2018,Rugby,P,0,0.0,0.0
+2018,Rugby,S1,39,18.906,20.094
+2018,Rugby,S2,3,1.454,1.546
+2018,Rugby,S3,2,0.97,1.03
+2018,Rugby,S4,8,3.878,4.122
+2018,Rugby,S5,4,1.939,2.061
+2018,Rugby,S6,15,15.0,0.0
+2018,Rugby,S7,0,0.0,0.0
+2018,Rugby,S8,7,7.0,0.0
+2018,Rugby,S9,10,10.0,0.0
+2018,Sailing,M1,0,0.0,0.0
+2018,Sailing,M2,0,0.0,0.0
+2018,Sailing,P,0,0.0,0.0
+2018,Sailing,S1,1,0.0,1.0
+2018,Sailing,S2,0,0.0,0.0
+2018,Sailing,S3,0,0.0,0.0
+2018,Sailing,S4,0,0.0,0.0
+2018,Sailing,S5,0,0.0,0.0
+2018,Sailing,S6,2,2.0,0.0
+2018,Sailing,S7,0,0.0,0.0
+2018,Sailing,S8,0,0.0,0.0
+2018,Sailing,S9,0,0.0,0.0
+2018,Shooting,M1,0,0.0,0.0
+2018,Shooting,M2,0,0.0,0.0
+2018,Shooting,P,5,5.0,0.0
+2018,Shooting,S1,7,5.829,1.171
+2018,Shooting,S2,0,0.0,0.0
+2018,Shooting,S3,1,0.833,0.167
+2018,Shooting,S4,5,4.163,0.837
+2018,Shooting,S5,7,5.829,1.171
+2018,Shooting,S6,3,3.0,0.0
+2018,Shooting,S7,0,0.0,0.0
+2018,Shooting,S8,1,1.0,0.0
+2018,Shooting,S9,0,0.0,0.0
+2018,Skating,M1,0,0.0,0.0
+2018,Skating,M2,0,0.0,0.0
+2018,Skating,P,0,0.0,0.0
+2018,Skating,S1,2,1.2,0.8
+2018,Skating,S2,0,0.0,0.0
+2018,Skating,S3,2,1.2,0.8
+2018,Skating,S4,0,0.0,0.0
+2018,Skating,S5,3,1.8,1.2
+2018,Skating,S6,1,1.0,0.0
+2018,Skating,S7,0,0.0,0.0
+2018,Skating,S8,3,3.0,0.0
+2018,Skating,S9,3,3.0,0.0
+2018,Skiing,M1,0,0.0,0.0
+2018,Skiing,M2,0,0.0,0.0
+2018,Skiing,P,0,0.0,0.0
+2018,Skiing,S1,3,1.909,1.091
+2018,Skiing,S2,1,0.636,0.364
+2018,Skiing,S3,0,0.0,0.0
+2018,Skiing,S4,4,2.545,1.455
+2018,Skiing,S5,3,1.909,1.091
+2018,Skiing,S6,2,2.0,0.0
+2018,Skiing,S7,0,0.0,0.0
+2018,Skiing,S8,1,1.0,0.0
+2018,Skiing,S9,1,1.0,0.0
+2018,Table Tennis,M1,0,0.0,0.0
+2018,Table Tennis,M2,0,0.0,0.0
+2018,Table Tennis,P,0,0.0,0.0
+2018,Table Tennis,S1,1,0.0,1.0
+2018,Table Tennis,S2,0,0.0,0.0
+2018,Table Tennis,S3,0,0.0,0.0
+2018,Table Tennis,S4,0,0.0,0.0
+2018,Table Tennis,S5,0,0.0,0.0
+2018,Table Tennis,S6,1,1.0,0.0
+2018,Table Tennis,S7,0,0.0,0.0
+2018,Table Tennis,S8,1,1.0,0.0
+2018,Table Tennis,S9,0,0.0,0.0
+2018,Taekwondo,M1,0,0.0,0.0
+2018,Taekwondo,M2,0,0.0,0.0
+2018,Taekwondo,P,0,0.0,0.0
+2018,Taekwondo,S1,3,2.337,0.663
+2018,Taekwondo,S2,0,0.0,0.0
+2018,Taekwondo,S3,0,0.0,0.0
+2018,Taekwondo,S4,1,0.779,0.221
+2018,Taekwondo,S5,15,11.684,3.316
+2018,Taekwondo,S6,1,1.0,0.0
+2018,Taekwondo,S7,0,0.0,0.0
+2018,Taekwondo,S8,1,1.0,0.0
+2018,Taekwondo,S9,0,0.0,0.0
+2018,Tennis,M1,0,0.0,0.0
+2018,Tennis,M2,0,0.0,0.0
+2018,Tennis,P,0,0.0,0.0
+2018,Tennis,S1,25,16.653,8.347
+2018,Tennis,S2,0,0.0,0.0
+2018,Tennis,S3,1,0.666,0.334
+2018,Tennis,S4,0,0.0,0.0
+2018,Tennis,S5,5,3.331,1.669
+2018,Tennis,S6,7,7.0,0.0
+2018,Tennis,S7,0,0.0,0.0
+2018,Tennis,S8,0,0.0,0.0
+2018,Tennis,S9,8,8.0,0.0
+2018,Triathlon,M1,0,0.0,0.0
+2018,Triathlon,M2,0,0.0,0.0
+2018,Triathlon,P,0,0.0,0.0
+2018,Triathlon,S1,16,13.308,2.692
+2018,Triathlon,S2,4,3.327,0.673
+2018,Triathlon,S3,7,5.822,1.178
+2018,Triathlon,S4,3,2.495,0.505
+2018,Triathlon,S5,0,0.0,0.0
+2018,Triathlon,S6,10,10.0,0.0
+2018,Triathlon,S7,1,1.0,0.0
+2018,Triathlon,S8,0,0.0,0.0
+2018,Triathlon,S9,12,12.0,0.0
+2018,Volleyball,M1,0,0.0,0.0
+2018,Volleyball,M2,0,0.0,0.0
+2018,Volleyball,P,0,0.0,0.0
+2018,Volleyball,S1,16,9.212,6.788
+2018,Volleyball,S2,1,0.576,0.424
+2018,Volleyball,S3,3,1.727,1.273
+2018,Volleyball,S4,2,1.152,0.848
+2018,Volleyball,S5,0,0.0,0.0
+2018,Volleyball,S6,10,10.0,0.0
+2018,Volleyball,S7,0,0.0,0.0
+2018,Volleyball,S8,5,5.0,0.0
+2018,Volleyball,S9,5,5.0,0.0
+2018,Weightlifting,M1,0,0.0,0.0
+2018,Weightlifting,M2,0,0.0,0.0
+2018,Weightlifting,P,0,0.0,0.0
+2018,Weightlifting,S1,143,75.211,67.789
+2018,Weightlifting,S2,4,2.104,1.896
+2018,Weightlifting,S3,4,2.104,1.896
+2018,Weightlifting,S4,18,9.467,8.533
+2018,Weightlifting,S5,14,7.363,6.637
+2018,Weightlifting,S6,34,34.0,0.0
+2018,Weightlifting,S7,0,0.0,0.0
+2018,Weightlifting,S8,5,5.0,0.0
+2018,Weightlifting,S9,12,12.0,0.0
+2018,Wrestling,M1,0,0.0,0.0
+2018,Wrestling,M2,0,0.0,0.0
+2018,Wrestling,P,0,0.0,0.0
+2018,Wrestling,S1,54,32.598,21.402
+2018,Wrestling,S2,0,0.0,0.0
+2018,Wrestling,S3,1,0.604,0.396
+2018,Wrestling,S4,10,6.037,3.963
+2018,Wrestling,S5,17,10.262,6.738
+2018,Wrestling,S6,12,12.0,0.0
+2018,Wrestling,S7,0,0.0,0.0
+2018,Wrestling,S8,1,1.0,0.0
+2018,Wrestling,S9,0,0.0,0.0
+2019,Aquatics,M1,0,0.0,0.0
+2019,Aquatics,M2,0,0.0,0.0
+2019,Aquatics,P,0,0.0,0.0
+2019,Aquatics,S1,23,14.945,8.055
+2019,Aquatics,S2,2,1.3,0.7
+2019,Aquatics,S3,9,5.848,3.152
+2019,Aquatics,S4,2,1.3,0.7
+2019,Aquatics,S5,12,7.797,4.203
+2019,Aquatics,S6,29,29.0,0.0
+2019,Aquatics,S7,0,0.0,0.0
+2019,Aquatics,S8,3,3.0,0.0
+2019,Aquatics,S9,3,3.0,0.0
+2019,Archery,M1,0,0.0,0.0
+2019,Archery,M2,0,0.0,0.0
+2019,Archery,P,3,3.0,0.0
+2019,Archery,S1,0,0.0,0.0
+2019,Archery,S2,0,0.0,0.0
+2019,Archery,S3,1,0.667,0.333
+2019,Archery,S4,0,0.0,0.0
+2019,Archery,S5,2,1.333,0.667
+2019,Archery,S6,0,0.0,0.0
+2019,Archery,S7,0,0.0,0.0
+2019,Archery,S8,0,0.0,0.0
+2019,Archery,S9,0,0.0,0.0
+2019,Athletics,M1,0,0.0,0.0
+2019,Athletics,M2,0,0.0,0.0
+2019,Athletics,P,0,0.0,0.0
+2019,Athletics,S1,133,92.658,40.342
+2019,Athletics,S2,32,22.294,9.706
+2019,Athletics,S3,8,5.573,2.427
+2019,Athletics,S4,18,12.54,5.46
+2019,Athletics,S5,21,14.63,6.37
+2019,Athletics,S6,69,69.0,0.0
+2019,Athletics,S7,0,0.0,0.0
+2019,Athletics,S8,4,4.0,0.0
+2019,Athletics,S9,34,34.0,0.0
+2019,Badminton,M1,0,0.0,0.0
+2019,Badminton,M2,0,0.0,0.0
+2019,Badminton,P,0,0.0,0.0
+2019,Badminton,S1,3,1.32,1.68
+2019,Badminton,S2,0,0.0,0.0
+2019,Badminton,S3,1,0.44,0.56
+2019,Badminton,S4,0,0.0,0.0
+2019,Badminton,S5,1,0.44,0.56
+2019,Badminton,S6,2,2.0,0.0
+2019,Badminton,S7,0,0.0,0.0
+2019,Badminton,S8,0,0.0,0.0
+2019,Badminton,S9,0,0.0,0.0
+2019,Basketball,M1,0,0.0,0.0
+2019,Basketball,M2,0,0.0,0.0
+2019,Basketball,P,0,0.0,0.0
+2019,Basketball,S1,13,8.576,4.424
+2019,Basketball,S2,0,0.0,0.0
+2019,Basketball,S3,2,1.319,0.681
+2019,Basketball,S4,4,2.639,1.361
+2019,Basketball,S5,1,0.66,0.34
+2019,Basketball,S6,8,8.0,0.0
+2019,Basketball,S7,0,0.0,0.0
+2019,Basketball,S8,11,11.0,0.0
+2019,Basketball,S9,10,10.0,0.0
+2019,Biathlon,M1,0,0.0,0.0
+2019,Biathlon,M2,0,0.0,0.0
+2019,Biathlon,P,0,0.0,0.0
+2019,Biathlon,S1,0,0.0,0.0
+2019,Biathlon,S2,0,0.0,0.0
+2019,Biathlon,S3,1,1.0,0.0
+2019,Biathlon,S4,3,3.0,0.0
+2019,Biathlon,S5,0,0.0,0.0
+2019,Biathlon,S6,0,0.0,0.0
+2019,Biathlon,S7,0,0.0,0.0
+2019,Biathlon,S8,0,0.0,0.0
+2019,Biathlon,S9,0,0.0,0.0
+2019,Bobsleigh,M1,0,0.0,0.0
+2019,Bobsleigh,M2,0,0.0,0.0
+2019,Bobsleigh,P,0,0.0,0.0
+2019,Bobsleigh,S1,0,0.0,0.0
+2019,Bobsleigh,S2,0,0.0,0.0
+2019,Bobsleigh,S3,0,0.0,0.0
+2019,Bobsleigh,S4,0,0.0,0.0
+2019,Bobsleigh,S5,0,0.0,0.0
+2019,Bobsleigh,S6,2,2.0,0.0
+2019,Bobsleigh,S7,0,0.0,0.0
+2019,Bobsleigh,S8,0,0.0,0.0
+2019,Bobsleigh,S9,0,0.0,0.0
+2019,Boxing,M1,0,0.0,0.0
+2019,Boxing,M2,0,0.0,0.0
+2019,Boxing,P,0,0.0,0.0
+2019,Boxing,S1,21,11.094,9.906
+2019,Boxing,S2,1,0.528,0.472
+2019,Boxing,S3,4,2.113,1.887
+2019,Boxing,S4,4,2.113,1.887
+2019,Boxing,S5,23,12.151,10.849
+2019,Boxing,S6,13,13.0,0.0
+2019,Boxing,S7,1,1.0,0.0
+2019,Boxing,S8,6,6.0,0.0
+2019,Boxing,S9,2,2.0,0.0
+2019,Canoe,M1,0,0.0,0.0
+2019,Canoe,M2,0,0.0,0.0
+2019,Canoe,P,0,0.0,0.0
+2019,Canoe,S1,16,5.885,10.115
+2019,Canoe,S2,2,0.736,1.264
+2019,Canoe,S3,2,0.736,1.264
+2019,Canoe,S4,4,1.471,2.529
+2019,Canoe,S5,3,1.103,1.897
+2019,Canoe,S6,4,4.0,0.0
+2019,Canoe,S7,0,0.0,0.0
+2019,Canoe,S8,2,2.0,0.0
+2019,Canoe,S9,0,0.0,0.0
+2019,Curling,M1,0,0.0,0.0
+2019,Curling,M2,0,0.0,0.0
+2019,Curling,P,0,0.0,0.0
+2019,Curling,S1,7,3.5,3.5
+2019,Curling,S2,0,0.0,0.0
+2019,Curling,S3,0,0.0,0.0
+2019,Curling,S4,1,0.5,0.5
+2019,Curling,S5,2,1.0,1.0
+2019,Curling,S6,0,0.0,0.0
+2019,Curling,S7,0,0.0,0.0
+2019,Curling,S8,0,0.0,0.0
+2019,Curling,S9,0,0.0,0.0
+2019,Cycling,M1,2,1.489,0.511
+2019,Cycling,M2,0,0.0,0.0
+2019,Cycling,P,0,0.0,0.0
+2019,Cycling,S1,95,70.71,24.29
+2019,Cycling,S2,54,40.193,13.807
+2019,Cycling,S3,31,23.074,7.926
+2019,Cycling,S4,19,14.142,4.858
+2019,Cycling,S5,26,19.352,6.648
+2019,Cycling,S6,63,63.0,0.0
+2019,Cycling,S7,2,2.0,0.0
+2019,Cycling,S8,1,1.0,0.0
+2019,Cycling,S9,35,35.0,0.0
+2019,Equestrian,M1,0,0.0,0.0
+2019,Equestrian,M2,0,0.0,0.0
+2019,Equestrian,P,0,0.0,0.0
+2019,Equestrian,S1,1,0.354,0.646
+2019,Equestrian,S2,0,0.0,0.0
+2019,Equestrian,S3,0,0.0,0.0
+2019,Equestrian,S4,0,0.0,0.0
+2019,Equestrian,S5,4,1.415,2.585
+2019,Equestrian,S6,4,4.0,0.0
+2019,Equestrian,S7,0,0.0,0.0
+2019,Equestrian,S8,5,5.0,0.0
+2019,Equestrian,S9,0,0.0,0.0
+2019,Fencing,M1,0,0.0,0.0
+2019,Fencing,M2,0,0.0,0.0
+2019,Fencing,P,0,0.0,0.0
+2019,Fencing,S1,3,1.867,1.133
+2019,Fencing,S2,0,0.0,0.0
+2019,Fencing,S3,1,0.622,0.378
+2019,Fencing,S4,1,0.622,0.378
+2019,Fencing,S5,4,2.489,1.511
+2019,Fencing,S6,5,5.0,0.0
+2019,Fencing,S7,0,0.0,0.0
+2019,Fencing,S8,0,0.0,0.0
+2019,Fencing,S9,3,3.0,0.0
+2019,Field Hockey,M1,0,0.0,0.0
+2019,Field Hockey,M2,0,0.0,0.0
+2019,Field Hockey,P,0,0.0,0.0
+2019,Field Hockey,S1,0,0.0,0.0
+2019,Field Hockey,S2,0,0.0,0.0
+2019,Field Hockey,S3,0,0.0,0.0
+2019,Field Hockey,S4,1,1.0,0.0
+2019,Field Hockey,S5,0,0.0,0.0
+2019,Field Hockey,S6,3,3.0,0.0
+2019,Field Hockey,S7,1,1.0,0.0
+2019,Field Hockey,S8,0,0.0,0.0
+2019,Field Hockey,S9,2,2.0,0.0
+2019,Football,M1,0,0.0,0.0
+2019,Football,M2,0,0.0,0.0
+2019,Football,P,0,0.0,0.0
+2019,Football,S1,25,20.807,4.193
+2019,Football,S2,0,0.0,0.0
+2019,Football,S3,10,8.323,1.677
+2019,Football,S4,5,4.161,0.839
+2019,Football,S5,30,24.969,5.031
+2019,Football,S6,43,43.0,0.0
+2019,Football,S7,4,4.0,0.0
+2019,Football,S8,8,8.0,0.0
+2019,Football,S9,37,37.0,0.0
+2019,Golf,M1,0,0.0,0.0
+2019,Golf,M2,0,0.0,0.0
+2019,Golf,P,1,1.0,0.0
+2019,Golf,S1,1,1.0,0.0
+2019,Golf,S2,0,0.0,0.0
+2019,Golf,S3,0,0.0,0.0
+2019,Golf,S4,0,0.0,0.0
+2019,Golf,S5,1,1.0,0.0
+2019,Golf,S6,0,0.0,0.0
+2019,Golf,S7,0,0.0,0.0
+2019,Golf,S8,0,0.0,0.0
+2019,Golf,S9,0,0.0,0.0
+2019,Gymnastics,M1,0,0.0,0.0
+2019,Gymnastics,M2,0,0.0,0.0
+2019,Gymnastics,P,0,0.0,0.0
+2019,Gymnastics,S1,0,0.0,0.0
+2019,Gymnastics,S2,0,0.0,0.0
+2019,Gymnastics,S3,0,0.0,0.0
+2019,Gymnastics,S4,1,0.644,0.356
+2019,Gymnastics,S5,5,3.222,1.778
+2019,Gymnastics,S6,8,8.0,0.0
+2019,Gymnastics,S7,0,0.0,0.0
+2019,Gymnastics,S8,0,0.0,0.0
+2019,Gymnastics,S9,2,2.0,0.0
+2019,Handball,M1,0,0.0,0.0
+2019,Handball,M2,0,0.0,0.0
+2019,Handball,P,0,0.0,0.0
+2019,Handball,S1,9,7.985,1.015
+2019,Handball,S2,0,0.0,0.0
+2019,Handball,S3,1,0.887,0.113
+2019,Handball,S4,2,1.775,0.225
+2019,Handball,S5,0,0.0,0.0
+2019,Handball,S6,8,8.0,0.0
+2019,Handball,S7,0,0.0,0.0
+2019,Handball,S8,0,0.0,0.0
+2019,Handball,S9,3,3.0,0.0
+2019,Ice Hockey,M1,0,0.0,0.0
+2019,Ice Hockey,M2,0,0.0,0.0
+2019,Ice Hockey,P,0,0.0,0.0
+2019,Ice Hockey,S1,2,1.531,0.469
+2019,Ice Hockey,S2,4,3.061,0.939
+2019,Ice Hockey,S3,6,4.592,1.408
+2019,Ice Hockey,S4,2,1.531,0.469
+2019,Ice Hockey,S5,0,0.0,0.0
+2019,Ice Hockey,S6,4,4.0,0.0
+2019,Ice Hockey,S7,1,1.0,0.0
+2019,Ice Hockey,S8,4,4.0,0.0
+2019,Ice Hockey,S9,0,0.0,0.0
+2019,Judo,M1,0,0.0,0.0
+2019,Judo,M2,0,0.0,0.0
+2019,Judo,P,0,0.0,0.0
+2019,Judo,S1,17,12.522,4.478
+2019,Judo,S2,0,0.0,0.0
+2019,Judo,S3,2,1.473,0.527
+2019,Judo,S4,5,3.683,1.317
+2019,Judo,S5,18,13.258,4.742
+2019,Judo,S6,9,9.0,0.0
+2019,Judo,S7,0,0.0,0.0
+2019,Judo,S8,1,1.0,0.0
+2019,Judo,S9,0,0.0,0.0
+2019,Luge,M1,0,0.0,0.0
+2019,Luge,M2,0,0.0,0.0
+2019,Luge,P,0,0.0,0.0
+2019,Luge,S1,0,0.0,0.0
+2019,Luge,S2,0,0.0,0.0
+2019,Luge,S3,0,0.0,0.0
+2019,Luge,S4,1,0.0,1.0
+2019,Luge,S5,0,0.0,0.0
+2019,Luge,S6,0,0.0,0.0
+2019,Luge,S7,0,0.0,0.0
+2019,Luge,S8,0,0.0,0.0
+2019,Luge,S9,0,0.0,0.0
+2019,Modern Pentathlon,M1,0,0.0,0.0
+2019,Modern Pentathlon,M2,0,0.0,0.0
+2019,Modern Pentathlon,P,0,0.0,0.0
+2019,Modern Pentathlon,S1,0,0.0,0.0
+2019,Modern Pentathlon,S2,0,0.0,0.0
+2019,Modern Pentathlon,S3,0,0.0,0.0
+2019,Modern Pentathlon,S4,0,0.0,0.0
+2019,Modern Pentathlon,S5,0,0.0,0.0
+2019,Modern Pentathlon,S6,0,0.0,0.0
+2019,Modern Pentathlon,S7,0,0.0,0.0
+2019,Modern Pentathlon,S8,0,0.0,0.0
+2019,Modern Pentathlon,S9,0,0.0,0.0
+2019,Rowing,M1,0,0.0,0.0
+2019,Rowing,M2,0,0.0,0.0
+2019,Rowing,P,0,0.0,0.0
+2019,Rowing,S1,8,1.534,6.466
+2019,Rowing,S2,1,0.192,0.808
+2019,Rowing,S3,3,0.575,2.425
+2019,Rowing,S4,3,0.575,2.425
+2019,Rowing,S5,24,4.602,19.398
+2019,Rowing,S6,10,10.0,0.0
+2019,Rowing,S7,0,0.0,0.0
+2019,Rowing,S8,0,0.0,0.0
+2019,Rowing,S9,1,1.0,0.0
+2019,Rugby,M1,0,0.0,0.0
+2019,Rugby,M2,0,0.0,0.0
+2019,Rugby,P,0,0.0,0.0
+2019,Rugby,S1,49,22.534,26.466
+2019,Rugby,S2,0,0.0,0.0
+2019,Rugby,S3,5,2.299,2.701
+2019,Rugby,S4,10,4.599,5.401
+2019,Rugby,S5,4,1.84,2.16
+2019,Rugby,S6,27,27.0,0.0
+2019,Rugby,S7,0,0.0,0.0
+2019,Rugby,S8,12,12.0,0.0
+2019,Rugby,S9,12,12.0,0.0
+2019,Sailing,M1,0,0.0,0.0
+2019,Sailing,M2,0,0.0,0.0
+2019,Sailing,P,0,0.0,0.0
+2019,Sailing,S1,1,0.333,0.667
+2019,Sailing,S2,0,0.0,0.0
+2019,Sailing,S3,1,0.333,0.667
+2019,Sailing,S4,1,0.333,0.667
+2019,Sailing,S5,0,0.0,0.0
+2019,Sailing,S6,0,0.0,0.0
+2019,Sailing,S7,0,0.0,0.0
+2019,Sailing,S8,0,0.0,0.0
+2019,Sailing,S9,0,0.0,0.0
+2019,Shooting,M1,0,0.0,0.0
+2019,Shooting,M2,0,0.0,0.0
+2019,Shooting,P,6,6.0,0.0
+2019,Shooting,S1,1,0.608,0.392
+2019,Shooting,S2,0,0.0,0.0
+2019,Shooting,S3,1,0.608,0.392
+2019,Shooting,S4,1,0.608,0.392
+2019,Shooting,S5,9,5.471,3.529
+2019,Shooting,S6,2,2.0,0.0
+2019,Shooting,S7,0,0.0,0.0
+2019,Shooting,S8,0,0.0,0.0
+2019,Shooting,S9,0,0.0,0.0
+2019,Skating,M1,0,0.0,0.0
+2019,Skating,M2,0,0.0,0.0
+2019,Skating,P,0,0.0,0.0
+2019,Skating,S1,2,0.8,1.2
+2019,Skating,S2,0,0.0,0.0
+2019,Skating,S3,1,0.4,0.6
+2019,Skating,S4,0,0.0,0.0
+2019,Skating,S5,2,0.8,1.2
+2019,Skating,S6,5,5.0,0.0
+2019,Skating,S7,0,0.0,0.0
+2019,Skating,S8,0,0.0,0.0
+2019,Skating,S9,0,0.0,0.0
+2019,Skiing,M1,0,0.0,0.0
+2019,Skiing,M2,0,0.0,0.0
+2019,Skiing,P,0,0.0,0.0
+2019,Skiing,S1,1,0.475,0.525
+2019,Skiing,S2,5,2.374,2.626
+2019,Skiing,S3,1,0.475,0.525
+2019,Skiing,S4,0,0.0,0.0
+2019,Skiing,S5,2,0.949,1.051
+2019,Skiing,S6,3,3.0,0.0
+2019,Skiing,S7,0,0.0,0.0
+2019,Skiing,S8,0,0.0,0.0
+2019,Skiing,S9,1,1.0,0.0
+2019,Table Tennis,M1,0,0.0,0.0
+2019,Table Tennis,M2,0,0.0,0.0
+2019,Table Tennis,P,0,0.0,0.0
+2019,Table Tennis,S1,0,0.0,0.0
+2019,Table Tennis,S2,0,0.0,0.0
+2019,Table Tennis,S3,0,0.0,0.0
+2019,Table Tennis,S4,0,0.0,0.0
+2019,Table Tennis,S5,0,0.0,0.0
+2019,Table Tennis,S6,0,0.0,0.0
+2019,Table Tennis,S7,0,0.0,0.0
+2019,Table Tennis,S8,0,0.0,0.0
+2019,Table Tennis,S9,0,0.0,0.0
+2019,Taekwondo,M1,0,0.0,0.0
+2019,Taekwondo,M2,0,0.0,0.0
+2019,Taekwondo,P,0,0.0,0.0
+2019,Taekwondo,S1,4,2.667,1.333
+2019,Taekwondo,S2,1,0.667,0.333
+2019,Taekwondo,S3,2,1.333,0.667
+2019,Taekwondo,S4,0,0.0,0.0
+2019,Taekwondo,S5,5,3.333,1.667
+2019,Taekwondo,S6,0,0.0,0.0
+2019,Taekwondo,S7,0,0.0,0.0
+2019,Taekwondo,S8,1,1.0,0.0
+2019,Taekwondo,S9,1,1.0,0.0
+2019,Tennis,M1,0,0.0,0.0
+2019,Tennis,M2,0,0.0,0.0
+2019,Tennis,P,0,0.0,0.0
+2019,Tennis,S1,19,10.978,8.022
+2019,Tennis,S2,1,0.578,0.422
+2019,Tennis,S3,1,0.578,0.422
+2019,Tennis,S4,0,0.0,0.0
+2019,Tennis,S5,3,1.733,1.267
+2019,Tennis,S6,8,8.0,0.0
+2019,Tennis,S7,0,0.0,0.0
+2019,Tennis,S8,3,3.0,0.0
+2019,Tennis,S9,3,3.0,0.0
+2019,Triathlon,M1,0,0.0,0.0
+2019,Triathlon,M2,0,0.0,0.0
+2019,Triathlon,P,0,0.0,0.0
+2019,Triathlon,S1,5,5.0,0.0
+2019,Triathlon,S2,2,2.0,0.0
+2019,Triathlon,S3,7,7.0,0.0
+2019,Triathlon,S4,5,5.0,0.0
+2019,Triathlon,S5,1,1.0,0.0
+2019,Triathlon,S6,10,10.0,0.0
+2019,Triathlon,S7,0,0.0,0.0
+2019,Triathlon,S8,2,2.0,0.0
+2019,Triathlon,S9,8,8.0,0.0
+2019,Volleyball,M1,0,0.0,0.0
+2019,Volleyball,M2,0,0.0,0.0
+2019,Volleyball,P,0,0.0,0.0
+2019,Volleyball,S1,14,11.778,2.222
+2019,Volleyball,S2,0,0.0,0.0
+2019,Volleyball,S3,0,0.0,0.0
+2019,Volleyball,S4,0,0.0,0.0
+2019,Volleyball,S5,4,3.365,0.635
+2019,Volleyball,S6,5,5.0,0.0
+2019,Volleyball,S7,1,1.0,0.0
+2019,Volleyball,S8,3,3.0,0.0
+2019,Volleyball,S9,3,3.0,0.0
+2019,Weightlifting,M1,0,0.0,0.0
+2019,Weightlifting,M2,0,0.0,0.0
+2019,Weightlifting,P,0,0.0,0.0
+2019,Weightlifting,S1,142,100.055,41.945
+2019,Weightlifting,S2,7,4.932,2.068
+2019,Weightlifting,S3,3,2.114,0.886
+2019,Weightlifting,S4,31,21.843,9.157
+2019,Weightlifting,S5,16,11.274,4.726
+2019,Weightlifting,S6,41,41.0,0.0
+2019,Weightlifting,S7,2,2.0,0.0
+2019,Weightlifting,S8,5,5.0,0.0
+2019,Weightlifting,S9,10,10.0,0.0
+2019,Wrestling,M1,0,0.0,0.0
+2019,Wrestling,M2,0,0.0,0.0
+2019,Wrestling,P,0,0.0,0.0
+2019,Wrestling,S1,44,31.678,12.322
+2019,Wrestling,S2,1,0.72,0.28
+2019,Wrestling,S3,3,2.16,0.84
+2019,Wrestling,S4,16,11.519,4.481
+2019,Wrestling,S5,17,12.239,4.761
+2019,Wrestling,S6,21,21.0,0.0
+2019,Wrestling,S7,3,3.0,0.0
+2019,Wrestling,S8,6,6.0,0.0
+2019,Wrestling,S9,1,1.0,0.0
+2020,Aquatics,M1,0,0.0,0.0
+2020,Aquatics,M2,0,0.0,0.0
+2020,Aquatics,P,0,0.0,0.0
+2020,Aquatics,S1,3,1.695,1.305
+2020,Aquatics,S2,0,0.0,0.0
+2020,Aquatics,S3,3,1.695,1.305
+2020,Aquatics,S4,2,1.13,0.87
+2020,Aquatics,S5,0,0.0,0.0
+2020,Aquatics,S6,17,17.0,0.0
+2020,Aquatics,S7,0,0.0,0.0
+2020,Aquatics,S8,2,2.0,0.0
+2020,Aquatics,S9,2,2.0,0.0
+2020,Archery,M1,0,0.0,0.0
+2020,Archery,M2,0,0.0,0.0
+2020,Archery,P,1,1.0,0.0
+2020,Archery,S1,0,0.0,0.0
+2020,Archery,S2,0,0.0,0.0
+2020,Archery,S3,0,0.0,0.0
+2020,Archery,S4,0,0.0,0.0
+2020,Archery,S5,1,0.0,1.0
+2020,Archery,S6,3,3.0,0.0
+2020,Archery,S7,0,0.0,0.0
+2020,Archery,S8,0,0.0,0.0
+2020,Archery,S9,0,0.0,0.0
+2020,Athletics,M1,0,0.0,0.0
+2020,Athletics,M2,0,0.0,0.0
+2020,Athletics,P,0,0.0,0.0
+2020,Athletics,S1,57,30.379,26.621
+2020,Athletics,S2,7,3.731,3.269
+2020,Athletics,S3,7,3.731,3.269
+2020,Athletics,S4,8,4.264,3.736
+2020,Athletics,S5,12,6.396,5.604
+2020,Athletics,S6,30,30.0,0.0
+2020,Athletics,S7,0,0.0,0.0
+2020,Athletics,S8,2,2.0,0.0
+2020,Athletics,S9,7,7.0,0.0
+2020,Badminton,M1,0,0.0,0.0
+2020,Badminton,M2,0,0.0,0.0
+2020,Badminton,P,0,0.0,0.0
+2020,Badminton,S1,0,0.0,0.0
+2020,Badminton,S2,0,0.0,0.0
+2020,Badminton,S3,0,0.0,0.0
+2020,Badminton,S4,0,0.0,0.0
+2020,Badminton,S5,4,1.0,3.0
+2020,Badminton,S6,0,0.0,0.0
+2020,Badminton,S7,0,0.0,0.0
+2020,Badminton,S8,0,0.0,0.0
+2020,Badminton,S9,0,0.0,0.0
+2020,Basketball,M1,0,0.0,0.0
+2020,Basketball,M2,0,0.0,0.0
+2020,Basketball,P,0,0.0,0.0
+2020,Basketball,S1,3,1.941,1.059
+2020,Basketball,S2,0,0.0,0.0
+2020,Basketball,S3,2,1.294,0.706
+2020,Basketball,S4,1,0.647,0.353
+2020,Basketball,S5,0,0.0,0.0
+2020,Basketball,S6,4,4.0,0.0
+2020,Basketball,S7,0,0.0,0.0
+2020,Basketball,S8,6,6.0,0.0
+2020,Basketball,S9,2,2.0,0.0
+2020,Biathlon,M1,0,0.0,0.0
+2020,Biathlon,M2,0,0.0,0.0
+2020,Biathlon,P,0,0.0,0.0
+2020,Biathlon,S1,1,0.667,0.333
+2020,Biathlon,S2,0,0.0,0.0
+2020,Biathlon,S3,0,0.0,0.0
+2020,Biathlon,S4,2,1.333,0.667
+2020,Biathlon,S5,0,0.0,0.0
+2020,Biathlon,S6,0,0.0,0.0
+2020,Biathlon,S7,0,0.0,0.0
+2020,Biathlon,S8,0,0.0,0.0
+2020,Biathlon,S9,0,0.0,0.0
+2020,Bobsleigh,M1,0,0.0,0.0
+2020,Bobsleigh,M2,0,0.0,0.0
+2020,Bobsleigh,P,0,0.0,0.0
+2020,Bobsleigh,S1,0,0.0,0.0
+2020,Bobsleigh,S2,0,0.0,0.0
+2020,Bobsleigh,S3,0,0.0,0.0
+2020,Bobsleigh,S4,0,0.0,0.0
+2020,Bobsleigh,S5,0,0.0,0.0
+2020,Bobsleigh,S6,0,0.0,0.0
+2020,Bobsleigh,S7,0,0.0,0.0
+2020,Bobsleigh,S8,0,0.0,0.0
+2020,Bobsleigh,S9,1,1.0,0.0
+2020,Boxing,M1,0,0.0,0.0
+2020,Boxing,M2,0,0.0,0.0
+2020,Boxing,P,0,0.0,0.0
+2020,Boxing,S1,7,4.585,2.415
+2020,Boxing,S2,1,0.655,0.345
+2020,Boxing,S3,0,0.0,0.0
+2020,Boxing,S4,2,1.31,0.69
+2020,Boxing,S5,10,6.55,3.45
+2020,Boxing,S6,2,2.0,0.0
+2020,Boxing,S7,0,0.0,0.0
+2020,Boxing,S8,1,1.0,0.0
+2020,Boxing,S9,0,0.0,0.0
+2020,Canoe,M1,0,0.0,0.0
+2020,Canoe,M2,0,0.0,0.0
+2020,Canoe,P,0,0.0,0.0
+2020,Canoe,S1,8,4.121,3.879
+2020,Canoe,S2,1,0.515,0.485
+2020,Canoe,S3,0,0.0,0.0
+2020,Canoe,S4,2,1.03,0.97
+2020,Canoe,S5,0,0.0,0.0
+2020,Canoe,S6,2,2.0,0.0
+2020,Canoe,S7,0,0.0,0.0
+2020,Canoe,S8,0,0.0,0.0
+2020,Canoe,S9,3,3.0,0.0
+2020,Cycling,M1,0,0.0,0.0
+2020,Cycling,M2,0,0.0,0.0
+2020,Cycling,P,0,0.0,0.0
+2020,Cycling,S1,30,19.773,10.227
+2020,Cycling,S2,19,12.523,6.477
+2020,Cycling,S3,8,5.273,2.727
+2020,Cycling,S4,8,5.273,2.727
+2020,Cycling,S5,7,4.614,2.386
+2020,Cycling,S6,15,15.0,0.0
+2020,Cycling,S7,0,0.0,0.0
+2020,Cycling,S8,1,1.0,0.0
+2020,Cycling,S9,20,20.0,0.0
+2020,Equestrian,M1,0,0.0,0.0
+2020,Equestrian,M2,0,0.0,0.0
+2020,Equestrian,P,0,0.0,0.0
+2020,Equestrian,S1,0,0.0,0.0
+2020,Equestrian,S2,0,0.0,0.0
+2020,Equestrian,S3,0,0.0,0.0
+2020,Equestrian,S4,2,2.0,0.0
+2020,Equestrian,S5,0,0.0,0.0
+2020,Equestrian,S6,2,2.0,0.0
+2020,Equestrian,S7,0,0.0,0.0
+2020,Equestrian,S8,0,0.0,0.0
+2020,Equestrian,S9,0,0.0,0.0
+2020,Fencing,M1,0,0.0,0.0
+2020,Fencing,M2,0,0.0,0.0
+2020,Fencing,P,0,0.0,0.0
+2020,Fencing,S1,1,0.0,1.0
+2020,Fencing,S2,0,0.0,0.0
+2020,Fencing,S3,0,0.0,0.0
+2020,Fencing,S4,1,0.0,1.0
+2020,Fencing,S5,1,0.0,1.0
+2020,Fencing,S6,1,1.0,0.0
+2020,Fencing,S7,0,0.0,0.0
+2020,Fencing,S8,0,0.0,0.0
+2020,Fencing,S9,0,0.0,0.0
+2020,Field Hockey,M1,0,0.0,0.0
+2020,Field Hockey,M2,0,0.0,0.0
+2020,Field Hockey,P,0,0.0,0.0
+2020,Field Hockey,S1,0,0.0,0.0
+2020,Field Hockey,S2,0,0.0,0.0
+2020,Field Hockey,S3,0,0.0,0.0
+2020,Field Hockey,S4,0,0.0,0.0
+2020,Field Hockey,S5,0,0.0,0.0
+2020,Field Hockey,S6,2,2.0,0.0
+2020,Field Hockey,S7,0,0.0,0.0
+2020,Field Hockey,S8,0,0.0,0.0
+2020,Field Hockey,S9,0,0.0,0.0
+2020,Football,M1,0,0.0,0.0
+2020,Football,M2,0,0.0,0.0
+2020,Football,P,0,0.0,0.0
+2020,Football,S1,20,12.02,7.98
+2020,Football,S2,3,1.803,1.197
+2020,Football,S3,5,3.005,1.995
+2020,Football,S4,3,1.803,1.197
+2020,Football,S5,11,6.611,4.389
+2020,Football,S6,16,16.0,0.0
+2020,Football,S7,0,0.0,0.0
+2020,Football,S8,2,2.0,0.0
+2020,Football,S9,19,19.0,0.0
+2020,Golf,M1,0,0.0,0.0
+2020,Golf,M2,0,0.0,0.0
+2020,Golf,P,0,0.0,0.0
+2020,Golf,S1,0,0.0,0.0
+2020,Golf,S2,0,0.0,0.0
+2020,Golf,S3,0,0.0,0.0
+2020,Golf,S4,0,0.0,0.0
+2020,Golf,S5,0,0.0,0.0
+2020,Golf,S6,1,1.0,0.0
+2020,Golf,S7,0,0.0,0.0
+2020,Golf,S8,0,0.0,0.0
+2020,Golf,S9,0,0.0,0.0
+2020,Gymnastics,M1,0,0.0,0.0
+2020,Gymnastics,M2,0,0.0,0.0
+2020,Gymnastics,P,0,0.0,0.0
+2020,Gymnastics,S1,0,0.0,0.0
+2020,Gymnastics,S2,0,0.0,0.0
+2020,Gymnastics,S3,0,0.0,0.0
+2020,Gymnastics,S4,1,0.667,0.333
+2020,Gymnastics,S5,2,1.333,0.667
+2020,Gymnastics,S6,1,1.0,0.0
+2020,Gymnastics,S7,0,0.0,0.0
+2020,Gymnastics,S8,0,0.0,0.0
+2020,Gymnastics,S9,1,1.0,0.0
+2020,Handball,M1,0,0.0,0.0
+2020,Handball,M2,0,0.0,0.0
+2020,Handball,P,0,0.0,0.0
+2020,Handball,S1,3,0.375,2.625
+2020,Handball,S2,0,0.0,0.0
+2020,Handball,S3,3,0.375,2.625
+2020,Handball,S4,1,0.125,0.875
+2020,Handball,S5,1,0.125,0.875
+2020,Handball,S6,3,3.0,0.0
+2020,Handball,S7,0,0.0,0.0
+2020,Handball,S8,0,0.0,0.0
+2020,Handball,S9,1,1.0,0.0
+2020,Ice Hockey,M1,0,0.0,0.0
+2020,Ice Hockey,M2,0,0.0,0.0
+2020,Ice Hockey,P,0,0.0,0.0
+2020,Ice Hockey,S1,0,0.0,0.0
+2020,Ice Hockey,S2,0,0.0,0.0
+2020,Ice Hockey,S3,3,1.769,1.231
+2020,Ice Hockey,S4,0,0.0,0.0
+2020,Ice Hockey,S5,3,1.769,1.231
+2020,Ice Hockey,S6,7,7.0,0.0
+2020,Ice Hockey,S7,0,0.0,0.0
+2020,Ice Hockey,S8,1,1.0,0.0
+2020,Ice Hockey,S9,2,2.0,0.0
+2020,Judo,M1,0,0.0,0.0
+2020,Judo,M2,0,0.0,0.0
+2020,Judo,P,0,0.0,0.0
+2020,Judo,S1,2,1.5,0.5
+2020,Judo,S2,0,0.0,0.0
+2020,Judo,S3,0,0.0,0.0
+2020,Judo,S4,0,0.0,0.0
+2020,Judo,S5,2,1.5,0.5
+2020,Judo,S6,5,5.0,0.0
+2020,Judo,S7,0,0.0,0.0
+2020,Judo,S8,0,0.0,0.0
+2020,Judo,S9,0,0.0,0.0
+2020,Luge,M1,0,0.0,0.0
+2020,Luge,M2,0,0.0,0.0
+2020,Luge,P,0,0.0,0.0
+2020,Luge,S1,0,0.0,0.0
+2020,Luge,S2,0,0.0,0.0
+2020,Luge,S3,0,0.0,0.0
+2020,Luge,S4,0,0.0,0.0
+2020,Luge,S5,0,0.0,0.0
+2020,Luge,S6,1,1.0,0.0
+2020,Luge,S7,0,0.0,0.0
+2020,Luge,S8,0,0.0,0.0
+2020,Luge,S9,0,0.0,0.0
+2020,Modern Pentathlon,M1,0,0.0,0.0
+2020,Modern Pentathlon,M2,0,0.0,0.0
+2020,Modern Pentathlon,P,0,0.0,0.0
+2020,Modern Pentathlon,S1,2,0.0,2.0
+2020,Modern Pentathlon,S2,0,0.0,0.0
+2020,Modern Pentathlon,S3,0,0.0,0.0
+2020,Modern Pentathlon,S4,1,0.0,1.0
+2020,Modern Pentathlon,S5,0,0.0,0.0
+2020,Modern Pentathlon,S6,0,0.0,0.0
+2020,Modern Pentathlon,S7,0,0.0,0.0
+2020,Modern Pentathlon,S8,0,0.0,0.0
+2020,Modern Pentathlon,S9,0,0.0,0.0
+2020,Rowing,M1,0,0.0,0.0
+2020,Rowing,M2,0,0.0,0.0
+2020,Rowing,P,0,0.0,0.0
+2020,Rowing,S1,3,2.185,0.815
+2020,Rowing,S2,1,0.728,0.272
+2020,Rowing,S3,3,2.185,0.815
+2020,Rowing,S4,0,0.0,0.0
+2020,Rowing,S5,2,1.457,0.543
+2020,Rowing,S6,1,1.0,0.0
+2020,Rowing,S7,0,0.0,0.0
+2020,Rowing,S8,0,0.0,0.0
+2020,Rowing,S9,1,1.0,0.0
+2020,Rugby,M1,0,0.0,0.0
+2020,Rugby,M2,0,0.0,0.0
+2020,Rugby,P,0,0.0,0.0
+2020,Rugby,S1,15,5.179,9.821
+2020,Rugby,S2,0,0.0,0.0
+2020,Rugby,S3,2,0.69,1.31
+2020,Rugby,S4,4,1.381,2.619
+2020,Rugby,S5,0,0.0,0.0
+2020,Rugby,S6,5,5.0,0.0
+2020,Rugby,S7,0,0.0,0.0
+2020,Rugby,S8,2,2.0,0.0
+2020,Rugby,S9,2,2.0,0.0
+2020,Shooting,M1,0,0.0,0.0
+2020,Shooting,M2,0,0.0,0.0
+2020,Shooting,P,4,4.0,0.0
+2020,Shooting,S1,0,0.0,0.0
+2020,Shooting,S2,0,0.0,0.0
+2020,Shooting,S3,0,0.0,0.0
+2020,Shooting,S4,0,0.0,0.0
+2020,Shooting,S5,0,0.0,0.0
+2020,Shooting,S6,0,0.0,0.0
+2020,Shooting,S7,0,0.0,0.0
+2020,Shooting,S8,0,0.0,0.0
+2020,Shooting,S9,0,0.0,0.0
+2020,Skating,M1,0,0.0,0.0
+2020,Skating,M2,0,0.0,0.0
+2020,Skating,P,0,0.0,0.0
+2020,Skating,S1,1,0.25,0.75
+2020,Skating,S2,1,0.25,0.75
+2020,Skating,S3,0,0.0,0.0
+2020,Skating,S4,0,0.0,0.0
+2020,Skating,S5,2,0.5,1.5
+2020,Skating,S6,3,3.0,0.0
+2020,Skating,S7,0,0.0,0.0
+2020,Skating,S8,0,0.0,0.0
+2020,Skating,S9,0,0.0,0.0
+2020,Skiing,M1,0,0.0,0.0
+2020,Skiing,M2,0,0.0,0.0
+2020,Skiing,P,0,0.0,0.0
+2020,Skiing,S1,0,0.0,0.0
+2020,Skiing,S2,3,0.0,3.0
+2020,Skiing,S3,0,0.0,0.0
+2020,Skiing,S4,1,0.0,1.0
+2020,Skiing,S5,0,0.0,0.0
+2020,Skiing,S6,0,0.0,0.0
+2020,Skiing,S7,0,0.0,0.0
+2020,Skiing,S8,0,0.0,0.0
+2020,Skiing,S9,0,0.0,0.0
+2020,Table Tennis,M1,0,0.0,0.0
+2020,Table Tennis,M2,0,0.0,0.0
+2020,Table Tennis,P,0,0.0,0.0
+2020,Table Tennis,S1,0,0.0,0.0
+2020,Table Tennis,S2,0,0.0,0.0
+2020,Table Tennis,S3,0,0.0,0.0
+2020,Table Tennis,S4,0,0.0,0.0
+2020,Table Tennis,S5,0,0.0,0.0
+2020,Table Tennis,S6,4,4.0,0.0
+2020,Table Tennis,S7,0,0.0,0.0
+2020,Table Tennis,S8,1,1.0,0.0
+2020,Table Tennis,S9,0,0.0,0.0
+2020,Taekwondo,M1,0,0.0,0.0
+2020,Taekwondo,M2,0,0.0,0.0
+2020,Taekwondo,P,0,0.0,0.0
+2020,Taekwondo,S1,1,1.0,0.0
+2020,Taekwondo,S2,0,0.0,0.0
+2020,Taekwondo,S3,1,1.0,0.0
+2020,Taekwondo,S4,0,0.0,0.0
+2020,Taekwondo,S5,0,0.0,0.0
+2020,Taekwondo,S6,1,1.0,0.0
+2020,Taekwondo,S7,0,0.0,0.0
+2020,Taekwondo,S8,0,0.0,0.0
+2020,Taekwondo,S9,0,0.0,0.0
+2020,Tennis,M1,0,0.0,0.0
+2020,Tennis,M2,0,0.0,0.0
+2020,Tennis,P,0,0.0,0.0
+2020,Tennis,S1,3,1.6,1.4
+2020,Tennis,S2,1,0.533,0.467
+2020,Tennis,S3,0,0.0,0.0
+2020,Tennis,S4,0,0.0,0.0
+2020,Tennis,S5,1,0.533,0.467
+2020,Tennis,S6,0,0.0,0.0
+2020,Tennis,S7,0,0.0,0.0
+2020,Tennis,S8,0,0.0,0.0
+2020,Tennis,S9,2,2.0,0.0
+2020,Triathlon,M1,0,0.0,0.0
+2020,Triathlon,M2,0,0.0,0.0
+2020,Triathlon,P,0,0.0,0.0
+2020,Triathlon,S1,2,0.75,1.25
+2020,Triathlon,S2,1,0.375,0.625
+2020,Triathlon,S3,2,0.75,1.25
+2020,Triathlon,S4,2,0.75,1.25
+2020,Triathlon,S5,1,0.375,0.625
+2020,Triathlon,S6,0,0.0,0.0
+2020,Triathlon,S7,0,0.0,0.0
+2020,Triathlon,S8,0,0.0,0.0
+2020,Triathlon,S9,1,1.0,0.0
+2020,Volleyball,M1,0,0.0,0.0
+2020,Volleyball,M2,0,0.0,0.0
+2020,Volleyball,P,0,0.0,0.0
+2020,Volleyball,S1,5,2.455,2.545
+2020,Volleyball,S2,0,0.0,0.0
+2020,Volleyball,S3,1,0.491,0.509
+2020,Volleyball,S4,1,0.491,0.509
+2020,Volleyball,S5,0,0.0,0.0
+2020,Volleyball,S6,9,9.0,0.0
+2020,Volleyball,S7,1,1.0,0.0
+2020,Volleyball,S8,1,1.0,0.0
+2020,Volleyball,S9,1,1.0,0.0
+2020,Weightlifting,M1,0,0.0,0.0
+2020,Weightlifting,M2,0,0.0,0.0
+2020,Weightlifting,P,0,0.0,0.0
+2020,Weightlifting,S1,81,52.486,28.514
+2020,Weightlifting,S2,2,1.296,0.704
+2020,Weightlifting,S3,6,3.888,2.112
+2020,Weightlifting,S4,10,6.48,3.52
+2020,Weightlifting,S5,7,4.536,2.464
+2020,Weightlifting,S6,15,15.0,0.0
+2020,Weightlifting,S7,0,0.0,0.0
+2020,Weightlifting,S8,2,2.0,0.0
+2020,Weightlifting,S9,0,0.0,0.0
+2020,Wrestling,M1,0,0.0,0.0
+2020,Wrestling,M2,0,0.0,0.0
+2020,Wrestling,P,0,0.0,0.0
+2020,Wrestling,S1,37,27.453,9.547
+2020,Wrestling,S2,2,1.484,0.516
+2020,Wrestling,S3,2,1.484,0.516
+2020,Wrestling,S4,8,5.936,2.064
+2020,Wrestling,S5,8,5.936,2.064
+2020,Wrestling,S6,6,6.0,0.0
+2020,Wrestling,S7,0,0.0,0.0
+2020,Wrestling,S8,3,3.0,0.0
+2020,Wrestling,S9,1,1.0,0.0
+2021,Aquatics,M1,0,0.0,0.0
+2021,Aquatics,M2,0,0.0,0.0
+2021,Aquatics,P,0,0.0,0.0
+2021,Aquatics,S1,11,7.865,3.135
+2021,Aquatics,S2,2,1.43,0.57
+2021,Aquatics,S3,9,6.435,2.565
+2021,Aquatics,S4,33,23.594,9.406
+2021,Aquatics,S5,6,4.29,1.71
+2021,Aquatics,S6,26,26.0,0.0
+2021,Aquatics,S7,0,0.0,0.0
+2021,Aquatics,S8,1,1.0,0.0
+2021,Aquatics,S9,2,2.0,0.0
+2021,Archery,M1,0,0.0,0.0
+2021,Archery,M2,0,0.0,0.0
+2021,Archery,P,3,3.0,0.0
+2021,Archery,S1,4,4.0,0.0
+2021,Archery,S2,0,0.0,0.0
+2021,Archery,S3,0,0.0,0.0
+2021,Archery,S4,0,0.0,0.0
+2021,Archery,S5,4,4.0,0.0
+2021,Archery,S6,1,1.0,0.0
+2021,Archery,S7,0,0.0,0.0
+2021,Archery,S8,0,0.0,0.0
+2021,Archery,S9,1,1.0,0.0
+2021,Athletics,M1,4,1.803,2.197
+2021,Athletics,M2,0,0.0,0.0
+2021,Athletics,P,0,0.0,0.0
+2021,Athletics,S1,97,43.728,53.272
+2021,Athletics,S2,29,13.073,15.927
+2021,Athletics,S3,5,2.254,2.746
+2021,Athletics,S4,23,10.368,12.632
+2021,Athletics,S5,13,5.86,7.14
+2021,Athletics,S6,22,22.0,0.0
+2021,Athletics,S7,2,2.0,0.0
+2021,Athletics,S8,5,5.0,0.0
+2021,Athletics,S9,16,16.0,0.0
+2021,Badminton,M1,0,0.0,0.0
+2021,Badminton,M2,0,0.0,0.0
+2021,Badminton,P,0,0.0,0.0
+2021,Badminton,S1,0,0.0,0.0
+2021,Badminton,S2,0,0.0,0.0
+2021,Badminton,S3,0,0.0,0.0
+2021,Badminton,S4,0,0.0,0.0
+2021,Badminton,S5,2,1.0,1.0
+2021,Badminton,S6,0,0.0,0.0
+2021,Badminton,S7,0,0.0,0.0
+2021,Badminton,S8,0,0.0,0.0
+2021,Badminton,S9,0,0.0,0.0
+2021,Basketball,M1,0,0.0,0.0
+2021,Basketball,M2,0,0.0,0.0
+2021,Basketball,P,0,0.0,0.0
+2021,Basketball,S1,3,0.969,2.031
+2021,Basketball,S2,1,0.323,0.677
+2021,Basketball,S3,0,0.0,0.0
+2021,Basketball,S4,2,0.646,1.354
+2021,Basketball,S5,2,0.646,1.354
+2021,Basketball,S6,5,5.0,0.0
+2021,Basketball,S7,0,0.0,0.0
+2021,Basketball,S8,10,10.0,0.0
+2021,Basketball,S9,3,3.0,0.0
+2021,Biathlon,M1,0,0.0,0.0
+2021,Biathlon,M2,0,0.0,0.0
+2021,Biathlon,P,0,0.0,0.0
+2021,Biathlon,S1,2,1.611,0.389
+2021,Biathlon,S2,1,0.806,0.194
+2021,Biathlon,S3,0,0.0,0.0
+2021,Biathlon,S4,3,2.417,0.583
+2021,Biathlon,S5,0,0.0,0.0
+2021,Biathlon,S6,1,1.0,0.0
+2021,Biathlon,S7,0,0.0,0.0
+2021,Biathlon,S8,0,0.0,0.0
+2021,Biathlon,S9,0,0.0,0.0
+2021,Boxing,M1,0,0.0,0.0
+2021,Boxing,M2,0,0.0,0.0
+2021,Boxing,P,0,0.0,0.0
+2021,Boxing,S1,8,5.737,2.263
+2021,Boxing,S2,1,0.717,0.283
+2021,Boxing,S3,2,1.434,0.566
+2021,Boxing,S4,7,5.02,1.98
+2021,Boxing,S5,15,10.758,4.242
+2021,Boxing,S6,3,3.0,0.0
+2021,Boxing,S7,0,0.0,0.0
+2021,Boxing,S8,4,4.0,0.0
+2021,Boxing,S9,2,2.0,0.0
+2021,Canoe,M1,0,0.0,0.0
+2021,Canoe,M2,0,0.0,0.0
+2021,Canoe,P,0,0.0,0.0
+2021,Canoe,S1,7,4.656,2.344
+2021,Canoe,S2,0,0.0,0.0
+2021,Canoe,S3,2,1.33,0.67
+2021,Canoe,S4,10,6.651,3.349
+2021,Canoe,S5,3,1.995,1.005
+2021,Canoe,S6,4,4.0,0.0
+2021,Canoe,S7,0,0.0,0.0
+2021,Canoe,S8,0,0.0,0.0
+2021,Canoe,S9,2,2.0,0.0
+2021,Cycling,M1,0,0.0,0.0
+2021,Cycling,M2,0,0.0,0.0
+2021,Cycling,P,0,0.0,0.0
+2021,Cycling,S1,51,32.24,18.76
+2021,Cycling,S2,29,18.333,10.667
+2021,Cycling,S3,11,6.954,4.046
+2021,Cycling,S4,11,6.954,4.046
+2021,Cycling,S5,13,8.218,4.782
+2021,Cycling,S6,48,48.0,0.0
+2021,Cycling,S7,1,1.0,0.0
+2021,Cycling,S8,4,4.0,0.0
+2021,Cycling,S9,25,25.0,0.0
+2021,Equestrian,M1,0,0.0,0.0
+2021,Equestrian,M2,0,0.0,0.0
+2021,Equestrian,P,0,0.0,0.0
+2021,Equestrian,S1,0,0.0,0.0
+2021,Equestrian,S2,0,0.0,0.0
+2021,Equestrian,S3,1,0.0,1.0
+2021,Equestrian,S4,0,0.0,0.0
+2021,Equestrian,S5,0,0.0,0.0
+2021,Equestrian,S6,3,3.0,0.0
+2021,Equestrian,S7,0,0.0,0.0
+2021,Equestrian,S8,1,1.0,0.0
+2021,Equestrian,S9,2,2.0,0.0
+2021,Fencing,M1,0,0.0,0.0
+2021,Fencing,M2,0,0.0,0.0
+2021,Fencing,P,0,0.0,0.0
+2021,Fencing,S1,0,0.0,0.0
+2021,Fencing,S2,0,0.0,0.0
+2021,Fencing,S3,1,1.0,0.0
+2021,Fencing,S4,0,0.0,0.0
+2021,Fencing,S5,0,0.0,0.0
+2021,Fencing,S6,1,1.0,0.0
+2021,Fencing,S7,0,0.0,0.0
+2021,Fencing,S8,1,1.0,0.0
+2021,Fencing,S9,0,0.0,0.0
+2021,Field Hockey,M1,0,0.0,0.0
+2021,Field Hockey,M2,0,0.0,0.0
+2021,Field Hockey,P,0,0.0,0.0
+2021,Field Hockey,S1,0,0.0,0.0
+2021,Field Hockey,S2,0,0.0,0.0
+2021,Field Hockey,S3,0,0.0,0.0
+2021,Field Hockey,S4,0,0.0,0.0
+2021,Field Hockey,S5,0,0.0,0.0
+2021,Field Hockey,S6,3,3.0,0.0
+2021,Field Hockey,S7,0,0.0,0.0
+2021,Field Hockey,S8,0,0.0,0.0
+2021,Field Hockey,S9,1,1.0,0.0
+2021,Football,M1,0,0.0,0.0
+2021,Football,M2,0,0.0,0.0
+2021,Football,P,0,0.0,0.0
+2021,Football,S1,15,10.199,4.801
+2021,Football,S2,3,2.04,0.96
+2021,Football,S3,3,2.04,0.96
+2021,Football,S4,4,2.72,1.28
+2021,Football,S5,9,6.119,2.881
+2021,Football,S6,23,23.0,0.0
+2021,Football,S7,1,1.0,0.0
+2021,Football,S8,5,5.0,0.0
+2021,Football,S9,11,11.0,0.0
+2021,Golf,M1,0,0.0,0.0
+2021,Golf,M2,0,0.0,0.0
+2021,Golf,P,0,0.0,0.0
+2021,Golf,S1,0,0.0,0.0
+2021,Golf,S2,0,0.0,0.0
+2021,Golf,S3,0,0.0,0.0
+2021,Golf,S4,1,0.0,1.0
+2021,Golf,S5,4,0.0,4.0
+2021,Golf,S6,3,3.0,0.0
+2021,Golf,S7,0,0.0,0.0
+2021,Golf,S8,0,0.0,0.0
+2021,Golf,S9,0,0.0,0.0
+2021,Gymnastics,M1,0,0.0,0.0
+2021,Gymnastics,M2,0,0.0,0.0
+2021,Gymnastics,P,0,0.0,0.0
+2021,Gymnastics,S1,4,2.4,1.6
+2021,Gymnastics,S2,0,0.0,0.0
+2021,Gymnastics,S3,1,0.6,0.4
+2021,Gymnastics,S4,1,0.6,0.4
+2021,Gymnastics,S5,3,1.8,1.2
+2021,Gymnastics,S6,4,4.0,0.0
+2021,Gymnastics,S7,0,0.0,0.0
+2021,Gymnastics,S8,0,0.0,0.0
+2021,Gymnastics,S9,5,5.0,0.0
+2021,Handball,M1,0,0.0,0.0
+2021,Handball,M2,0,0.0,0.0
+2021,Handball,P,0,0.0,0.0
+2021,Handball,S1,4,1.429,2.571
+2021,Handball,S2,0,0.0,0.0
+2021,Handball,S3,0,0.0,0.0
+2021,Handball,S4,2,0.714,1.286
+2021,Handball,S5,1,0.357,0.643
+2021,Handball,S6,11,11.0,0.0
+2021,Handball,S7,0,0.0,0.0
+2021,Handball,S8,1,1.0,0.0
+2021,Handball,S9,2,2.0,0.0
+2021,Ice Hockey,M1,0,0.0,0.0
+2021,Ice Hockey,M2,0,0.0,0.0
+2021,Ice Hockey,P,0,0.0,0.0
+2021,Ice Hockey,S1,2,0.48,1.52
+2021,Ice Hockey,S2,0,0.0,0.0
+2021,Ice Hockey,S3,0,0.0,0.0
+2021,Ice Hockey,S4,0,0.0,0.0
+2021,Ice Hockey,S5,3,0.72,2.28
+2021,Ice Hockey,S6,7,7.0,0.0
+2021,Ice Hockey,S7,3,3.0,0.0
+2021,Ice Hockey,S8,2,2.0,0.0
+2021,Ice Hockey,S9,2,2.0,0.0
+2021,Judo,M1,0,0.0,0.0
+2021,Judo,M2,0,0.0,0.0
+2021,Judo,P,0,0.0,0.0
+2021,Judo,S1,6,4.436,1.564
+2021,Judo,S2,0,0.0,0.0
+2021,Judo,S3,0,0.0,0.0
+2021,Judo,S4,4,2.957,1.043
+2021,Judo,S5,9,6.654,2.346
+2021,Judo,S6,4,4.0,0.0
+2021,Judo,S7,0,0.0,0.0
+2021,Judo,S8,1,1.0,0.0
+2021,Judo,S9,2,2.0,0.0
+2021,Modern Pentathlon,M1,0,0.0,0.0
+2021,Modern Pentathlon,M2,0,0.0,0.0
+2021,Modern Pentathlon,P,0,0.0,0.0
+2021,Modern Pentathlon,S1,1,0.0,1.0
+2021,Modern Pentathlon,S2,0,0.0,0.0
+2021,Modern Pentathlon,S3,0,0.0,0.0
+2021,Modern Pentathlon,S4,0,0.0,0.0
+2021,Modern Pentathlon,S5,0,0.0,0.0
+2021,Modern Pentathlon,S6,0,0.0,0.0
+2021,Modern Pentathlon,S7,0,0.0,0.0
+2021,Modern Pentathlon,S8,0,0.0,0.0
+2021,Modern Pentathlon,S9,0,0.0,0.0
+2021,Rowing,M1,0,0.0,0.0
+2021,Rowing,M2,0,0.0,0.0
+2021,Rowing,P,0,0.0,0.0
+2021,Rowing,S1,1,0.2,0.8
+2021,Rowing,S2,0,0.0,0.0
+2021,Rowing,S3,0,0.0,0.0
+2021,Rowing,S4,4,0.8,3.2
+2021,Rowing,S5,1,0.2,0.8
+2021,Rowing,S6,6,6.0,0.0
+2021,Rowing,S7,0,0.0,0.0
+2021,Rowing,S8,0,0.0,0.0
+2021,Rowing,S9,0,0.0,0.0
+2021,Rugby,M1,0,0.0,0.0
+2021,Rugby,M2,0,0.0,0.0
+2021,Rugby,P,0,0.0,0.0
+2021,Rugby,S1,19,8.203,10.797
+2021,Rugby,S2,1,0.432,0.568
+2021,Rugby,S3,1,0.432,0.568
+2021,Rugby,S4,8,3.454,4.546
+2021,Rugby,S5,7,3.022,3.978
+2021,Rugby,S6,15,15.0,0.0
+2021,Rugby,S7,0,0.0,0.0
+2021,Rugby,S8,11,11.0,0.0
+2021,Rugby,S9,9,9.0,0.0
+2021,Sailing,M1,0,0.0,0.0
+2021,Sailing,M2,0,0.0,0.0
+2021,Sailing,P,0,0.0,0.0
+2021,Sailing,S1,0,0.0,0.0
+2021,Sailing,S2,0,0.0,0.0
+2021,Sailing,S3,0,0.0,0.0
+2021,Sailing,S4,1,0.0,1.0
+2021,Sailing,S5,0,0.0,0.0
+2021,Sailing,S6,1,1.0,0.0
+2021,Sailing,S7,0,0.0,0.0
+2021,Sailing,S8,0,0.0,0.0
+2021,Sailing,S9,0,0.0,0.0
+2021,Shooting,M1,0,0.0,0.0
+2021,Shooting,M2,0,0.0,0.0
+2021,Shooting,P,4,4.0,0.0
+2021,Shooting,S1,0,0.0,0.0
+2021,Shooting,S2,0,0.0,0.0
+2021,Shooting,S3,0,0.0,0.0
+2021,Shooting,S4,0,0.0,0.0
+2021,Shooting,S5,6,2.7,3.3
+2021,Shooting,S6,1,1.0,0.0
+2021,Shooting,S7,0,0.0,0.0
+2021,Shooting,S8,0,0.0,0.0
+2021,Shooting,S9,0,0.0,0.0
+2021,Skating,M1,0,0.0,0.0
+2021,Skating,M2,0,0.0,0.0
+2021,Skating,P,0,0.0,0.0
+2021,Skating,S1,2,0.269,1.731
+2021,Skating,S2,0,0.0,0.0
+2021,Skating,S3,0,0.0,0.0
+2021,Skating,S4,1,0.135,0.865
+2021,Skating,S5,10,1.346,8.654
+2021,Skating,S6,5,5.0,0.0
+2021,Skating,S7,0,0.0,0.0
+2021,Skating,S8,0,0.0,0.0
+2021,Skating,S9,0,0.0,0.0
+2021,Skiing,M1,0,0.0,0.0
+2021,Skiing,M2,0,0.0,0.0
+2021,Skiing,P,0,0.0,0.0
+2021,Skiing,S1,1,0.1,0.9
+2021,Skiing,S2,0,0.0,0.0
+2021,Skiing,S3,0,0.0,0.0
+2021,Skiing,S4,2,0.2,1.8
+2021,Skiing,S5,2,0.2,1.8
+2021,Skiing,S6,1,1.0,0.0
+2021,Skiing,S7,0,0.0,0.0
+2021,Skiing,S8,0,0.0,0.0
+2021,Skiing,S9,0,0.0,0.0
+2021,Table Tennis,M1,0,0.0,0.0
+2021,Table Tennis,M2,0,0.0,0.0
+2021,Table Tennis,P,0,0.0,0.0
+2021,Table Tennis,S1,0,0.0,0.0
+2021,Table Tennis,S2,0,0.0,0.0
+2021,Table Tennis,S3,0,0.0,0.0
+2021,Table Tennis,S4,0,0.0,0.0
+2021,Table Tennis,S5,2,2.0,0.0
+2021,Table Tennis,S6,2,2.0,0.0
+2021,Table Tennis,S7,0,0.0,0.0
+2021,Table Tennis,S8,0,0.0,0.0
+2021,Table Tennis,S9,0,0.0,0.0
+2021,Taekwondo,M1,0,0.0,0.0
+2021,Taekwondo,M2,0,0.0,0.0
+2021,Taekwondo,P,0,0.0,0.0
+2021,Taekwondo,S1,2,0.667,1.333
+2021,Taekwondo,S2,0,0.0,0.0
+2021,Taekwondo,S3,0,0.0,0.0
+2021,Taekwondo,S4,0,0.0,0.0
+2021,Taekwondo,S5,4,1.333,2.667
+2021,Taekwondo,S6,1,1.0,0.0
+2021,Taekwondo,S7,0,0.0,0.0
+2021,Taekwondo,S8,1,1.0,0.0
+2021,Taekwondo,S9,0,0.0,0.0
+2021,Tennis,M1,0,0.0,0.0
+2021,Tennis,M2,0,0.0,0.0
+2021,Tennis,P,0,0.0,0.0
+2021,Tennis,S1,8,6.347,1.653
+2021,Tennis,S2,0,0.0,0.0
+2021,Tennis,S3,0,0.0,0.0
+2021,Tennis,S4,3,2.38,0.62
+2021,Tennis,S5,4,3.173,0.827
+2021,Tennis,S6,13,13.0,0.0
+2021,Tennis,S7,0,0.0,0.0
+2021,Tennis,S8,1,1.0,0.0
+2021,Tennis,S9,2,2.0,0.0
+2021,Triathlon,M1,0,0.0,0.0
+2021,Triathlon,M2,0,0.0,0.0
+2021,Triathlon,P,0,0.0,0.0
+2021,Triathlon,S1,9,4.667,4.333
+2021,Triathlon,S2,12,6.223,5.777
+2021,Triathlon,S3,4,2.074,1.926
+2021,Triathlon,S4,1,0.519,0.481
+2021,Triathlon,S5,0,0.0,0.0
+2021,Triathlon,S6,6,6.0,0.0
+2021,Triathlon,S7,0,0.0,0.0
+2021,Triathlon,S8,0,0.0,0.0
+2021,Triathlon,S9,1,1.0,0.0
+2021,Volleyball,M1,0,0.0,0.0
+2021,Volleyball,M2,0,0.0,0.0
+2021,Volleyball,P,0,0.0,0.0
+2021,Volleyball,S1,7,3.562,3.438
+2021,Volleyball,S2,0,0.0,0.0
+2021,Volleyball,S3,0,0.0,0.0
+2021,Volleyball,S4,4,2.036,1.964
+2021,Volleyball,S5,3,1.527,1.473
+2021,Volleyball,S6,2,2.0,0.0
+2021,Volleyball,S7,0,0.0,0.0
+2021,Volleyball,S8,4,4.0,0.0
+2021,Volleyball,S9,2,2.0,0.0
+2021,Weightlifting,M1,0,0.0,0.0
+2021,Weightlifting,M2,0,0.0,0.0
+2021,Weightlifting,P,0,0.0,0.0
+2021,Weightlifting,S1,77,51.978,25.022
+2021,Weightlifting,S2,5,3.375,1.625
+2021,Weightlifting,S3,2,1.35,0.65
+2021,Weightlifting,S4,16,10.801,5.199
+2021,Weightlifting,S5,13,8.776,4.224
+2021,Weightlifting,S6,14,14.0,0.0
+2021,Weightlifting,S7,1,1.0,0.0
+2021,Weightlifting,S8,3,3.0,0.0
+2021,Weightlifting,S9,5,5.0,0.0
+2021,Wrestling,M1,0,0.0,0.0
+2021,Wrestling,M2,0,0.0,0.0
+2021,Wrestling,P,0,0.0,0.0
+2021,Wrestling,S1,42,30.182,11.818
+2021,Wrestling,S2,4,2.874,1.126
+2021,Wrestling,S3,2,1.437,0.563
+2021,Wrestling,S4,10,7.186,2.814
+2021,Wrestling,S5,8,5.749,2.251
+2021,Wrestling,S6,9,9.0,0.0
+2021,Wrestling,S7,1,1.0,0.0
+2021,Wrestling,S8,2,2.0,0.0
+2021,Wrestling,S9,2,2.0,0.0
+2022,Aquatics,M1,0,0.0,0.0
+2022,Aquatics,M2,0,0.0,0.0
+2022,Aquatics,P,0,0.0,0.0
+2022,Aquatics,S1,17,7.785,9.215
+2022,Aquatics,S2,0,0.0,0.0
+2022,Aquatics,S3,4,1.832,2.168
+2022,Aquatics,S4,10,4.579,5.421
+2022,Aquatics,S5,16,7.327,8.673
+2022,Aquatics,S6,24,24.0,0.0
+2022,Aquatics,S7,0,0.0,0.0
+2022,Aquatics,S8,1,1.0,0.0
+2022,Aquatics,S9,0,0.0,0.0
+2022,Archery,M1,0,0.0,0.0
+2022,Archery,M2,0,0.0,0.0
+2022,Archery,P,1,1.0,0.0
+2022,Archery,S1,0,0.0,0.0
+2022,Archery,S2,0,0.0,0.0
+2022,Archery,S3,1,0.5,0.5
+2022,Archery,S4,1,0.5,0.5
+2022,Archery,S5,2,1.0,1.0
+2022,Archery,S6,0,0.0,0.0
+2022,Archery,S7,0,0.0,0.0
+2022,Archery,S8,2,2.0,0.0
+2022,Archery,S9,0,0.0,0.0
+2022,Athletics,M1,0,0.0,0.0
+2022,Athletics,M2,0,0.0,0.0
+2022,Athletics,P,0,0.0,0.0
+2022,Athletics,S1,131,77.436,53.564
+2022,Athletics,S2,50,29.556,20.444
+2022,Athletics,S3,12,7.093,4.907
+2022,Athletics,S4,33,19.507,13.493
+2022,Athletics,S5,16,9.458,6.542
+2022,Athletics,S6,40,40.0,0.0
+2022,Athletics,S7,1,1.0,0.0
+2022,Athletics,S8,2,2.0,0.0
+2022,Athletics,S9,13,13.0,0.0
+2022,Badminton,M1,0,0.0,0.0
+2022,Badminton,M2,0,0.0,0.0
+2022,Badminton,P,0,0.0,0.0
+2022,Badminton,S1,0,0.0,0.0
+2022,Badminton,S2,0,0.0,0.0
+2022,Badminton,S3,0,0.0,0.0
+2022,Badminton,S4,1,0.75,0.25
+2022,Badminton,S5,3,2.25,0.75
+2022,Badminton,S6,0,0.0,0.0
+2022,Badminton,S7,0,0.0,0.0
+2022,Badminton,S8,0,0.0,0.0
+2022,Badminton,S9,0,0.0,0.0
+2022,Basketball,M1,0,0.0,0.0
+2022,Basketball,M2,1,0.699,0.301
+2022,Basketball,P,0,0.0,0.0
+2022,Basketball,S1,10,6.993,3.007
+2022,Basketball,S2,1,0.699,0.301
+2022,Basketball,S3,0,0.0,0.0
+2022,Basketball,S4,4,2.797,1.203
+2022,Basketball,S5,1,0.699,0.301
+2022,Basketball,S6,15,15.0,0.0
+2022,Basketball,S7,0,0.0,0.0
+2022,Basketball,S8,14,14.0,0.0
+2022,Basketball,S9,0,0.0,0.0
+2022,Biathlon,M1,0,0.0,0.0
+2022,Biathlon,M2,0,0.0,0.0
+2022,Biathlon,P,0,0.0,0.0
+2022,Biathlon,S1,0,0.0,0.0
+2022,Biathlon,S2,0,0.0,0.0
+2022,Biathlon,S3,1,1.0,0.0
+2022,Biathlon,S4,0,0.0,0.0
+2022,Biathlon,S5,0,0.0,0.0
+2022,Biathlon,S6,0,0.0,0.0
+2022,Biathlon,S7,0,0.0,0.0
+2022,Biathlon,S8,0,0.0,0.0
+2022,Biathlon,S9,0,0.0,0.0
+2022,Bobsleigh,M1,0,0.0,0.0
+2022,Bobsleigh,M2,0,0.0,0.0
+2022,Bobsleigh,P,0,0.0,0.0
+2022,Bobsleigh,S1,5,1.25,3.75
+2022,Bobsleigh,S2,0,0.0,0.0
+2022,Bobsleigh,S3,0,0.0,0.0
+2022,Bobsleigh,S4,2,0.5,1.5
+2022,Bobsleigh,S5,1,0.25,0.75
+2022,Bobsleigh,S6,0,0.0,0.0
+2022,Bobsleigh,S7,0,0.0,0.0
+2022,Bobsleigh,S8,0,0.0,0.0
+2022,Bobsleigh,S9,0,0.0,0.0
+2022,Boxing,M1,0,0.0,0.0
+2022,Boxing,M2,0,0.0,0.0
+2022,Boxing,P,0,0.0,0.0
+2022,Boxing,S1,8,4.299,3.701
+2022,Boxing,S2,0,0.0,0.0
+2022,Boxing,S3,0,0.0,0.0
+2022,Boxing,S4,10,5.374,4.626
+2022,Boxing,S5,24,12.898,11.102
+2022,Boxing,S6,6,6.0,0.0
+2022,Boxing,S7,0,0.0,0.0
+2022,Boxing,S8,6,6.0,0.0
+2022,Boxing,S9,2,2.0,0.0
+2022,Canoe,M1,0,0.0,0.0
+2022,Canoe,M2,0,0.0,0.0
+2022,Canoe,P,0,0.0,0.0
+2022,Canoe,S1,7,4.614,2.386
+2022,Canoe,S2,2,1.318,0.682
+2022,Canoe,S3,0,0.0,0.0
+2022,Canoe,S4,3,1.977,1.023
+2022,Canoe,S5,4,2.636,1.364
+2022,Canoe,S6,7,7.0,0.0
+2022,Canoe,S7,0,0.0,0.0
+2022,Canoe,S8,1,1.0,0.0
+2022,Canoe,S9,0,0.0,0.0
+2022,Curling,M1,0,0.0,0.0
+2022,Curling,M2,0,0.0,0.0
+2022,Curling,P,0,0.0,0.0
+2022,Curling,S1,0,0.0,0.0
+2022,Curling,S2,0,0.0,0.0
+2022,Curling,S3,0,0.0,0.0
+2022,Curling,S4,1,0.429,0.571
+2022,Curling,S5,6,2.571,3.429
+2022,Curling,S6,0,0.0,0.0
+2022,Curling,S7,0,0.0,0.0
+2022,Curling,S8,0,0.0,0.0
+2022,Curling,S9,0,0.0,0.0
+2022,Cycling,M1,0,0.0,0.0
+2022,Cycling,M2,2,1.305,0.695
+2022,Cycling,P,0,0.0,0.0
+2022,Cycling,S1,44,28.708,15.292
+2022,Cycling,S2,32,20.879,11.121
+2022,Cycling,S3,14,9.135,4.865
+2022,Cycling,S4,6,3.915,2.085
+2022,Cycling,S5,19,12.397,6.603
+2022,Cycling,S6,34,34.0,0.0
+2022,Cycling,S7,0,0.0,0.0
+2022,Cycling,S8,4,4.0,0.0
+2022,Cycling,S9,14,14.0,0.0
+2022,Equestrian,M1,0,0.0,0.0
+2022,Equestrian,M2,0,0.0,0.0
+2022,Equestrian,P,0,0.0,0.0
+2022,Equestrian,S1,6,4.359,1.641
+2022,Equestrian,S2,0,0.0,0.0
+2022,Equestrian,S3,0,0.0,0.0
+2022,Equestrian,S4,1,0.726,0.274
+2022,Equestrian,S5,2,1.453,0.547
+2022,Equestrian,S6,7,7.0,0.0
+2022,Equestrian,S7,0,0.0,0.0
+2022,Equestrian,S8,0,0.0,0.0
+2022,Equestrian,S9,0,0.0,0.0
+2022,Fencing,M1,0,0.0,0.0
+2022,Fencing,M2,0,0.0,0.0
+2022,Fencing,P,0,0.0,0.0
+2022,Fencing,S1,7,2.404,4.596
+2022,Fencing,S2,0,0.0,0.0
+2022,Fencing,S3,0,0.0,0.0
+2022,Fencing,S4,0,0.0,0.0
+2022,Fencing,S5,2,0.687,1.313
+2022,Fencing,S6,4,4.0,0.0
+2022,Fencing,S7,0,0.0,0.0
+2022,Fencing,S8,0,0.0,0.0
+2022,Fencing,S9,0,0.0,0.0
+2022,Field Hockey,M1,0,0.0,0.0
+2022,Field Hockey,M2,0,0.0,0.0
+2022,Field Hockey,P,0,0.0,0.0
+2022,Field Hockey,S1,2,0.667,1.333
+2022,Field Hockey,S2,0,0.0,0.0
+2022,Field Hockey,S3,0,0.0,0.0
+2022,Field Hockey,S4,0,0.0,0.0
+2022,Field Hockey,S5,1,0.333,0.667
+2022,Field Hockey,S6,2,2.0,0.0
+2022,Field Hockey,S7,0,0.0,0.0
+2022,Field Hockey,S8,5,5.0,0.0
+2022,Field Hockey,S9,0,0.0,0.0
+2022,Football,M1,0,0.0,0.0
+2022,Football,M2,0,0.0,0.0
+2022,Football,P,0,0.0,0.0
+2022,Football,S1,19,11.477,7.523
+2022,Football,S2,4,2.416,1.584
+2022,Football,S3,4,2.416,1.584
+2022,Football,S4,12,7.248,4.752
+2022,Football,S5,17,10.269,6.731
+2022,Football,S6,22,22.0,0.0
+2022,Football,S7,2,2.0,0.0
+2022,Football,S8,13,13.0,0.0
+2022,Football,S9,9,9.0,0.0
+2022,Golf,M1,0,0.0,0.0
+2022,Golf,M2,0,0.0,0.0
+2022,Golf,P,1,1.0,0.0
+2022,Golf,S1,1,1.0,0.0
+2022,Golf,S2,0,0.0,0.0
+2022,Golf,S3,0,0.0,0.0
+2022,Golf,S4,0,0.0,0.0
+2022,Golf,S5,0,0.0,0.0
+2022,Golf,S6,1,1.0,0.0
+2022,Golf,S7,0,0.0,0.0
+2022,Golf,S8,0,0.0,0.0
+2022,Golf,S9,1,1.0,0.0
+2022,Gymnastics,M1,0,0.0,0.0
+2022,Gymnastics,M2,0,0.0,0.0
+2022,Gymnastics,P,0,0.0,0.0
+2022,Gymnastics,S1,3,2.444,0.556
+2022,Gymnastics,S2,0,0.0,0.0
+2022,Gymnastics,S3,0,0.0,0.0
+2022,Gymnastics,S4,3,2.444,0.556
+2022,Gymnastics,S5,0,0.0,0.0
+2022,Gymnastics,S6,2,2.0,0.0
+2022,Gymnastics,S7,0,0.0,0.0
+2022,Gymnastics,S8,1,1.0,0.0
+2022,Gymnastics,S9,1,1.0,0.0
+2022,Handball,M1,0,0.0,0.0
+2022,Handball,M2,0,0.0,0.0
+2022,Handball,P,0,0.0,0.0
+2022,Handball,S1,5,2.143,2.857
+2022,Handball,S2,0,0.0,0.0
+2022,Handball,S3,0,0.0,0.0
+2022,Handball,S4,0,0.0,0.0
+2022,Handball,S5,2,0.857,1.143
+2022,Handball,S6,8,8.0,0.0
+2022,Handball,S7,0,0.0,0.0
+2022,Handball,S8,2,2.0,0.0
+2022,Handball,S9,0,0.0,0.0
+2022,Ice Hockey,M1,0,0.0,0.0
+2022,Ice Hockey,M2,0,0.0,0.0
+2022,Ice Hockey,P,0,0.0,0.0
+2022,Ice Hockey,S1,7,1.773,5.227
+2022,Ice Hockey,S2,0,0.0,0.0
+2022,Ice Hockey,S3,1,0.253,0.747
+2022,Ice Hockey,S4,0,0.0,0.0
+2022,Ice Hockey,S5,2,0.507,1.493
+2022,Ice Hockey,S6,4,4.0,0.0
+2022,Ice Hockey,S7,0,0.0,0.0
+2022,Ice Hockey,S8,1,1.0,0.0
+2022,Ice Hockey,S9,1,1.0,0.0
+2022,Judo,M1,0,0.0,0.0
+2022,Judo,M2,0,0.0,0.0
+2022,Judo,P,0,0.0,0.0
+2022,Judo,S1,16,7.975,8.025
+2022,Judo,S2,1,0.498,0.502
+2022,Judo,S3,0,0.0,0.0
+2022,Judo,S4,4,1.994,2.006
+2022,Judo,S5,8,3.987,4.013
+2022,Judo,S6,9,9.0,0.0
+2022,Judo,S7,0,0.0,0.0
+2022,Judo,S8,1,1.0,0.0
+2022,Judo,S9,1,1.0,0.0
+2022,Modern Pentathlon,M1,0,0.0,0.0
+2022,Modern Pentathlon,M2,0,0.0,0.0
+2022,Modern Pentathlon,P,0,0.0,0.0
+2022,Modern Pentathlon,S1,0,0.0,0.0
+2022,Modern Pentathlon,S2,0,0.0,0.0
+2022,Modern Pentathlon,S3,0,0.0,0.0
+2022,Modern Pentathlon,S4,0,0.0,0.0
+2022,Modern Pentathlon,S5,0,0.0,0.0
+2022,Modern Pentathlon,S6,0,0.0,0.0
+2022,Modern Pentathlon,S7,0,0.0,0.0
+2022,Modern Pentathlon,S8,0,0.0,0.0
+2022,Modern Pentathlon,S9,0,0.0,0.0
+2022,Rowing,M1,0,0.0,0.0
+2022,Rowing,M2,0,0.0,0.0
+2022,Rowing,P,0,0.0,0.0
+2022,Rowing,S1,4,3.023,0.977
+2022,Rowing,S2,2,1.511,0.489
+2022,Rowing,S3,0,0.0,0.0
+2022,Rowing,S4,2,1.511,0.489
+2022,Rowing,S5,5,3.778,1.222
+2022,Rowing,S6,4,4.0,0.0
+2022,Rowing,S7,0,0.0,0.0
+2022,Rowing,S8,1,1.0,0.0
+2022,Rowing,S9,0,0.0,0.0
+2022,Rugby,M1,0,0.0,0.0
+2022,Rugby,M2,0,0.0,0.0
+2022,Rugby,P,0,0.0,0.0
+2022,Rugby,S1,50,31.746,18.254
+2022,Rugby,S2,2,1.27,0.73
+2022,Rugby,S3,0,0.0,0.0
+2022,Rugby,S4,12,7.619,4.381
+2022,Rugby,S5,8,5.079,2.921
+2022,Rugby,S6,14,14.0,0.0
+2022,Rugby,S7,0,0.0,0.0
+2022,Rugby,S8,4,4.0,0.0
+2022,Rugby,S9,2,2.0,0.0
+2022,Sailing,M1,0,0.0,0.0
+2022,Sailing,M2,0,0.0,0.0
+2022,Sailing,P,0,0.0,0.0
+2022,Sailing,S1,0,0.0,0.0
+2022,Sailing,S2,0,0.0,0.0
+2022,Sailing,S3,0,0.0,0.0
+2022,Sailing,S4,1,0.0,1.0
+2022,Sailing,S5,0,0.0,0.0
+2022,Sailing,S6,0,0.0,0.0
+2022,Sailing,S7,0,0.0,0.0
+2022,Sailing,S8,0,0.0,0.0
+2022,Sailing,S9,1,1.0,0.0
+2022,Shooting,M1,0,0.0,0.0
+2022,Shooting,M2,0,0.0,0.0
+2022,Shooting,P,1,1.0,0.0
+2022,Shooting,S1,0,0.0,0.0
+2022,Shooting,S2,0,0.0,0.0
+2022,Shooting,S3,0,0.0,0.0
+2022,Shooting,S4,0,0.0,0.0
+2022,Shooting,S5,1,1.0,0.0
+2022,Shooting,S6,2,2.0,0.0
+2022,Shooting,S7,1,1.0,0.0
+2022,Shooting,S8,0,0.0,0.0
+2022,Shooting,S9,0,0.0,0.0
+2022,Skating,M1,0,0.0,0.0
+2022,Skating,M2,0,0.0,0.0
+2022,Skating,P,0,0.0,0.0
+2022,Skating,S1,1,1.0,0.0
+2022,Skating,S2,0,0.0,0.0
+2022,Skating,S3,0,0.0,0.0
+2022,Skating,S4,1,1.0,0.0
+2022,Skating,S5,2,2.0,0.0
+2022,Skating,S6,2,2.0,0.0
+2022,Skating,S7,0,0.0,0.0
+2022,Skating,S8,0,0.0,0.0
+2022,Skating,S9,0,0.0,0.0
+2022,Skiing,M1,0,0.0,0.0
+2022,Skiing,M2,0,0.0,0.0
+2022,Skiing,P,0,0.0,0.0
+2022,Skiing,S1,4,2.267,1.733
+2022,Skiing,S2,0,0.0,0.0
+2022,Skiing,S3,0,0.0,0.0
+2022,Skiing,S4,0,0.0,0.0
+2022,Skiing,S5,5,2.833,2.167
+2022,Skiing,S6,2,2.0,0.0
+2022,Skiing,S7,0,0.0,0.0
+2022,Skiing,S8,0,0.0,0.0
+2022,Skiing,S9,2,2.0,0.0
+2022,Table Tennis,M1,0,0.0,0.0
+2022,Table Tennis,M2,0,0.0,0.0
+2022,Table Tennis,P,0,0.0,0.0
+2022,Table Tennis,S1,0,0.0,0.0
+2022,Table Tennis,S2,0,0.0,0.0
+2022,Table Tennis,S3,0,0.0,0.0
+2022,Table Tennis,S4,0,0.0,0.0
+2022,Table Tennis,S5,2,2.0,0.0
+2022,Table Tennis,S6,0,0.0,0.0
+2022,Table Tennis,S7,0,0.0,0.0
+2022,Table Tennis,S8,1,1.0,0.0
+2022,Table Tennis,S9,0,0.0,0.0
+2022,Taekwondo,M1,0,0.0,0.0
+2022,Taekwondo,M2,0,0.0,0.0
+2022,Taekwondo,P,0,0.0,0.0
+2022,Taekwondo,S1,3,1.725,1.275
+2022,Taekwondo,S2,0,0.0,0.0
+2022,Taekwondo,S3,0,0.0,0.0
+2022,Taekwondo,S4,3,1.725,1.275
+2022,Taekwondo,S5,9,5.175,3.825
+2022,Taekwondo,S6,2,2.0,0.0
+2022,Taekwondo,S7,0,0.0,0.0
+2022,Taekwondo,S8,0,0.0,0.0
+2022,Taekwondo,S9,0,0.0,0.0
+2022,Tennis,M1,0,0.0,0.0
+2022,Tennis,M2,0,0.0,0.0
+2022,Tennis,P,0,0.0,0.0
+2022,Tennis,S1,15,13.179,1.821
+2022,Tennis,S2,1,0.879,0.121
+2022,Tennis,S3,0,0.0,0.0
+2022,Tennis,S4,4,3.514,0.486
+2022,Tennis,S5,0,0.0,0.0
+2022,Tennis,S6,10,10.0,0.0
+2022,Tennis,S7,0,0.0,0.0
+2022,Tennis,S8,1,1.0,0.0
+2022,Tennis,S9,3,3.0,0.0
+2022,Triathlon,M1,0,0.0,0.0
+2022,Triathlon,M2,0,0.0,0.0
+2022,Triathlon,P,0,0.0,0.0
+2022,Triathlon,S1,7,6.16,0.84
+2022,Triathlon,S2,0,0.0,0.0
+2022,Triathlon,S3,2,1.76,0.24
+2022,Triathlon,S4,6,5.28,0.72
+2022,Triathlon,S5,3,2.64,0.36
+2022,Triathlon,S6,7,7.0,0.0
+2022,Triathlon,S7,0,0.0,0.0
+2022,Triathlon,S8,0,0.0,0.0
+2022,Triathlon,S9,2,2.0,0.0
+2022,Volleyball,M1,0,0.0,0.0
+2022,Volleyball,M2,0,0.0,0.0
+2022,Volleyball,P,0,0.0,0.0
+2022,Volleyball,S1,3,2.196,0.804
+2022,Volleyball,S2,0,0.0,0.0
+2022,Volleyball,S3,0,0.0,0.0
+2022,Volleyball,S4,2,1.464,0.536
+2022,Volleyball,S5,3,2.196,0.804
+2022,Volleyball,S6,2,2.0,0.0
+2022,Volleyball,S7,0,0.0,0.0
+2022,Volleyball,S8,4,4.0,0.0
+2022,Volleyball,S9,1,1.0,0.0
+2022,Weightlifting,M1,0,0.0,0.0
+2022,Weightlifting,M2,0,0.0,0.0
+2022,Weightlifting,P,0,0.0,0.0
+2022,Weightlifting,S1,136,78.133,57.867
+2022,Weightlifting,S2,6,3.447,2.553
+2022,Weightlifting,S3,6,3.447,2.553
+2022,Weightlifting,S4,18,10.341,7.659
+2022,Weightlifting,S5,14,8.043,5.957
+2022,Weightlifting,S6,28,28.0,0.0
+2022,Weightlifting,S7,0,0.0,0.0
+2022,Weightlifting,S8,6,6.0,0.0
+2022,Weightlifting,S9,3,3.0,0.0
+2022,Wrestling,M1,0,0.0,0.0
+2022,Wrestling,M2,0,0.0,0.0
+2022,Wrestling,P,0,0.0,0.0
+2022,Wrestling,S1,50,31.274,18.726
+2022,Wrestling,S2,4,2.502,1.498
+2022,Wrestling,S3,0,0.0,0.0
+2022,Wrestling,S4,10,6.255,3.745
+2022,Wrestling,S5,10,6.255,3.745
+2022,Wrestling,S6,17,17.0,0.0
+2022,Wrestling,S7,1,1.0,0.0
+2022,Wrestling,S8,4,4.0,0.0
+2022,Wrestling,S9,1,1.0,0.0
+2023,Aquatics,M1,0,0.0,0.0
+2023,Aquatics,M2,0,0.0,0.0
+2023,Aquatics,P,0,0.0,0.0
+2023,Aquatics,S1,15,10.017,4.983
+2023,Aquatics,S2,2,1.336,0.664
+2023,Aquatics,S3,4,2.671,1.329
+2023,Aquatics,S4,8,5.342,2.658
+2023,Aquatics,S5,8,5.342,2.658
+2023,Aquatics,S6,13,13.0,0.0
+2023,Aquatics,S7,0,0.0,0.0
+2023,Aquatics,S8,2,2.0,0.0
+2023,Aquatics,S9,7,7.0,0.0
+2023,Archery,M1,0,0.0,0.0
+2023,Archery,M2,0,0.0,0.0
+2023,Archery,P,1,1.0,0.0
+2023,Archery,S1,0,0.0,0.0
+2023,Archery,S2,0,0.0,0.0
+2023,Archery,S3,0,0.0,0.0
+2023,Archery,S4,0,0.0,0.0
+2023,Archery,S5,2,1.0,1.0
+2023,Archery,S6,1,1.0,0.0
+2023,Archery,S7,0,0.0,0.0
+2023,Archery,S8,0,0.0,0.0
+2023,Archery,S9,0,0.0,0.0
+2023,Athletics,M1,0,0.0,0.0
+2023,Athletics,M2,0,0.0,0.0
+2023,Athletics,P,0,0.0,0.0
+2023,Athletics,S1,168,114.632,53.368
+2023,Athletics,S2,68,46.398,21.602
+2023,Athletics,S3,4,2.729,1.271
+2023,Athletics,S4,44,30.023,13.977
+2023,Athletics,S5,27,18.423,8.577
+2023,Athletics,S6,42,42.0,0.0
+2023,Athletics,S7,7,7.0,0.0
+2023,Athletics,S8,5,5.0,0.0
+2023,Athletics,S9,45,45.0,0.0
+2023,Badminton,M1,0,0.0,0.0
+2023,Badminton,M2,0,0.0,0.0
+2023,Badminton,P,0,0.0,0.0
+2023,Badminton,S1,3,2.417,0.583
+2023,Badminton,S2,0,0.0,0.0
+2023,Badminton,S3,0,0.0,0.0
+2023,Badminton,S4,1,0.806,0.194
+2023,Badminton,S5,2,1.611,0.389
+2023,Badminton,S6,1,1.0,0.0
+2023,Badminton,S7,0,0.0,0.0
+2023,Badminton,S8,0,0.0,0.0
+2023,Badminton,S9,0,0.0,0.0
+2023,Basketball,M1,0,0.0,0.0
+2023,Basketball,M2,0,0.0,0.0
+2023,Basketball,P,0,0.0,0.0
+2023,Basketball,S1,4,3.024,0.976
+2023,Basketball,S2,3,2.268,0.732
+2023,Basketball,S3,1,0.756,0.244
+2023,Basketball,S4,4,3.024,0.976
+2023,Basketball,S5,6,4.536,1.464
+2023,Basketball,S6,9,9.0,0.0
+2023,Basketball,S7,1,1.0,0.0
+2023,Basketball,S8,28,28.0,0.0
+2023,Basketball,S9,0,0.0,0.0
+2023,Biathlon,M1,0,0.0,0.0
+2023,Biathlon,M2,0,0.0,0.0
+2023,Biathlon,P,0,0.0,0.0
+2023,Biathlon,S1,0,0.0,0.0
+2023,Biathlon,S2,0,0.0,0.0
+2023,Biathlon,S3,0,0.0,0.0
+2023,Biathlon,S4,1,0.0,1.0
+2023,Biathlon,S5,1,0.0,1.0
+2023,Biathlon,S6,0,0.0,0.0
+2023,Biathlon,S7,0,0.0,0.0
+2023,Biathlon,S8,0,0.0,0.0
+2023,Biathlon,S9,0,0.0,0.0
+2023,Bobsleigh,M1,0,0.0,0.0
+2023,Bobsleigh,M2,0,0.0,0.0
+2023,Bobsleigh,P,0,0.0,0.0
+2023,Bobsleigh,S1,1,0.0,1.0
+2023,Bobsleigh,S2,0,0.0,0.0
+2023,Bobsleigh,S3,0,0.0,0.0
+2023,Bobsleigh,S4,1,0.0,1.0
+2023,Bobsleigh,S5,0,0.0,0.0
+2023,Bobsleigh,S6,0,0.0,0.0
+2023,Bobsleigh,S7,0,0.0,0.0
+2023,Bobsleigh,S8,0,0.0,0.0
+2023,Bobsleigh,S9,0,0.0,0.0
+2023,Canoe,M1,0,0.0,0.0
+2023,Canoe,M2,0,0.0,0.0
+2023,Canoe,P,0,0.0,0.0
+2023,Canoe,S1,7,1.867,5.133
+2023,Canoe,S2,4,1.067,2.933
+2023,Canoe,S3,0,0.0,0.0
+2023,Canoe,S4,5,1.333,3.667
+2023,Canoe,S5,11,2.933,8.067
+2023,Canoe,S6,3,3.0,0.0
+2023,Canoe,S7,0,0.0,0.0
+2023,Canoe,S8,2,2.0,0.0
+2023,Canoe,S9,1,1.0,0.0
+2023,Curling,M1,0,0.0,0.0
+2023,Curling,M2,0,0.0,0.0
+2023,Curling,P,0,0.0,0.0
+2023,Curling,S1,0,0.0,0.0
+2023,Curling,S2,0,0.0,0.0
+2023,Curling,S3,0,0.0,0.0
+2023,Curling,S4,1,0.25,0.75
+2023,Curling,S5,3,0.75,2.25
+2023,Curling,S6,0,0.0,0.0
+2023,Curling,S7,0,0.0,0.0
+2023,Curling,S8,0,0.0,0.0
+2023,Curling,S9,0,0.0,0.0
+2023,Cycling,M1,0,0.0,0.0
+2023,Cycling,M2,0,0.0,0.0
+2023,Cycling,P,0,0.0,0.0
+2023,Cycling,S1,66,43.428,22.572
+2023,Cycling,S2,50,32.9,17.1
+2023,Cycling,S3,8,5.264,2.736
+2023,Cycling,S4,19,12.502,6.498
+2023,Cycling,S5,18,11.844,6.156
+2023,Cycling,S6,29,29.0,0.0
+2023,Cycling,S7,1,1.0,0.0
+2023,Cycling,S8,7,7.0,0.0
+2023,Cycling,S9,26,26.0,0.0
+2023,Equestrian,M1,0,0.0,0.0
+2023,Equestrian,M2,0,0.0,0.0
+2023,Equestrian,P,0,0.0,0.0
+2023,Equestrian,S1,0,0.0,0.0
+2023,Equestrian,S2,0,0.0,0.0
+2023,Equestrian,S3,0,0.0,0.0
+2023,Equestrian,S4,6,2.667,3.333
+2023,Equestrian,S5,2,0.889,1.111
+2023,Equestrian,S6,2,2.0,0.0
+2023,Equestrian,S7,0,0.0,0.0
+2023,Equestrian,S8,0,0.0,0.0
+2023,Equestrian,S9,0,0.0,0.0
+2023,Fencing,M1,0,0.0,0.0
+2023,Fencing,M2,0,0.0,0.0
+2023,Fencing,P,0,0.0,0.0
+2023,Fencing,S1,1,1.0,0.0
+2023,Fencing,S2,0,0.0,0.0
+2023,Fencing,S3,0,0.0,0.0
+2023,Fencing,S4,0,0.0,0.0
+2023,Fencing,S5,2,2.0,0.0
+2023,Fencing,S6,0,0.0,0.0
+2023,Fencing,S7,0,0.0,0.0
+2023,Fencing,S8,0,0.0,0.0
+2023,Fencing,S9,6,6.0,0.0
+2023,Field Hockey,M1,0,0.0,0.0
+2023,Field Hockey,M2,0,0.0,0.0
+2023,Field Hockey,P,0,0.0,0.0
+2023,Field Hockey,S1,1,0.0,1.0
+2023,Field Hockey,S2,0,0.0,0.0
+2023,Field Hockey,S3,0,0.0,0.0
+2023,Field Hockey,S4,1,0.0,1.0
+2023,Field Hockey,S5,2,0.0,2.0
+2023,Field Hockey,S6,2,2.0,0.0
+2023,Field Hockey,S7,0,0.0,0.0
+2023,Field Hockey,S8,1,1.0,0.0
+2023,Field Hockey,S9,0,0.0,0.0
+2023,Football,M1,0,0.0,0.0
+2023,Football,M2,0,0.0,0.0
+2023,Football,P,0,0.0,0.0
+2023,Football,S1,17,12.017,4.983
+2023,Football,S2,3,2.121,0.879
+2023,Football,S3,5,3.534,1.466
+2023,Football,S4,5,3.534,1.466
+2023,Football,S5,16,11.31,4.69
+2023,Football,S6,34,34.0,0.0
+2023,Football,S7,0,0.0,0.0
+2023,Football,S8,14,14.0,0.0
+2023,Football,S9,6,6.0,0.0
+2023,Golf,M1,0,0.0,0.0
+2023,Golf,M2,0,0.0,0.0
+2023,Golf,P,2,2.0,0.0
+2023,Golf,S1,1,1.0,0.0
+2023,Golf,S2,0,0.0,0.0
+2023,Golf,S3,0,0.0,0.0
+2023,Golf,S4,1,1.0,0.0
+2023,Golf,S5,1,1.0,0.0
+2023,Golf,S6,0,0.0,0.0
+2023,Golf,S7,0,0.0,0.0
+2023,Golf,S8,1,1.0,0.0
+2023,Golf,S9,0,0.0,0.0
+2023,Gymnastics,M1,0,0.0,0.0
+2023,Gymnastics,M2,0,0.0,0.0
+2023,Gymnastics,P,0,0.0,0.0
+2023,Gymnastics,S1,1,0.455,0.545
+2023,Gymnastics,S2,0,0.0,0.0
+2023,Gymnastics,S3,1,0.455,0.545
+2023,Gymnastics,S4,1,0.455,0.545
+2023,Gymnastics,S5,7,3.182,3.818
+2023,Gymnastics,S6,5,5.0,0.0
+2023,Gymnastics,S7,0,0.0,0.0
+2023,Gymnastics,S8,0,0.0,0.0
+2023,Gymnastics,S9,0,0.0,0.0
+2023,Handball,M1,0,0.0,0.0
+2023,Handball,M2,0,0.0,0.0
+2023,Handball,P,0,0.0,0.0
+2023,Handball,S1,1,0.665,0.335
+2023,Handball,S2,0,0.0,0.0
+2023,Handball,S3,2,1.329,0.671
+2023,Handball,S4,0,0.0,0.0
+2023,Handball,S5,7,4.653,2.347
+2023,Handball,S6,6,6.0,0.0
+2023,Handball,S7,0,0.0,0.0
+2023,Handball,S8,1,1.0,0.0
+2023,Handball,S9,2,2.0,0.0
+2023,Ice Hockey,M1,0,0.0,0.0
+2023,Ice Hockey,M2,0,0.0,0.0
+2023,Ice Hockey,P,0,0.0,0.0
+2023,Ice Hockey,S1,0,0.0,0.0
+2023,Ice Hockey,S2,0,0.0,0.0
+2023,Ice Hockey,S3,2,1.38,0.62
+2023,Ice Hockey,S4,9,6.21,2.79
+2023,Ice Hockey,S5,1,0.69,0.31
+2023,Ice Hockey,S6,17,17.0,0.0
+2023,Ice Hockey,S7,1,1.0,0.0
+2023,Ice Hockey,S8,1,1.0,0.0
+2023,Ice Hockey,S9,0,0.0,0.0
+2023,Judo,M1,0,0.0,0.0
+2023,Judo,M2,0,0.0,0.0
+2023,Judo,P,0,0.0,0.0
+2023,Judo,S1,19,11.611,7.389
+2023,Judo,S2,0,0.0,0.0
+2023,Judo,S3,2,1.222,0.778
+2023,Judo,S4,3,1.833,1.167
+2023,Judo,S5,15,9.167,5.833
+2023,Judo,S6,5,5.0,0.0
+2023,Judo,S7,2,2.0,0.0
+2023,Judo,S8,1,1.0,0.0
+2023,Judo,S9,2,2.0,0.0
+2023,Roller Sports,M1,0,0.0,0.0
+2023,Roller Sports,M2,0,0.0,0.0
+2023,Roller Sports,P,0,0.0,0.0
+2023,Roller Sports,S1,8,7.091,0.909
+2023,Roller Sports,S2,1,0.886,0.114
+2023,Roller Sports,S3,0,0.0,0.0
+2023,Roller Sports,S4,2,1.773,0.227
+2023,Roller Sports,S5,0,0.0,0.0
+2023,Roller Sports,S6,2,2.0,0.0
+2023,Roller Sports,S7,0,0.0,0.0
+2023,Roller Sports,S8,2,2.0,0.0
+2023,Roller Sports,S9,0,0.0,0.0
+2023,Rowing,M1,0,0.0,0.0
+2023,Rowing,M2,0,0.0,0.0
+2023,Rowing,P,0,0.0,0.0
+2023,Rowing,S1,3,2.357,0.643
+2023,Rowing,S2,1,0.786,0.214
+2023,Rowing,S3,1,0.786,0.214
+2023,Rowing,S4,2,1.571,0.429
+2023,Rowing,S5,7,5.5,1.5
+2023,Rowing,S6,9,9.0,0.0
+2023,Rowing,S7,0,0.0,0.0
+2023,Rowing,S8,0,0.0,0.0
+2023,Rowing,S9,1,1.0,0.0
+2023,Rugby,M1,0,0.0,0.0
+2023,Rugby,M2,0,0.0,0.0
+2023,Rugby,P,0,0.0,0.0
+2023,Rugby,S1,24,15.088,8.912
+2023,Rugby,S2,4,2.515,1.485
+2023,Rugby,S3,3,1.886,1.114
+2023,Rugby,S4,2,1.257,0.743
+2023,Rugby,S5,6,3.772,2.228
+2023,Rugby,S6,15,15.0,0.0
+2023,Rugby,S7,1,1.0,0.0
+2023,Rugby,S8,8,8.0,0.0
+2023,Rugby,S9,7,7.0,0.0
+2023,Sailing,M1,0,0.0,0.0
+2023,Sailing,M2,0,0.0,0.0
+2023,Sailing,P,0,0.0,0.0
+2023,Sailing,S1,0,0.0,0.0
+2023,Sailing,S2,0,0.0,0.0
+2023,Sailing,S3,0,0.0,0.0
+2023,Sailing,S4,1,0.0,1.0
+2023,Sailing,S5,0,0.0,0.0
+2023,Sailing,S6,0,0.0,0.0
+2023,Sailing,S7,0,0.0,0.0
+2023,Sailing,S8,0,0.0,0.0
+2023,Sailing,S9,0,0.0,0.0
+2023,Shooting,M1,0,0.0,0.0
+2023,Shooting,M2,0,0.0,0.0
+2023,Shooting,P,9,9.0,0.0
+2023,Shooting,S1,1,0.423,0.577
+2023,Shooting,S2,0,0.0,0.0
+2023,Shooting,S3,0,0.0,0.0
+2023,Shooting,S4,0,0.0,0.0
+2023,Shooting,S5,1,0.423,0.577
+2023,Shooting,S6,2,2.0,0.0
+2023,Shooting,S7,1,1.0,0.0
+2023,Shooting,S8,1,1.0,0.0
+2023,Shooting,S9,0,0.0,0.0
+2023,Skating,M1,0,0.0,0.0
+2023,Skating,M2,0,0.0,0.0
+2023,Skating,P,0,0.0,0.0
+2023,Skating,S1,2,0.704,1.296
+2023,Skating,S2,0,0.0,0.0
+2023,Skating,S3,1,0.352,0.648
+2023,Skating,S4,2,0.704,1.296
+2023,Skating,S5,4,1.407,2.593
+2023,Skating,S6,5,5.0,0.0
+2023,Skating,S7,0,0.0,0.0
+2023,Skating,S8,0,0.0,0.0
+2023,Skating,S9,0,0.0,0.0
+2023,Skiing,M1,0,0.0,0.0
+2023,Skiing,M2,0,0.0,0.0
+2023,Skiing,P,0,0.0,0.0
+2023,Skiing,S1,3,2.091,0.909
+2023,Skiing,S2,0,0.0,0.0
+2023,Skiing,S3,0,0.0,0.0
+2023,Skiing,S4,3,2.091,0.909
+2023,Skiing,S5,3,2.091,0.909
+2023,Skiing,S6,3,3.0,0.0
+2023,Skiing,S7,0,0.0,0.0
+2023,Skiing,S8,0,0.0,0.0
+2023,Skiing,S9,3,3.0,0.0
+2023,Sport Climbing,M1,0,0.0,0.0
+2023,Sport Climbing,M2,0,0.0,0.0
+2023,Sport Climbing,P,0,0.0,0.0
+2023,Sport Climbing,S1,2,1.6,0.4
+2023,Sport Climbing,S2,0,0.0,0.0
+2023,Sport Climbing,S3,1,0.8,0.2
+2023,Sport Climbing,S4,0,0.0,0.0
+2023,Sport Climbing,S5,3,2.4,0.6
+2023,Sport Climbing,S6,0,0.0,0.0
+2023,Sport Climbing,S7,0,0.0,0.0
+2023,Sport Climbing,S8,0,0.0,0.0
+2023,Sport Climbing,S9,0,0.0,0.0
+2023,Surfing,M1,0,0.0,0.0
+2023,Surfing,M2,0,0.0,0.0
+2023,Surfing,P,0,0.0,0.0
+2023,Surfing,S1,0,0.0,0.0
+2023,Surfing,S2,0,0.0,0.0
+2023,Surfing,S3,0,0.0,0.0
+2023,Surfing,S4,1,1.0,0.0
+2023,Surfing,S5,0,0.0,0.0
+2023,Surfing,S6,0,0.0,0.0
+2023,Surfing,S7,0,0.0,0.0
+2023,Surfing,S8,0,0.0,0.0
+2023,Surfing,S9,0,0.0,0.0
+2023,Table Tennis,M1,0,0.0,0.0
+2023,Table Tennis,M2,0,0.0,0.0
+2023,Table Tennis,P,0,0.0,0.0
+2023,Table Tennis,S1,0,0.0,0.0
+2023,Table Tennis,S2,0,0.0,0.0
+2023,Table Tennis,S3,0,0.0,0.0
+2023,Table Tennis,S4,0,0.0,0.0
+2023,Table Tennis,S5,0,0.0,0.0
+2023,Table Tennis,S6,0,0.0,0.0
+2023,Table Tennis,S7,0,0.0,0.0
+2023,Table Tennis,S8,2,2.0,0.0
+2023,Table Tennis,S9,0,0.0,0.0
+2023,Taekwondo,M1,0,0.0,0.0
+2023,Taekwondo,M2,0,0.0,0.0
+2023,Taekwondo,P,0,0.0,0.0
+2023,Taekwondo,S1,3,2.308,0.692
+2023,Taekwondo,S2,0,0.0,0.0
+2023,Taekwondo,S3,0,0.0,0.0
+2023,Taekwondo,S4,0,0.0,0.0
+2023,Taekwondo,S5,10,7.692,2.308
+2023,Taekwondo,S6,3,3.0,0.0
+2023,Taekwondo,S7,0,0.0,0.0
+2023,Taekwondo,S8,4,4.0,0.0
+2023,Taekwondo,S9,1,1.0,0.0
+2023,Tennis,M1,0,0.0,0.0
+2023,Tennis,M2,0,0.0,0.0
+2023,Tennis,P,0,0.0,0.0
+2023,Tennis,S1,1,1.0,0.0
+2023,Tennis,S2,0,0.0,0.0
+2023,Tennis,S3,0,0.0,0.0
+2023,Tennis,S4,2,2.0,0.0
+2023,Tennis,S5,1,1.0,0.0
+2023,Tennis,S6,5,5.0,0.0
+2023,Tennis,S7,0,0.0,0.0
+2023,Tennis,S8,2,2.0,0.0
+2023,Tennis,S9,0,0.0,0.0
+2023,Triathlon,M1,0,0.0,0.0
+2023,Triathlon,M2,0,0.0,0.0
+2023,Triathlon,P,0,0.0,0.0
+2023,Triathlon,S1,4,1.176,2.824
+2023,Triathlon,S2,5,1.471,3.529
+2023,Triathlon,S3,2,0.588,1.412
+2023,Triathlon,S4,1,0.294,0.706
+2023,Triathlon,S5,0,0.0,0.0
+2023,Triathlon,S6,2,2.0,0.0
+2023,Triathlon,S7,0,0.0,0.0
+2023,Triathlon,S8,0,0.0,0.0
+2023,Triathlon,S9,4,4.0,0.0
+2023,Volleyball,M1,0,0.0,0.0
+2023,Volleyball,M2,0,0.0,0.0
+2023,Volleyball,P,0,0.0,0.0
+2023,Volleyball,S1,12,11.071,0.929
+2023,Volleyball,S2,0,0.0,0.0
+2023,Volleyball,S3,0,0.0,0.0
+2023,Volleyball,S4,3,2.768,0.232
+2023,Volleyball,S5,2,1.845,0.155
+2023,Volleyball,S6,6,6.0,0.0
+2023,Volleyball,S7,0,0.0,0.0
+2023,Volleyball,S8,2,2.0,0.0
+2023,Volleyball,S9,0,0.0,0.0
+2023,Weightlifting,M1,0,0.0,0.0
+2023,Weightlifting,M2,0,0.0,0.0
+2023,Weightlifting,P,0,0.0,0.0
+2023,Weightlifting,S1,195,108.189,86.811
+2023,Weightlifting,S2,6,3.329,2.671
+2023,Weightlifting,S3,0,0.0,0.0
+2023,Weightlifting,S4,22,12.206,9.794
+2023,Weightlifting,S5,18,9.987,8.013
+2023,Weightlifting,S6,39,39.0,0.0
+2023,Weightlifting,S7,0,0.0,0.0
+2023,Weightlifting,S8,2,2.0,0.0
+2023,Weightlifting,S9,5,5.0,0.0
+2023,Wrestling,M1,0,0.0,0.0
+2023,Wrestling,M2,0,0.0,0.0
+2023,Wrestling,P,0,0.0,0.0
+2023,Wrestling,S1,60,40.334,19.666
+2023,Wrestling,S2,3,2.017,0.983
+2023,Wrestling,S3,5,3.361,1.639
+2023,Wrestling,S4,10,6.722,3.278
+2023,Wrestling,S5,11,7.395,3.605
+2023,Wrestling,S6,12,12.0,0.0
+2023,Wrestling,S7,2,2.0,0.0
+2023,Wrestling,S8,1,1.0,0.0
+2023,Wrestling,S9,0,0.0,0.0
+2024,Aquatics,M1,0,0.0,0.0
+2024,Aquatics,M2,0,0.0,0.0
+2024,Aquatics,P,0,0.0,0.0
+2024,Aquatics,S1,13,6.942,6.058
+2024,Aquatics,S2,0,0.0,0.0
+2024,Aquatics,S3,6,3.204,2.796
+2024,Aquatics,S4,2,1.068,0.932
+2024,Aquatics,S5,11,5.874,5.126
+2024,Aquatics,S6,16,16.0,0.0
+2024,Aquatics,S7,0,0.0,0.0
+2024,Aquatics,S8,1,1.0,0.0
+2024,Aquatics,S9,0,0.0,0.0
+2024,Archery,M1,0,0.0,0.0
+2024,Archery,M2,0,0.0,0.0
+2024,Archery,P,1,1.0,0.0
+2024,Archery,S1,0,0.0,0.0
+2024,Archery,S2,0,0.0,0.0
+2024,Archery,S3,1,0.75,0.25
+2024,Archery,S4,1,0.75,0.25
+2024,Archery,S5,2,1.5,0.5
+2024,Archery,S6,0,0.0,0.0
+2024,Archery,S7,0,0.0,0.0
+2024,Archery,S8,0,0.0,0.0
+2024,Archery,S9,0,0.0,0.0
+2024,Athletics,M1,0,0.0,0.0
+2024,Athletics,M2,0,0.0,0.0
+2024,Athletics,P,0,0.0,0.0
+2024,Athletics,S1,174,104.182,69.817
+2024,Athletics,S2,80,47.9,32.1
+2024,Athletics,S3,6,3.592,2.408
+2024,Athletics,S4,40,23.95,16.05
+2024,Athletics,S5,25,14.969,10.031
+2024,Athletics,S6,40,40.0,0.0
+2024,Athletics,S7,4,4.0,0.0
+2024,Athletics,S8,2,2.0,0.0
+2024,Athletics,S9,19,19.0,0.0
+2024,Badminton,M1,0,0.0,0.0
+2024,Badminton,M2,0,0.0,0.0
+2024,Badminton,P,0,0.0,0.0
+2024,Badminton,S1,0,0.0,0.0
+2024,Badminton,S2,1,0.5,0.5
+2024,Badminton,S3,1,0.5,0.5
+2024,Badminton,S4,0,0.0,0.0
+2024,Badminton,S5,0,0.0,0.0
+2024,Badminton,S6,0,0.0,0.0
+2024,Badminton,S7,0,0.0,0.0
+2024,Badminton,S8,1,1.0,0.0
+2024,Badminton,S9,0,0.0,0.0
+2024,Basketball,M1,0,0.0,0.0
+2024,Basketball,M2,0,0.0,0.0
+2024,Basketball,P,0,0.0,0.0
+2024,Basketball,S1,9,5.632,3.368
+2024,Basketball,S2,1,0.626,0.374
+2024,Basketball,S3,0,0.0,0.0
+2024,Basketball,S4,1,0.626,0.374
+2024,Basketball,S5,4,2.503,1.497
+2024,Basketball,S6,22,22.0,0.0
+2024,Basketball,S7,0,0.0,0.0
+2024,Basketball,S8,24,24.0,0.0
+2024,Basketball,S9,3,3.0,0.0
+2024,Biathlon,M1,0,0.0,0.0
+2024,Biathlon,M2,0,0.0,0.0
+2024,Biathlon,P,0,0.0,0.0
+2024,Biathlon,S1,0,0.0,0.0
+2024,Biathlon,S2,1,1.0,0.0
+2024,Biathlon,S3,0,0.0,0.0
+2024,Biathlon,S4,1,1.0,0.0
+2024,Biathlon,S5,2,2.0,0.0
+2024,Biathlon,S6,0,0.0,0.0
+2024,Biathlon,S7,0,0.0,0.0
+2024,Biathlon,S8,0,0.0,0.0
+2024,Biathlon,S9,1,1.0,0.0
+2024,Bobsleigh,M1,0,0.0,0.0
+2024,Bobsleigh,M2,0,0.0,0.0
+2024,Bobsleigh,P,0,0.0,0.0
+2024,Bobsleigh,S1,3,1.5,1.5
+2024,Bobsleigh,S2,1,0.5,0.5
+2024,Bobsleigh,S3,0,0.0,0.0
+2024,Bobsleigh,S4,0,0.0,0.0
+2024,Bobsleigh,S5,0,0.0,0.0
+2024,Bobsleigh,S6,2,2.0,0.0
+2024,Bobsleigh,S7,0,0.0,0.0
+2024,Bobsleigh,S8,0,0.0,0.0
+2024,Bobsleigh,S9,0,0.0,0.0
+2024,Canoe,M1,0,0.0,0.0
+2024,Canoe,M2,0,0.0,0.0
+2024,Canoe,P,0,0.0,0.0
+2024,Canoe,S1,19,6.37,12.63
+2024,Canoe,S2,0,0.0,0.0
+2024,Canoe,S3,2,0.671,1.329
+2024,Canoe,S4,4,1.341,2.659
+2024,Canoe,S5,6,2.012,3.988
+2024,Canoe,S6,7,7.0,0.0
+2024,Canoe,S7,2,2.0,0.0
+2024,Canoe,S8,0,0.0,0.0
+2024,Canoe,S9,0,0.0,0.0
+2024,Curling,M1,0,0.0,0.0
+2024,Curling,M2,0,0.0,0.0
+2024,Curling,P,0,0.0,0.0
+2024,Curling,S1,1,0.0,1.0
+2024,Curling,S2,0,0.0,0.0
+2024,Curling,S3,0,0.0,0.0
+2024,Curling,S4,0,0.0,0.0
+2024,Curling,S5,3,0.0,3.0
+2024,Curling,S6,0,0.0,0.0
+2024,Curling,S7,0,0.0,0.0
+2024,Curling,S8,0,0.0,0.0
+2024,Curling,S9,0,0.0,0.0
+2024,Cycling,M1,0,0.0,0.0
+2024,Cycling,M2,1,0.598,0.402
+2024,Cycling,P,0,0.0,0.0
+2024,Cycling,S1,69,41.237,27.763
+2024,Cycling,S2,71,42.432,28.568
+2024,Cycling,S3,15,8.964,6.036
+2024,Cycling,S4,11,6.574,4.426
+2024,Cycling,S5,15,8.964,6.036
+2024,Cycling,S6,46,46.0,0.0
+2024,Cycling,S7,8,8.0,0.0
+2024,Cycling,S8,3,3.0,0.0
+2024,Cycling,S9,8,8.0,0.0
+2024,Equestrian,M1,0,0.0,0.0
+2024,Equestrian,M2,1,0.676,0.324
+2024,Equestrian,P,0,0.0,0.0
+2024,Equestrian,S1,3,2.029,0.971
+2024,Equestrian,S2,0,0.0,0.0
+2024,Equestrian,S3,1,0.676,0.324
+2024,Equestrian,S4,6,4.057,1.943
+2024,Equestrian,S5,4,2.705,1.295
+2024,Equestrian,S6,2,2.0,0.0
+2024,Equestrian,S7,0,0.0,0.0
+2024,Equestrian,S8,0,0.0,0.0
+2024,Equestrian,S9,0,0.0,0.0
+2024,Fencing,M1,0,0.0,0.0
+2024,Fencing,M2,0,0.0,0.0
+2024,Fencing,P,0,0.0,0.0
+2024,Fencing,S1,1,0.75,0.25
+2024,Fencing,S2,1,0.75,0.25
+2024,Fencing,S3,0,0.0,0.0
+2024,Fencing,S4,1,0.75,0.25
+2024,Fencing,S5,1,0.75,0.25
+2024,Fencing,S6,3,3.0,0.0
+2024,Fencing,S7,0,0.0,0.0
+2024,Fencing,S8,1,1.0,0.0
+2024,Fencing,S9,0,0.0,0.0
+2024,Field Hockey,M1,0,0.0,0.0
+2024,Field Hockey,M2,0,0.0,0.0
+2024,Field Hockey,P,0,0.0,0.0
+2024,Field Hockey,S1,1,0.071,0.929
+2024,Field Hockey,S2,0,0.0,0.0
+2024,Field Hockey,S3,1,0.071,0.929
+2024,Field Hockey,S4,0,0.0,0.0
+2024,Field Hockey,S5,5,0.357,4.643
+2024,Field Hockey,S6,3,3.0,0.0
+2024,Field Hockey,S7,0,0.0,0.0
+2024,Field Hockey,S8,1,1.0,0.0
+2024,Field Hockey,S9,2,2.0,0.0
+2024,Football,M1,0,0.0,0.0
+2024,Football,M2,0,0.0,0.0
+2024,Football,P,0,0.0,0.0
+2024,Football,S1,21,10.851,10.149
+2024,Football,S2,1,0.517,0.483
+2024,Football,S3,3,1.55,1.45
+2024,Football,S4,9,4.65,4.35
+2024,Football,S5,21,10.851,10.149
+2024,Football,S6,25,25.0,0.0
+2024,Football,S7,4,4.0,0.0
+2024,Football,S8,10,10.0,0.0
+2024,Football,S9,9,9.0,0.0
+2024,Golf,M1,0,0.0,0.0
+2024,Golf,M2,0,0.0,0.0
+2024,Golf,P,1,1.0,0.0
+2024,Golf,S1,0,0.0,0.0
+2024,Golf,S2,0,0.0,0.0
+2024,Golf,S3,0,0.0,0.0
+2024,Golf,S4,0,0.0,0.0
+2024,Golf,S5,1,1.0,0.0
+2024,Golf,S6,0,0.0,0.0
+2024,Golf,S7,0,0.0,0.0
+2024,Golf,S8,0,0.0,0.0
+2024,Golf,S9,3,3.0,0.0
+2024,Gymnastics,M1,0,0.0,0.0
+2024,Gymnastics,M2,0,0.0,0.0
+2024,Gymnastics,P,0,0.0,0.0
+2024,Gymnastics,S1,0,0.0,0.0
+2024,Gymnastics,S2,0,0.0,0.0
+2024,Gymnastics,S3,1,0.5,0.5
+2024,Gymnastics,S4,0,0.0,0.0
+2024,Gymnastics,S5,1,0.5,0.5
+2024,Gymnastics,S6,3,3.0,0.0
+2024,Gymnastics,S7,0,0.0,0.0
+2024,Gymnastics,S8,0,0.0,0.0
+2024,Gymnastics,S9,1,1.0,0.0
+2024,Handball,M1,0,0.0,0.0
+2024,Handball,M2,0,0.0,0.0
+2024,Handball,P,0,0.0,0.0
+2024,Handball,S1,14,9.679,4.321
+2024,Handball,S2,1,0.691,0.309
+2024,Handball,S3,0,0.0,0.0
+2024,Handball,S4,4,2.765,1.235
+2024,Handball,S5,7,4.84,2.16
+2024,Handball,S6,8,8.0,0.0
+2024,Handball,S7,0,0.0,0.0
+2024,Handball,S8,13,13.0,0.0
+2024,Handball,S9,0,0.0,0.0
+2024,Ice Hockey,M1,0,0.0,0.0
+2024,Ice Hockey,M2,0,0.0,0.0
+2024,Ice Hockey,P,0,0.0,0.0
+2024,Ice Hockey,S1,2,0.794,1.206
+2024,Ice Hockey,S2,1,0.397,0.603
+2024,Ice Hockey,S3,1,0.397,0.603
+2024,Ice Hockey,S4,3,1.192,1.808
+2024,Ice Hockey,S5,5,1.986,3.014
+2024,Ice Hockey,S6,13,13.0,0.0
+2024,Ice Hockey,S7,0,0.0,0.0
+2024,Ice Hockey,S8,6,6.0,0.0
+2024,Ice Hockey,S9,0,0.0,0.0
+2024,Judo,M1,0,0.0,0.0
+2024,Judo,M2,0,0.0,0.0
+2024,Judo,P,0,0.0,0.0
+2024,Judo,S1,18,10.357,7.643
+2024,Judo,S2,2,1.151,0.849
+2024,Judo,S3,0,0.0,0.0
+2024,Judo,S4,3,1.726,1.274
+2024,Judo,S5,9,5.178,3.822
+2024,Judo,S6,9,9.0,0.0
+2024,Judo,S7,0,0.0,0.0
+2024,Judo,S8,0,0.0,0.0
+2024,Judo,S9,1,1.0,0.0
+2024,Luge,M1,0,0.0,0.0
+2024,Luge,M2,0,0.0,0.0
+2024,Luge,P,0,0.0,0.0
+2024,Luge,S1,0,0.0,0.0
+2024,Luge,S2,0,0.0,0.0
+2024,Luge,S3,0,0.0,0.0
+2024,Luge,S4,0,0.0,0.0
+2024,Luge,S5,0,0.0,0.0
+2024,Luge,S6,0,0.0,0.0
+2024,Luge,S7,0,0.0,0.0
+2024,Luge,S8,1,1.0,0.0
+2024,Luge,S9,1,1.0,0.0
+2024,Rowing,M1,0,0.0,0.0
+2024,Rowing,M2,0,0.0,0.0
+2024,Rowing,P,0,0.0,0.0
+2024,Rowing,S1,5,3.558,1.442
+2024,Rowing,S2,1,0.712,0.288
+2024,Rowing,S3,0,0.0,0.0
+2024,Rowing,S4,2,1.423,0.577
+2024,Rowing,S5,4,2.846,1.154
+2024,Rowing,S6,2,2.0,0.0
+2024,Rowing,S7,0,0.0,0.0
+2024,Rowing,S8,0,0.0,0.0
+2024,Rowing,S9,1,1.0,0.0
+2024,Rugby,M1,0,0.0,0.0
+2024,Rugby,M2,0,0.0,0.0
+2024,Rugby,P,0,0.0,0.0
+2024,Rugby,S1,31,16.532,14.468
+2024,Rugby,S2,0,0.0,0.0
+2024,Rugby,S3,2,1.067,0.933
+2024,Rugby,S4,8,4.266,3.734
+2024,Rugby,S5,6,3.2,2.8
+2024,Rugby,S6,15,15.0,0.0
+2024,Rugby,S7,1,1.0,0.0
+2024,Rugby,S8,10,10.0,0.0
+2024,Rugby,S9,7,7.0,0.0
+2024,Sailing,M1,0,0.0,0.0
+2024,Sailing,M2,0,0.0,0.0
+2024,Sailing,P,0,0.0,0.0
+2024,Sailing,S1,1,1.0,0.0
+2024,Sailing,S2,0,0.0,0.0
+2024,Sailing,S3,0,0.0,0.0
+2024,Sailing,S4,0,0.0,0.0
+2024,Sailing,S5,0,0.0,0.0
+2024,Sailing,S6,1,1.0,0.0
+2024,Sailing,S7,0,0.0,0.0
+2024,Sailing,S8,0,0.0,0.0
+2024,Sailing,S9,0,0.0,0.0
+2024,Shooting,M1,0,0.0,0.0
+2024,Shooting,M2,0,0.0,0.0
+2024,Shooting,P,3,3.0,0.0
+2024,Shooting,S1,1,0.847,0.153
+2024,Shooting,S2,0,0.0,0.0
+2024,Shooting,S3,0,0.0,0.0
+2024,Shooting,S4,0,0.0,0.0
+2024,Shooting,S5,7,5.931,1.069
+2024,Shooting,S6,0,0.0,0.0
+2024,Shooting,S7,0,0.0,0.0
+2024,Shooting,S8,0,0.0,0.0
+2024,Shooting,S9,0,0.0,0.0
+2024,Skating,M1,0,0.0,0.0
+2024,Skating,M2,0,0.0,0.0
+2024,Skating,P,0,0.0,0.0
+2024,Skating,S1,2,1.423,0.577
+2024,Skating,S2,0,0.0,0.0
+2024,Skating,S3,0,0.0,0.0
+2024,Skating,S4,3,2.135,0.865
+2024,Skating,S5,7,4.981,2.019
+2024,Skating,S6,2,2.0,0.0
+2024,Skating,S7,0,0.0,0.0
+2024,Skating,S8,0,0.0,0.0
+2024,Skating,S9,1,1.0,0.0
+2024,Skiing,M1,0,0.0,0.0
+2024,Skiing,M2,0,0.0,0.0
+2024,Skiing,P,0,0.0,0.0
+2024,Skiing,S1,12,3.699,8.301
+2024,Skiing,S2,0,0.0,0.0
+2024,Skiing,S3,0,0.0,0.0
+2024,Skiing,S4,1,0.308,0.692
+2024,Skiing,S5,6,1.85,4.15
+2024,Skiing,S6,4,4.0,0.0
+2024,Skiing,S7,0,0.0,0.0
+2024,Skiing,S8,0,0.0,0.0
+2024,Skiing,S9,0,0.0,0.0
+2024,Table Tennis,M1,0,0.0,0.0
+2024,Table Tennis,M2,0,0.0,0.0
+2024,Table Tennis,P,0,0.0,0.0
+2024,Table Tennis,S1,0,0.0,0.0
+2024,Table Tennis,S2,0,0.0,0.0
+2024,Table Tennis,S3,0,0.0,0.0
+2024,Table Tennis,S4,0,0.0,0.0
+2024,Table Tennis,S5,0,0.0,0.0
+2024,Table Tennis,S6,1,1.0,0.0
+2024,Table Tennis,S7,0,0.0,0.0
+2024,Table Tennis,S8,0,0.0,0.0
+2024,Table Tennis,S9,0,0.0,0.0
+2024,Taekwondo,M1,0,0.0,0.0
+2024,Taekwondo,M2,0,0.0,0.0
+2024,Taekwondo,P,0,0.0,0.0
+2024,Taekwondo,S1,1,0.9,0.1
+2024,Taekwondo,S2,0,0.0,0.0
+2024,Taekwondo,S3,0,0.0,0.0
+2024,Taekwondo,S4,1,0.9,0.1
+2024,Taekwondo,S5,8,7.2,0.8
+2024,Taekwondo,S6,2,2.0,0.0
+2024,Taekwondo,S7,1,1.0,0.0
+2024,Taekwondo,S8,0,0.0,0.0
+2024,Taekwondo,S9,1,1.0,0.0
+2024,Tennis,M1,0,0.0,0.0
+2024,Tennis,M2,0,0.0,0.0
+2024,Tennis,P,0,0.0,0.0
+2024,Tennis,S1,6,4.224,1.776
+2024,Tennis,S2,0,0.0,0.0
+2024,Tennis,S3,1,0.704,0.296
+2024,Tennis,S4,6,4.224,1.776
+2024,Tennis,S5,1,0.704,0.296
+2024,Tennis,S6,13,13.0,0.0
+2024,Tennis,S7,0,0.0,0.0
+2024,Tennis,S8,1,1.0,0.0
+2024,Tennis,S9,1,1.0,0.0
+2024,Triathlon,M1,0,0.0,0.0
+2024,Triathlon,M2,0,0.0,0.0
+2024,Triathlon,P,0,0.0,0.0
+2024,Triathlon,S1,2,1.278,0.722
+2024,Triathlon,S2,2,1.278,0.722
+2024,Triathlon,S3,0,0.0,0.0
+2024,Triathlon,S4,1,0.639,0.361
+2024,Triathlon,S5,1,0.639,0.361
+2024,Triathlon,S6,7,7.0,0.0
+2024,Triathlon,S7,0,0.0,0.0
+2024,Triathlon,S8,0,0.0,0.0
+2024,Triathlon,S9,0,0.0,0.0
+2024,Volleyball,M1,0,0.0,0.0
+2024,Volleyball,M2,0,0.0,0.0
+2024,Volleyball,P,0,0.0,0.0
+2024,Volleyball,S1,9,5.114,3.886
+2024,Volleyball,S2,1,0.568,0.432
+2024,Volleyball,S3,0,0.0,0.0
+2024,Volleyball,S4,2,1.137,0.863
+2024,Volleyball,S5,9,5.114,3.886
+2024,Volleyball,S6,10,10.0,0.0
+2024,Volleyball,S7,0,0.0,0.0
+2024,Volleyball,S8,2,2.0,0.0
+2024,Volleyball,S9,1,1.0,0.0
+2024,Weightlifting,M1,0,0.0,0.0
+2024,Weightlifting,M2,0,0.0,0.0
+2024,Weightlifting,P,0,0.0,0.0
+2024,Weightlifting,S1,146,95.221,50.779
+2024,Weightlifting,S2,5,3.261,1.739
+2024,Weightlifting,S3,1,0.652,0.348
+2024,Weightlifting,S4,7,4.565,2.435
+2024,Weightlifting,S5,16,10.435,5.565
+2024,Weightlifting,S6,27,27.0,0.0
+2024,Weightlifting,S7,1,1.0,0.0
+2024,Weightlifting,S8,7,7.0,0.0
+2024,Weightlifting,S9,1,1.0,0.0
+2024,Wrestling,M1,0,0.0,0.0
+2024,Wrestling,M2,0,0.0,0.0
+2024,Wrestling,P,0,0.0,0.0
+2024,Wrestling,S1,72,41.228,30.772
+2024,Wrestling,S2,0,0.0,0.0
+2024,Wrestling,S3,0,0.0,0.0
+2024,Wrestling,S4,12,6.871,5.129
+2024,Wrestling,S5,11,6.299,4.701
+2024,Wrestling,S6,16,16.0,0.0
+2024,Wrestling,S7,0,0.0,0.0
+2024,Wrestling,S8,5,5.0,0.0
+2024,Wrestling,S9,2,2.0,0.0

@@ -1,0 +1,43 @@
+report_year,table_no,page,data_year,group,metric,value
+2013,2,4,2009,Non-Olympic Sports,aafs,1417
+2014,2,4,2010,Non-Olympic Sports,aafs,1173
+2015,2,5,2011,Non-Olympic Sports,aafs,1123
+2015,2,5,2012,Non-Olympic Sports,aafs,1359
+2015,2,5,2013,Non-Olympic Sports,aafs,1819
+2015,2,5,2014,Non-Olympic Sports,aafs,1713
+2015,2,5,2015,Non-Olympic Sports,aafs,2175
+2013,2,4,2009,Olympic Sports,aafs,1674
+2014,2,4,2010,Olympic Sports,aafs,1617
+2015,2,5,2011,Olympic Sports,aafs,1762
+2015,2,5,2012,Olympic Sports,aafs,1831
+2015,2,5,2013,Olympic Sports,aafs,1710
+2015,2,5,2014,Olympic Sports,aafs,1440
+2015,2,5,2015,Olympic Sports,aafs,1634
+2013,2,4,2009,TOTAL,aafs,3091
+2014,2,4,2010,TOTAL,aafs,2790
+2015,2,5,2011,TOTAL,aafs,2885
+2015,2,5,2012,TOTAL,aafs,3190
+2015,2,5,2013,TOTAL,aafs,3529
+2015,2,5,2014,TOTAL,aafs,3153
+2015,2,5,2015,TOTAL,aafs,3809
+2013,2,4,2009,Non-Olympic Sports,samples,90899
+2014,2,4,2010,Non-Olympic Sports,samples,77700
+2015,2,5,2011,Non-Olympic Sports,samples,75373
+2015,2,5,2012,Non-Olympic Sports,samples,82690
+2015,2,5,2013,Non-Olympic Sports,samples,93376
+2015,2,5,2014,Non-Olympic Sports,samples,96565
+2015,2,5,2015,Non-Olympic Sports,samples,106788
+2013,2,4,2009,Olympic Sports,samples,187029
+2014,2,4,2010,Olympic Sports,samples,180567
+2015,2,5,2011,Olympic Sports,samples,167820
+2015,2,5,2012,Olympic Sports,samples,184955
+2015,2,5,2013,Olympic Sports,samples,176502
+2015,2,5,2014,Olympic Sports,samples,186739
+2015,2,5,2015,Olympic Sports,samples,196581
+2013,2,4,2009,TOTAL,samples,277928
+2014,2,4,2010,TOTAL,samples,258267
+2015,2,5,2011,TOTAL,samples,243193
+2015,2,5,2012,TOTAL,samples,267645
+2015,2,5,2013,TOTAL,samples,269878
+2015,2,5,2014,TOTAL,samples,283304
+2015,2,5,2015,TOTAL,samples,303369

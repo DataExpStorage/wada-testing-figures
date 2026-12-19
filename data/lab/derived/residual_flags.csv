@@ -1,0 +1,12 @@
+year,what,field,value
+2019,special,blood_dbs_ic,-1
+2019,special,urine_excluded_ooc,-1
+2019,special,blood_dbs_ooc,-1
+2022,special,blood_dbs_ic,-2
+2019,test,GnRH (urine),-1
+2019,test,HBOC (blood),-2
+2019,test,hGH isoforms (blood),-1
+2021,test,IGF-I and analogues (blood),-1
+2021,test,Insulins (blood),-1
+2023,test,ERA/ESA (EPO) – blood (blood),-5
+2023,test,ERA/ESA (EPO) – urine (urine),-14

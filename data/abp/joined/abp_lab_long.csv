@@ -1,0 +1,1249 @@
+dataset,year,table_no,page,row_type,lab,lab_city,lab_country,abp_only,competition,metric,value
+abp_lab,2013,2,148,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,ic,samples,0
+abp_lab,2013,2,148,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,ooc,samples,31
+abp_lab,2013,2,148,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,total,samples,31
+abp_lab,2013,2,148,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,183
+abp_lab,2013,2,148,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,1023
+abp_lab,2013,2,148,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,1206
+abp_lab,2013,2,148,lab,"Beijing, China",Beijing,China,,ic,samples,148
+abp_lab,2013,2,148,lab,"Beijing, China",Beijing,China,,ooc,samples,392
+abp_lab,2013,2,148,lab,"Beijing, China",Beijing,China,,total,samples,540
+abp_lab,2013,2,148,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,143
+abp_lab,2013,2,148,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,188
+abp_lab,2013,2,148,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,331
+abp_lab,2013,2,148,lab,"Bogota, Colombia",Bogota,Colombia,,ic,samples,0
+abp_lab,2013,2,148,lab,"Bogota, Colombia",Bogota,Colombia,,ooc,samples,14
+abp_lab,2013,2,148,lab,"Bogota, Colombia",Bogota,Colombia,,total,samples,14
+abp_lab,2013,2,148,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,69
+abp_lab,2013,2,148,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,2530
+abp_lab,2013,2,148,lab,"Cologne, Germany",Cologne,Germany,,total,samples,2599
+abp_lab,2013,2,148,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,ic,samples,3
+abp_lab,2013,2,148,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,ooc,samples,29
+abp_lab,2013,2,148,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,total,samples,32
+abp_lab,2013,2,148,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,13
+abp_lab,2013,2,148,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,2428
+abp_lab,2013,2,148,lab,"Dresden, Germany",Dresden,Germany,,total,samples,2441
+abp_lab,2013,2,148,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,86
+abp_lab,2013,2,148,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,312
+abp_lab,2013,2,148,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,398
+abp_lab,2013,2,148,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,24
+abp_lab,2013,2,148,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,348
+abp_lab,2013,2,148,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,372
+abp_lab,2013,2,148,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,ic,samples,0
+abp_lab,2013,2,148,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,ooc,samples,0
+abp_lab,2013,2,148,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,total,samples,0
+abp_lab,2013,2,148,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,1324
+abp_lab,2013,2,148,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,1406
+abp_lab,2013,2,148,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,2730
+abp_lab,2013,2,148,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,1
+abp_lab,2013,2,148,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,514
+abp_lab,2013,2,148,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,515
+abp_lab,2013,2,148,lab,"London, UK",London,UK,,ic,samples,4
+abp_lab,2013,2,148,lab,"London, UK",London,UK,,ooc,samples,441
+abp_lab,2013,2,148,lab,"London, UK",London,UK,,total,samples,445
+abp_lab,2013,2,148,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,0
+abp_lab,2013,2,148,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,112
+abp_lab,2013,2,148,lab,"Madrid, Spain",Madrid,Spain,,total,samples,112
+abp_lab,2013,2,148,lab,"Mexico City, Mexico",Mexico City,Mexico,,ic,samples,0
+abp_lab,2013,2,148,lab,"Mexico City, Mexico",Mexico City,Mexico,,ooc,samples,27
+abp_lab,2013,2,148,lab,"Mexico City, Mexico",Mexico City,Mexico,,total,samples,27
+abp_lab,2013,2,148,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,201
+abp_lab,2013,2,148,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,373
+abp_lab,2013,2,148,lab,"Montreal, Canada",Montreal,Canada,,total,samples,574
+abp_lab,2013,2,148,lab,"Moscow, Russia",Moscow,Russia,,ic,samples,587
+abp_lab,2013,2,148,lab,"Moscow, Russia",Moscow,Russia,,ooc,samples,3466
+abp_lab,2013,2,148,lab,"Moscow, Russia",Moscow,Russia,,total,samples,4053
+abp_lab,2013,2,148,lab,"New Delhi, India",New Delhi,India,,ic,samples,8
+abp_lab,2013,2,148,lab,"New Delhi, India",New Delhi,India,,ooc,samples,6
+abp_lab,2013,2,148,lab,"New Delhi, India",New Delhi,India,,total,samples,14
+abp_lab,2013,2,148,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,160
+abp_lab,2013,2,148,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,625
+abp_lab,2013,2,148,lab,"Oslo, Norway",Oslo,Norway,,total,samples,785
+abp_lab,2013,2,148,lab,"Paris, France",Paris,France,,ic,samples,239
+abp_lab,2013,2,148,lab,"Paris, France",Paris,France,,ooc,samples,1359
+abp_lab,2013,2,148,lab,"Paris, France",Paris,France,,total,samples,1598
+abp_lab,2013,2,148,lab,"Rome, Italy",Rome,Italy,,ic,samples,200
+abp_lab,2013,2,148,lab,"Rome, Italy",Rome,Italy,,ooc,samples,179
+abp_lab,2013,2,148,lab,"Rome, Italy",Rome,Italy,,total,samples,379
+abp_lab,2013,2,148,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,151
+abp_lab,2013,2,148,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,1351
+abp_lab,2013,2,148,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,1502
+abp_lab,2013,2,148,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,21
+abp_lab,2013,2,148,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,647
+abp_lab,2013,2,148,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,668
+abp_lab,2013,2,148,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,62
+abp_lab,2013,2,148,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,91
+abp_lab,2013,2,148,lab,"Seoul, Korea",Seoul,Korea,,total,samples,153
+abp_lab,2013,2,148,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,151
+abp_lab,2013,2,148,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,1554
+abp_lab,2013,2,148,lab,"Sydney, Australia",Sydney,Australia,,total,samples,1705
+abp_lab,2013,2,148,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,6
+abp_lab,2013,2,148,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,66
+abp_lab,2013,2,148,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,72
+abp_lab,2013,2,148,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,51
+abp_lab,2013,2,148,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,530
+abp_lab,2013,2,148,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,581
+abp_lab,2013,2,148,total,Totals,,,,ic,samples,3835
+abp_lab,2013,2,148,total,Totals,,,,ooc,samples,20042
+abp_lab,2013,2,148,total,Totals,,,,total,samples,23877
+abp_lab,2014,2,178,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,ic,samples,50
+abp_lab,2014,2,178,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,ooc,samples,109
+abp_lab,2014,2,178,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,total,samples,159
+abp_lab,2014,2,178,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,26
+abp_lab,2014,2,178,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,533
+abp_lab,2014,2,178,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,559
+abp_lab,2014,2,178,lab,"Beijing, China",Beijing,China,,ic,samples,1
+abp_lab,2014,2,178,lab,"Beijing, China",Beijing,China,,ooc,samples,95
+abp_lab,2014,2,178,lab,"Beijing, China",Beijing,China,,total,samples,96
+abp_lab,2014,2,178,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,101
+abp_lab,2014,2,178,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,164
+abp_lab,2014,2,178,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,265
+abp_lab,2014,2,178,lab,"Bogota, Colombia",Bogota,Colombia,,ic,samples,60
+abp_lab,2014,2,178,lab,"Bogota, Colombia",Bogota,Colombia,,ooc,samples,225
+abp_lab,2014,2,178,lab,"Bogota, Colombia",Bogota,Colombia,,total,samples,285
+abp_lab,2014,2,178,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,0
+abp_lab,2014,2,178,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,2
+abp_lab,2014,2,178,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,2
+abp_lab,2014,2,178,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,321
+abp_lab,2014,2,178,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,2782
+abp_lab,2014,2,178,lab,"Cologne, Germany",Cologne,Germany,,total,samples,3103
+abp_lab,2014,2,178,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,ic,samples,1
+abp_lab,2014,2,178,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,ooc,samples,183
+abp_lab,2014,2,178,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,total,samples,184
+abp_lab,2014,2,178,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,1
+abp_lab,2014,2,178,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,69
+abp_lab,2014,2,178,lab,"Doha, Qatar",Doha,Qatar,,total,samples,70
+abp_lab,2014,2,178,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,307
+abp_lab,2014,2,178,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,1654
+abp_lab,2014,2,178,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1961
+abp_lab,2014,2,178,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,236
+abp_lab,2014,2,178,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,464
+abp_lab,2014,2,178,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,700
+abp_lab,2014,2,178,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,10
+abp_lab,2014,2,178,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,287
+abp_lab,2014,2,178,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,297
+abp_lab,2014,2,178,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,ic,samples,0
+abp_lab,2014,2,178,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,ooc,samples,11
+abp_lab,2014,2,178,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,total,samples,11
+abp_lab,2014,2,178,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,1676
+abp_lab,2014,2,178,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,1979
+abp_lab,2014,2,178,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,3655
+abp_lab,2014,2,178,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,0
+abp_lab,2014,2,178,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,249
+abp_lab,2014,2,178,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,249
+abp_lab,2014,2,178,lab,"London, UK",London,UK,,ic,samples,11
+abp_lab,2014,2,178,lab,"London, UK",London,UK,,ooc,samples,716
+abp_lab,2014,2,178,lab,"London, UK",London,UK,,total,samples,727
+abp_lab,2014,2,178,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,452
+abp_lab,2014,2,178,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,346
+abp_lab,2014,2,178,lab,"Madrid, Spain",Madrid,Spain,,total,samples,798
+abp_lab,2014,2,178,lab,"Mexico City, Mexico",Mexico City,Mexico,,ic,samples,22
+abp_lab,2014,2,178,lab,"Mexico City, Mexico",Mexico City,Mexico,,ooc,samples,4
+abp_lab,2014,2,178,lab,"Mexico City, Mexico",Mexico City,Mexico,,total,samples,26
+abp_lab,2014,2,178,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,240
+abp_lab,2014,2,178,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,472
+abp_lab,2014,2,178,lab,"Montreal, Canada",Montreal,Canada,,total,samples,712
+abp_lab,2014,2,178,lab,"Moscow, Russia",Moscow,Russia,,ic,samples,456
+abp_lab,2014,2,178,lab,"Moscow, Russia",Moscow,Russia,,ooc,samples,1139
+abp_lab,2014,2,178,lab,"Moscow, Russia",Moscow,Russia,,total,samples,1595
+abp_lab,2014,2,178,lab,"Sochi, Russia",Sochi,Russia,,ic,samples,52
+abp_lab,2014,2,178,lab,"Sochi, Russia",Sochi,Russia,,ooc,samples,59
+abp_lab,2014,2,178,lab,"Sochi, Russia",Sochi,Russia,,total,samples,111
+abp_lab,2014,2,178,lab,"New Delhi, India",New Delhi,India,,ic,samples,0
+abp_lab,2014,2,178,lab,"New Delhi, India",New Delhi,India,,ooc,samples,74
+abp_lab,2014,2,178,lab,"New Delhi, India",New Delhi,India,,total,samples,74
+abp_lab,2014,2,178,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,112
+abp_lab,2014,2,178,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,649
+abp_lab,2014,2,178,lab,"Oslo, Norway",Oslo,Norway,,total,samples,761
+abp_lab,2014,2,178,lab,"Paris, France",Paris,France,,ic,samples,268
+abp_lab,2014,2,178,lab,"Paris, France",Paris,France,,ooc,samples,1364
+abp_lab,2014,2,178,lab,"Paris, France",Paris,France,,total,samples,1632
+abp_lab,2014,2,178,lab,"Rome, Italy",Rome,Italy,,ic,samples,49
+abp_lab,2014,2,178,lab,"Rome, Italy",Rome,Italy,,ooc,samples,290
+abp_lab,2014,2,178,lab,"Rome, Italy",Rome,Italy,,total,samples,339
+abp_lab,2014,2,178,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,126
+abp_lab,2014,2,178,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,1669
+abp_lab,2014,2,178,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,1795
+abp_lab,2014,2,178,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,34
+abp_lab,2014,2,178,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,748
+abp_lab,2014,2,178,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,782
+abp_lab,2014,2,178,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,2
+abp_lab,2014,2,178,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,45
+abp_lab,2014,2,178,lab,"Seoul, Korea",Seoul,Korea,,total,samples,47
+abp_lab,2014,2,178,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,0
+abp_lab,2014,2,178,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,163
+abp_lab,2014,2,178,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,163
+abp_lab,2014,2,178,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,36
+abp_lab,2014,2,178,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,1022
+abp_lab,2014,2,178,lab,"Sydney, Australia",Sydney,Australia,,total,samples,1058
+abp_lab,2014,2,178,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,37
+abp_lab,2014,2,178,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,188
+abp_lab,2014,2,178,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,225
+abp_lab,2014,2,178,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,50
+abp_lab,2014,2,178,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,358
+abp_lab,2014,2,178,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,408
+abp_lab,2014,2,178,total,Totals,,,,ic,samples,4737
+abp_lab,2014,2,178,total,Totals,,,,ooc,samples,18112
+abp_lab,2014,2,178,total,Totals,,,,total,samples,22849
+abp_lab,2015,2,246,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,ic,samples,63
+abp_lab,2015,2,246,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,ooc,samples,109
+abp_lab,2015,2,246,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,total,samples,172
+abp_lab,2015,2,246,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,0
+abp_lab,2015,2,246,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,0
+abp_lab,2015,2,246,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,0
+abp_lab,2015,2,246,lab,"Athens, Greece",Athens,Greece,,ic,samples,0
+abp_lab,2015,2,246,lab,"Athens, Greece",Athens,Greece,,ooc,samples,0
+abp_lab,2015,2,246,lab,"Athens, Greece",Athens,Greece,,total,samples,0
+abp_lab,2015,2,246,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2015,2,246,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,0
+abp_lab,2015,2,246,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,0
+abp_lab,2015,2,246,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,274
+abp_lab,2015,2,246,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,592
+abp_lab,2015,2,246,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,866
+abp_lab,2015,2,246,lab,"Beijing, China",Beijing,China,,ic,samples,0
+abp_lab,2015,2,246,lab,"Beijing, China",Beijing,China,,ooc,samples,1240
+abp_lab,2015,2,246,lab,"Beijing, China",Beijing,China,,total,samples,1240
+abp_lab,2015,2,246,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,109
+abp_lab,2015,2,246,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,318
+abp_lab,2015,2,246,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,427
+abp_lab,2015,2,246,lab,"Bogota, Colombia",Bogota,Colombia,,ic,samples,25
+abp_lab,2015,2,246,lab,"Bogota, Colombia",Bogota,Colombia,,ooc,samples,123
+abp_lab,2015,2,246,lab,"Bogota, Colombia",Bogota,Colombia,,total,samples,148
+abp_lab,2015,2,246,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,26
+abp_lab,2015,2,246,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,20
+abp_lab,2015,2,246,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,46
+abp_lab,2015,2,246,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,262
+abp_lab,2015,2,246,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,3371
+abp_lab,2015,2,246,lab,"Cologne, Germany",Cologne,Germany,,total,samples,3633
+abp_lab,2015,2,246,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,ic,samples,14
+abp_lab,2015,2,246,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,ooc,samples,211
+abp_lab,2015,2,246,lab,"Copenhagen, Denmark",Copenhagen,Denmark,yes,total,samples,225
+abp_lab,2015,2,246,lab,"New Delhi, India",New Delhi,India,,ic,samples,59
+abp_lab,2015,2,246,lab,"New Delhi, India",New Delhi,India,,ooc,samples,191
+abp_lab,2015,2,246,lab,"New Delhi, India",New Delhi,India,,total,samples,250
+abp_lab,2015,2,246,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,30
+abp_lab,2015,2,246,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,102
+abp_lab,2015,2,246,lab,"Doha, Qatar",Doha,Qatar,,total,samples,132
+abp_lab,2015,2,246,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,85
+abp_lab,2015,2,246,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,1239
+abp_lab,2015,2,246,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1324
+abp_lab,2015,2,246,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,67
+abp_lab,2015,2,246,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1128
+abp_lab,2015,2,246,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1195
+abp_lab,2015,2,246,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2015,2,246,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,0
+abp_lab,2015,2,246,lab,"Havana, Cuba",Havana,Cuba,,total,samples,0
+abp_lab,2015,2,246,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,15
+abp_lab,2015,2,246,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,419
+abp_lab,2015,2,246,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,434
+abp_lab,2015,2,246,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,ic,samples,0
+abp_lab,2015,2,246,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,ooc,samples,11
+abp_lab,2015,2,246,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,total,samples,11
+abp_lab,2015,2,246,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,1107
+abp_lab,2015,2,246,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,1667
+abp_lab,2015,2,246,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,2774
+abp_lab,2015,2,246,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,11
+abp_lab,2015,2,246,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,618
+abp_lab,2015,2,246,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,629
+abp_lab,2015,2,246,lab,"London, UK",London,UK,,ic,samples,18
+abp_lab,2015,2,246,lab,"London, UK",London,UK,,ooc,samples,714
+abp_lab,2015,2,246,lab,"London, UK",London,UK,,total,samples,732
+abp_lab,2015,2,246,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2015,2,246,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2015,2,246,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2015,2,246,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,159
+abp_lab,2015,2,246,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,510
+abp_lab,2015,2,246,lab,"Madrid, Spain",Madrid,Spain,,total,samples,669
+abp_lab,2015,2,246,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,231
+abp_lab,2015,2,246,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,503
+abp_lab,2015,2,246,lab,"Montreal, Canada",Montreal,Canada,,total,samples,734
+abp_lab,2015,2,246,lab,"Moscow, Russia",Moscow,Russia,,ic,samples,222
+abp_lab,2015,2,246,lab,"Moscow, Russia",Moscow,Russia,,ooc,samples,1389
+abp_lab,2015,2,246,lab,"Moscow, Russia",Moscow,Russia,,total,samples,1611
+abp_lab,2015,2,246,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,19
+abp_lab,2015,2,246,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,603
+abp_lab,2015,2,246,lab,"Oslo, Norway",Oslo,Norway,,total,samples,622
+abp_lab,2015,2,246,lab,"Paris, France",Paris,France,,ic,samples,729
+abp_lab,2015,2,246,lab,"Paris, France",Paris,France,,ooc,samples,948
+abp_lab,2015,2,246,lab,"Paris, France",Paris,France,,total,samples,1677
+abp_lab,2015,2,246,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,2
+abp_lab,2015,2,246,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,99
+abp_lab,2015,2,246,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,101
+abp_lab,2015,2,246,lab,"Rome, Italy",Rome,Italy,,ic,samples,177
+abp_lab,2015,2,246,lab,"Rome, Italy",Rome,Italy,,ooc,samples,239
+abp_lab,2015,2,246,lab,"Rome, Italy",Rome,Italy,,total,samples,416
+abp_lab,2015,2,246,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,26
+abp_lab,2015,2,246,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,751
+abp_lab,2015,2,246,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,777
+abp_lab,2015,2,246,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,0
+abp_lab,2015,2,246,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,50
+abp_lab,2015,2,246,lab,"Seoul, Korea",Seoul,Korea,,total,samples,50
+abp_lab,2015,2,246,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,39
+abp_lab,2015,2,246,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,437
+abp_lab,2015,2,246,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,476
+abp_lab,2015,2,246,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,191
+abp_lab,2015,2,246,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,1106
+abp_lab,2015,2,246,lab,"Sydney, Australia",Sydney,Australia,,total,samples,1297
+abp_lab,2015,2,246,lab,"Mexico City, Mexico",Mexico City,Mexico,,ic,samples,0
+abp_lab,2015,2,246,lab,"Mexico City, Mexico",Mexico City,Mexico,,ooc,samples,0
+abp_lab,2015,2,246,lab,"Mexico City, Mexico",Mexico City,Mexico,,total,samples,0
+abp_lab,2015,2,246,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,8
+abp_lab,2015,2,246,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,151
+abp_lab,2015,2,246,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,159
+abp_lab,2015,2,246,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,251
+abp_lab,2015,2,246,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,1718
+abp_lab,2015,2,246,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,1969
+abp_lab,2015,2,246,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,36
+abp_lab,2015,2,246,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,122
+abp_lab,2015,2,246,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,158
+abp_lab,2015,2,246,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ic,samples,0
+abp_lab,2015,2,246,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ooc,samples,58
+abp_lab,2015,2,246,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,total,samples,58
+abp_lab,2015,2,246,total,Totals,,,,ic,samples,4255
+abp_lab,2015,2,246,total,Totals,,,,ooc,samples,20757
+abp_lab,2015,2,246,total,Totals,,,,total,samples,25012
+abp_lab,2016,2,293,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,ic,samples,39
+abp_lab,2016,2,293,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,ooc,samples,15
+abp_lab,2016,2,293,lab,"Almaty, Kazakhstan",Almaty,Kazakhstan,,total,samples,54
+abp_lab,2016,2,293,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ic,samples,0
+abp_lab,2016,2,293,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ooc,samples,88
+abp_lab,2016,2,293,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,total,samples,88
+abp_lab,2016,2,293,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,0
+abp_lab,2016,2,293,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,0
+abp_lab,2016,2,293,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,0
+abp_lab,2016,2,293,lab,"Athens, Greece",Athens,Greece,,ic,samples,0
+abp_lab,2016,2,293,lab,"Athens, Greece",Athens,Greece,,ooc,samples,0
+abp_lab,2016,2,293,lab,"Athens, Greece",Athens,Greece,,total,samples,0
+abp_lab,2016,2,293,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2016,2,293,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,0
+abp_lab,2016,2,293,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,0
+abp_lab,2016,2,293,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,153
+abp_lab,2016,2,293,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,1329
+abp_lab,2016,2,293,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,1482
+abp_lab,2016,2,293,lab,"Beijing, China",Beijing,China,,ic,samples,0
+abp_lab,2016,2,293,lab,"Beijing, China",Beijing,China,,ooc,samples,551
+abp_lab,2016,2,293,lab,"Beijing, China",Beijing,China,,total,samples,551
+abp_lab,2016,2,293,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,66
+abp_lab,2016,2,293,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,320
+abp_lab,2016,2,293,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,386
+abp_lab,2016,2,293,lab,"Bogota, Colombia",Bogota,Colombia,,ic,samples,44
+abp_lab,2016,2,293,lab,"Bogota, Colombia",Bogota,Colombia,,ooc,samples,144
+abp_lab,2016,2,293,lab,"Bogota, Colombia",Bogota,Colombia,,total,samples,188
+abp_lab,2016,2,293,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,72
+abp_lab,2016,2,293,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,21
+abp_lab,2016,2,293,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,93
+abp_lab,2016,2,293,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,581
+abp_lab,2016,2,293,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,4697
+abp_lab,2016,2,293,lab,"Cologne, Germany",Cologne,Germany,,total,samples,5278
+abp_lab,2016,2,293,lab,"New Delhi, India",New Delhi,India,,ic,samples,0
+abp_lab,2016,2,293,lab,"New Delhi, India",New Delhi,India,,ooc,samples,34
+abp_lab,2016,2,293,lab,"New Delhi, India",New Delhi,India,,total,samples,34
+abp_lab,2016,2,293,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,127
+abp_lab,2016,2,293,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,210
+abp_lab,2016,2,293,lab,"Doha, Qatar",Doha,Qatar,,total,samples,337
+abp_lab,2016,2,293,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,127
+abp_lab,2016,2,293,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,978
+abp_lab,2016,2,293,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1105
+abp_lab,2016,2,293,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,227
+abp_lab,2016,2,293,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1234
+abp_lab,2016,2,293,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1461
+abp_lab,2016,2,293,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2016,2,293,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,0
+abp_lab,2016,2,293,lab,"Havana, Cuba",Havana,Cuba,,total,samples,0
+abp_lab,2016,2,293,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,12
+abp_lab,2016,2,293,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,410
+abp_lab,2016,2,293,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,422
+abp_lab,2016,2,293,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,ic,samples,0
+abp_lab,2016,2,293,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,ooc,samples,9
+abp_lab,2016,2,293,lab,"JCAC, Japan",JCAC (mobile unit),Japan,yes,total,samples,9
+abp_lab,2016,2,293,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,963
+abp_lab,2016,2,293,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,1740
+abp_lab,2016,2,293,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,2703
+abp_lab,2016,2,293,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,0
+abp_lab,2016,2,293,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,168
+abp_lab,2016,2,293,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,168
+abp_lab,2016,2,293,lab,"London, UK",London,UK,,ic,samples,20
+abp_lab,2016,2,293,lab,"London, UK",London,UK,,ooc,samples,777
+abp_lab,2016,2,293,lab,"London, UK",London,UK,,total,samples,797
+abp_lab,2016,2,293,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2016,2,293,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2016,2,293,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2016,2,293,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,50
+abp_lab,2016,2,293,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,287
+abp_lab,2016,2,293,lab,"Madrid, Spain",Madrid,Spain,,total,samples,337
+abp_lab,2016,2,293,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,192
+abp_lab,2016,2,293,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,683
+abp_lab,2016,2,293,lab,"Montreal, Canada",Montreal,Canada,,total,samples,875
+abp_lab,2016,2,293,lab,"Moscow, Russia",Moscow,Russia,,ic,samples,9
+abp_lab,2016,2,293,lab,"Moscow, Russia",Moscow,Russia,,ooc,samples,702
+abp_lab,2016,2,293,lab,"Moscow, Russia",Moscow,Russia,,total,samples,711
+abp_lab,2016,2,293,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,33
+abp_lab,2016,2,293,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,1133
+abp_lab,2016,2,293,lab,"Oslo, Norway",Oslo,Norway,,total,samples,1166
+abp_lab,2016,2,293,lab,"Paris, France",Paris,France,,ic,samples,802
+abp_lab,2016,2,293,lab,"Paris, France",Paris,France,,ooc,samples,1304
+abp_lab,2016,2,293,lab,"Paris, France",Paris,France,,total,samples,2106
+abp_lab,2016,2,293,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,56
+abp_lab,2016,2,293,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,660
+abp_lab,2016,2,293,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,716
+abp_lab,2016,2,293,lab,"Rome, Italy",Rome,Italy,,ic,samples,122
+abp_lab,2016,2,293,lab,"Rome, Italy",Rome,Italy,,ooc,samples,405
+abp_lab,2016,2,293,lab,"Rome, Italy",Rome,Italy,,total,samples,527
+abp_lab,2016,2,293,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,44
+abp_lab,2016,2,293,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,1223
+abp_lab,2016,2,293,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,1267
+abp_lab,2016,2,293,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,97
+abp_lab,2016,2,293,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,100
+abp_lab,2016,2,293,lab,"Seoul, Korea",Seoul,Korea,,total,samples,197
+abp_lab,2016,2,293,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,9
+abp_lab,2016,2,293,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,545
+abp_lab,2016,2,293,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,554
+abp_lab,2016,2,293,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,29
+abp_lab,2016,2,293,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,1371
+abp_lab,2016,2,293,lab,"Sydney, Australia",Sydney,Australia,,total,samples,1400
+abp_lab,2016,2,293,lab,"Mexico City, Mexico",Mexico City,Mexico,,ic,samples,0
+abp_lab,2016,2,293,lab,"Mexico City, Mexico",Mexico City,Mexico,,ooc,samples,11
+abp_lab,2016,2,293,lab,"Mexico City, Mexico",Mexico City,Mexico,,total,samples,11
+abp_lab,2016,2,293,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,6
+abp_lab,2016,2,293,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,217
+abp_lab,2016,2,293,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,223
+abp_lab,2016,2,293,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,81
+abp_lab,2016,2,293,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,2492
+abp_lab,2016,2,293,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,2573
+abp_lab,2016,2,293,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,38
+abp_lab,2016,2,293,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,316
+abp_lab,2016,2,293,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,354
+abp_lab,2016,2,293,total,Totals,,,,ic,samples,3999
+abp_lab,2016,2,293,total,Totals,,,,ooc,samples,24174
+abp_lab,2016,2,293,total,Totals,,,,total,samples,28173
+abp_lab,2017,2,304,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,126
+abp_lab,2017,2,304,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,141
+abp_lab,2017,2,304,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,267
+abp_lab,2017,2,304,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ic,samples,0
+abp_lab,2017,2,304,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ooc,samples,135
+abp_lab,2017,2,304,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,total,samples,135
+abp_lab,2017,2,304,lab,"Athens, Greece",Athens,Greece,,ic,samples,0
+abp_lab,2017,2,304,lab,"Athens, Greece",Athens,Greece,,ooc,samples,0
+abp_lab,2017,2,304,lab,"Athens, Greece",Athens,Greece,,total,samples,0
+abp_lab,2017,2,304,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2017,2,304,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,0
+abp_lab,2017,2,304,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,0
+abp_lab,2017,2,304,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,157
+abp_lab,2017,2,304,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,1512
+abp_lab,2017,2,304,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,1669
+abp_lab,2017,2,304,lab,"Beijing, China",Beijing,China,,ic,samples,104
+abp_lab,2017,2,304,lab,"Beijing, China",Beijing,China,,ooc,samples,777
+abp_lab,2017,2,304,lab,"Beijing, China",Beijing,China,,total,samples,881
+abp_lab,2017,2,304,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,42
+abp_lab,2017,2,304,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,362
+abp_lab,2017,2,304,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,404
+abp_lab,2017,2,304,lab,"Bogota, Colombia",Bogota,Colombia,,ic,samples,0
+abp_lab,2017,2,304,lab,"Bogota, Colombia",Bogota,Colombia,,ooc,samples,88
+abp_lab,2017,2,304,lab,"Bogota, Colombia",Bogota,Colombia,,total,samples,88
+abp_lab,2017,2,304,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,0
+abp_lab,2017,2,304,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,12
+abp_lab,2017,2,304,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,12
+abp_lab,2017,2,304,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,98
+abp_lab,2017,2,304,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,4313
+abp_lab,2017,2,304,lab,"Cologne, Germany",Cologne,Germany,,total,samples,4411
+abp_lab,2017,2,304,lab,"New Delhi, India",New Delhi,India,,ic,samples,8
+abp_lab,2017,2,304,lab,"New Delhi, India",New Delhi,India,,ooc,samples,37
+abp_lab,2017,2,304,lab,"New Delhi, India",New Delhi,India,,total,samples,45
+abp_lab,2017,2,304,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,29
+abp_lab,2017,2,304,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,25
+abp_lab,2017,2,304,lab,"Doha, Qatar",Doha,Qatar,,total,samples,54
+abp_lab,2017,2,304,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,38
+abp_lab,2017,2,304,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,1958
+abp_lab,2017,2,304,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1996
+abp_lab,2017,2,304,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,378
+abp_lab,2017,2,304,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1281
+abp_lab,2017,2,304,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1659
+abp_lab,2017,2,304,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2017,2,304,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,0
+abp_lab,2017,2,304,lab,"Havana, Cuba",Havana,Cuba,,total,samples,0
+abp_lab,2017,2,304,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,22
+abp_lab,2017,2,304,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,518
+abp_lab,2017,2,304,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,540
+abp_lab,2017,2,304,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,957
+abp_lab,2017,2,304,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,2086
+abp_lab,2017,2,304,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,3043
+abp_lab,2017,2,304,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,0
+abp_lab,2017,2,304,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,0
+abp_lab,2017,2,304,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,0
+abp_lab,2017,2,304,lab,"London, UK",London,UK,,ic,samples,13
+abp_lab,2017,2,304,lab,"London, UK",London,UK,,ooc,samples,799
+abp_lab,2017,2,304,lab,"London, UK",London,UK,,total,samples,812
+abp_lab,2017,2,304,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2017,2,304,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2017,2,304,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2017,2,304,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,173
+abp_lab,2017,2,304,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,458
+abp_lab,2017,2,304,lab,"Madrid, Spain",Madrid,Spain,,total,samples,631
+abp_lab,2017,2,304,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,71
+abp_lab,2017,2,304,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,541
+abp_lab,2017,2,304,lab,"Montreal, Canada",Montreal,Canada,,total,samples,612
+abp_lab,2017,2,304,lab,"Moscow, Russia",Moscow,Russia,,ic,samples,54
+abp_lab,2017,2,304,lab,"Moscow, Russia",Moscow,Russia,,ooc,samples,1011
+abp_lab,2017,2,304,lab,"Moscow, Russia",Moscow,Russia,,total,samples,1065
+abp_lab,2017,2,304,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,147
+abp_lab,2017,2,304,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,1295
+abp_lab,2017,2,304,lab,"Oslo, Norway",Oslo,Norway,,total,samples,1442
+abp_lab,2017,2,304,lab,"Paris, France",Paris,France,,ic,samples,338
+abp_lab,2017,2,304,lab,"Paris, France",Paris,France,,ooc,samples,698
+abp_lab,2017,2,304,lab,"Paris, France",Paris,France,,total,samples,1036
+abp_lab,2017,2,304,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,3
+abp_lab,2017,2,304,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,248
+abp_lab,2017,2,304,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,251
+abp_lab,2017,2,304,lab,"Rome, Italy",Rome,Italy,,ic,samples,251
+abp_lab,2017,2,304,lab,"Rome, Italy",Rome,Italy,,ooc,samples,458
+abp_lab,2017,2,304,lab,"Rome, Italy",Rome,Italy,,total,samples,709
+abp_lab,2017,2,304,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,373
+abp_lab,2017,2,304,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,1317
+abp_lab,2017,2,304,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,1690
+abp_lab,2017,2,304,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,67
+abp_lab,2017,2,304,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,132
+abp_lab,2017,2,304,lab,"Seoul, Korea",Seoul,Korea,,total,samples,199
+abp_lab,2017,2,304,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,4
+abp_lab,2017,2,304,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,1119
+abp_lab,2017,2,304,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,1123
+abp_lab,2017,2,304,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,62
+abp_lab,2017,2,304,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,1051
+abp_lab,2017,2,304,lab,"Sydney, Australia",Sydney,Australia,,total,samples,1113
+abp_lab,2017,2,304,lab,"Mexico City, Mexico",Mexico City,Mexico,,ic,samples,0
+abp_lab,2017,2,304,lab,"Mexico City, Mexico",Mexico City,Mexico,,ooc,samples,3
+abp_lab,2017,2,304,lab,"Mexico City, Mexico",Mexico City,Mexico,,total,samples,3
+abp_lab,2017,2,304,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,0
+abp_lab,2017,2,304,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,264
+abp_lab,2017,2,304,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,264
+abp_lab,2017,2,304,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,74
+abp_lab,2017,2,304,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,2551
+abp_lab,2017,2,304,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,2625
+abp_lab,2017,2,304,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,39
+abp_lab,2017,2,304,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,312
+abp_lab,2017,2,304,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,351
+abp_lab,2017,2,304,total,Totals,,,,ic,samples,3628
+abp_lab,2017,2,304,total,Totals,,,,ooc,samples,25502
+abp_lab,2017,2,304,total,Totals,,,,total,samples,29130
+abp_lab,2018,2,312,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,206
+abp_lab,2018,2,312,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,372
+abp_lab,2018,2,312,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,578
+abp_lab,2018,2,312,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ic,samples,0
+abp_lab,2018,2,312,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ooc,samples,119
+abp_lab,2018,2,312,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,total,samples,119
+abp_lab,2018,2,312,lab,"Athens, Greece",Athens,Greece,,ic,samples,0
+abp_lab,2018,2,312,lab,"Athens, Greece",Athens,Greece,,ooc,samples,0
+abp_lab,2018,2,312,lab,"Athens, Greece",Athens,Greece,,total,samples,0
+abp_lab,2018,2,312,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2018,2,312,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,0
+abp_lab,2018,2,312,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,0
+abp_lab,2018,2,312,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,211
+abp_lab,2018,2,312,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,1318
+abp_lab,2018,2,312,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,1529
+abp_lab,2018,2,312,lab,"Beijing, China",Beijing,China,,ic,samples,2
+abp_lab,2018,2,312,lab,"Beijing, China",Beijing,China,,ooc,samples,930
+abp_lab,2018,2,312,lab,"Beijing, China",Beijing,China,,total,samples,932
+abp_lab,2018,2,312,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,12
+abp_lab,2018,2,312,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,555
+abp_lab,2018,2,312,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,567
+abp_lab,2018,2,312,lab,"Bogota, Colombia",Bogota,Colombia,,ic,samples,0
+abp_lab,2018,2,312,lab,"Bogota, Colombia",Bogota,Colombia,,ooc,samples,118
+abp_lab,2018,2,312,lab,"Bogota, Colombia",Bogota,Colombia,,total,samples,118
+abp_lab,2018,2,312,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,0
+abp_lab,2018,2,312,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,0
+abp_lab,2018,2,312,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,0
+abp_lab,2018,2,312,lab,"Cairo, Egypt",Cairo,Egypt,yes,ic,samples,0
+abp_lab,2018,2,312,lab,"Cairo, Egypt",Cairo,Egypt,yes,ooc,samples,25
+abp_lab,2018,2,312,lab,"Cairo, Egypt",Cairo,Egypt,yes,total,samples,25
+abp_lab,2018,2,312,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,441
+abp_lab,2018,2,312,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,3355
+abp_lab,2018,2,312,lab,"Cologne, Germany",Cologne,Germany,,total,samples,3796
+abp_lab,2018,2,312,lab,"New Delhi, India",New Delhi,India,,ic,samples,1
+abp_lab,2018,2,312,lab,"New Delhi, India",New Delhi,India,,ooc,samples,33
+abp_lab,2018,2,312,lab,"New Delhi, India",New Delhi,India,,total,samples,34
+abp_lab,2018,2,312,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,11
+abp_lab,2018,2,312,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,87
+abp_lab,2018,2,312,lab,"Doha, Qatar",Doha,Qatar,,total,samples,98
+abp_lab,2018,2,312,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,212
+abp_lab,2018,2,312,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,1569
+abp_lab,2018,2,312,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1781
+abp_lab,2018,2,312,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,312
+abp_lab,2018,2,312,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1096
+abp_lab,2018,2,312,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1408
+abp_lab,2018,2,312,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2018,2,312,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,0
+abp_lab,2018,2,312,lab,"Havana, Cuba",Havana,Cuba,,total,samples,0
+abp_lab,2018,2,312,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,19
+abp_lab,2018,2,312,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,499
+abp_lab,2018,2,312,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,518
+abp_lab,2018,2,312,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,1024
+abp_lab,2018,2,312,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,3367
+abp_lab,2018,2,312,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,4391
+abp_lab,2018,2,312,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,0
+abp_lab,2018,2,312,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,0
+abp_lab,2018,2,312,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,0
+abp_lab,2018,2,312,lab,"London, UK",London,UK,,ic,samples,22
+abp_lab,2018,2,312,lab,"London, UK",London,UK,,ooc,samples,871
+abp_lab,2018,2,312,lab,"London, UK",London,UK,,total,samples,893
+abp_lab,2018,2,312,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2018,2,312,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2018,2,312,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2018,2,312,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,476
+abp_lab,2018,2,312,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,822
+abp_lab,2018,2,312,lab,"Madrid, Spain",Madrid,Spain,,total,samples,1298
+abp_lab,2018,2,312,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,22
+abp_lab,2018,2,312,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,730
+abp_lab,2018,2,312,lab,"Montreal, Canada",Montreal,Canada,,total,samples,752
+abp_lab,2018,2,312,lab,"Moscow, Russia",Moscow,Russia,,ic,samples,312
+abp_lab,2018,2,312,lab,"Moscow, Russia",Moscow,Russia,,ooc,samples,1451
+abp_lab,2018,2,312,lab,"Moscow, Russia",Moscow,Russia,,total,samples,1763
+abp_lab,2018,2,312,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ic,samples,10
+abp_lab,2018,2,312,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ooc,samples,335
+abp_lab,2018,2,312,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,total,samples,345
+abp_lab,2018,2,312,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,17
+abp_lab,2018,2,312,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,1113
+abp_lab,2018,2,312,lab,"Oslo, Norway",Oslo,Norway,,total,samples,1130
+abp_lab,2018,2,312,lab,"Paris, France",Paris,France,,ic,samples,263
+abp_lab,2018,2,312,lab,"Paris, France",Paris,France,,ooc,samples,870
+abp_lab,2018,2,312,lab,"Paris, France",Paris,France,,total,samples,1133
+abp_lab,2018,2,312,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,29
+abp_lab,2018,2,312,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,182
+abp_lab,2018,2,312,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,211
+abp_lab,2018,2,312,lab,"Rome, Italy",Rome,Italy,,ic,samples,163
+abp_lab,2018,2,312,lab,"Rome, Italy",Rome,Italy,,ooc,samples,386
+abp_lab,2018,2,312,lab,"Rome, Italy",Rome,Italy,,total,samples,549
+abp_lab,2018,2,312,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,218
+abp_lab,2018,2,312,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,1404
+abp_lab,2018,2,312,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,1622
+abp_lab,2018,2,312,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,27
+abp_lab,2018,2,312,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,521
+abp_lab,2018,2,312,lab,"Seoul, Korea",Seoul,Korea,,total,samples,548
+abp_lab,2018,2,312,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,4
+abp_lab,2018,2,312,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,1079
+abp_lab,2018,2,312,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,1083
+abp_lab,2018,2,312,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,3
+abp_lab,2018,2,312,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,781
+abp_lab,2018,2,312,lab,"Sydney, Australia",Sydney,Australia,,total,samples,784
+abp_lab,2018,2,312,lab,"Mexico City, Mexico",Mexico City,Mexico,,ic,samples,7
+abp_lab,2018,2,312,lab,"Mexico City, Mexico",Mexico City,Mexico,,ooc,samples,29
+abp_lab,2018,2,312,lab,"Mexico City, Mexico",Mexico City,Mexico,,total,samples,36
+abp_lab,2018,2,312,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,0
+abp_lab,2018,2,312,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,279
+abp_lab,2018,2,312,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,279
+abp_lab,2018,2,312,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,160
+abp_lab,2018,2,312,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,2356
+abp_lab,2018,2,312,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,2516
+abp_lab,2018,2,312,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,10
+abp_lab,2018,2,312,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,419
+abp_lab,2018,2,312,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,429
+abp_lab,2018,2,312,total,Totals,,,,ic,samples,4194
+abp_lab,2018,2,312,total,Totals,,,,ooc,samples,27071
+abp_lab,2018,2,312,total,Totals,,,,total,samples,31265
+abp_lab,2019,2,319,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,90
+abp_lab,2019,2,319,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,258
+abp_lab,2019,2,319,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,348
+abp_lab,2019,2,319,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ic,samples,1
+abp_lab,2019,2,319,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,ooc,samples,78
+abp_lab,2019,2,319,lab,"Auckland, New Zealand",Auckland,New Zealand,yes,total,samples,79
+abp_lab,2019,2,319,lab,"Athens, Greece",Athens,Greece,,ic,samples,0
+abp_lab,2019,2,319,lab,"Athens, Greece",Athens,Greece,,ooc,samples,0
+abp_lab,2019,2,319,lab,"Athens, Greece",Athens,Greece,,total,samples,0
+abp_lab,2019,2,319,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2019,2,319,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,0
+abp_lab,2019,2,319,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,0
+abp_lab,2019,2,319,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,60
+abp_lab,2019,2,319,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,766
+abp_lab,2019,2,319,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,826
+abp_lab,2019,2,319,lab,"Beijing, China",Beijing,China,,ic,samples,36
+abp_lab,2019,2,319,lab,"Beijing, China",Beijing,China,,ooc,samples,1414
+abp_lab,2019,2,319,lab,"Beijing, China",Beijing,China,,total,samples,1450
+abp_lab,2019,2,319,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,8
+abp_lab,2019,2,319,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,297
+abp_lab,2019,2,319,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,305
+abp_lab,2019,2,319,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,54
+abp_lab,2019,2,319,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,64
+abp_lab,2019,2,319,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,118
+abp_lab,2019,2,319,lab,"Cairo, Egypt",Cairo,Egypt,yes,ic,samples,0
+abp_lab,2019,2,319,lab,"Cairo, Egypt",Cairo,Egypt,yes,ooc,samples,13
+abp_lab,2019,2,319,lab,"Cairo, Egypt",Cairo,Egypt,yes,total,samples,13
+abp_lab,2019,2,319,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,480
+abp_lab,2019,2,319,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,5432
+abp_lab,2019,2,319,lab,"Cologne, Germany",Cologne,Germany,,total,samples,5912
+abp_lab,2019,2,319,lab,"New Delhi, India",New Delhi,India,,ic,samples,26
+abp_lab,2019,2,319,lab,"New Delhi, India",New Delhi,India,,ooc,samples,51
+abp_lab,2019,2,319,lab,"New Delhi, India",New Delhi,India,,total,samples,77
+abp_lab,2019,2,319,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,86
+abp_lab,2019,2,319,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,828
+abp_lab,2019,2,319,lab,"Doha, Qatar",Doha,Qatar,,total,samples,914
+abp_lab,2019,2,319,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,163
+abp_lab,2019,2,319,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,1180
+abp_lab,2019,2,319,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1343
+abp_lab,2019,2,319,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,291
+abp_lab,2019,2,319,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,867
+abp_lab,2019,2,319,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1158
+abp_lab,2019,2,319,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2019,2,319,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,0
+abp_lab,2019,2,319,lab,"Havana, Cuba",Havana,Cuba,,total,samples,0
+abp_lab,2019,2,319,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,0
+abp_lab,2019,2,319,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,63
+abp_lab,2019,2,319,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,63
+abp_lab,2019,2,319,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,854
+abp_lab,2019,2,319,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,2615
+abp_lab,2019,2,319,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,3469
+abp_lab,2019,2,319,lab,"London, UK",London,UK,,ic,samples,37
+abp_lab,2019,2,319,lab,"London, UK",London,UK,,ooc,samples,1173
+abp_lab,2019,2,319,lab,"London, UK",London,UK,,total,samples,1210
+abp_lab,2019,2,319,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2019,2,319,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2019,2,319,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2019,2,319,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,424
+abp_lab,2019,2,319,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,1088
+abp_lab,2019,2,319,lab,"Madrid, Spain",Madrid,Spain,,total,samples,1512
+abp_lab,2019,2,319,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,224
+abp_lab,2019,2,319,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,844
+abp_lab,2019,2,319,lab,"Montreal, Canada",Montreal,Canada,,total,samples,1068
+abp_lab,2019,2,319,lab,"Moscow, Russia",Moscow,Russia,,ic,samples,549
+abp_lab,2019,2,319,lab,"Moscow, Russia",Moscow,Russia,,ooc,samples,1957
+abp_lab,2019,2,319,lab,"Moscow, Russia",Moscow,Russia,,total,samples,2506
+abp_lab,2019,2,319,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ic,samples,36
+abp_lab,2019,2,319,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ooc,samples,1271
+abp_lab,2019,2,319,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,total,samples,1307
+abp_lab,2019,2,319,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,57
+abp_lab,2019,2,319,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,990
+abp_lab,2019,2,319,lab,"Oslo, Norway",Oslo,Norway,,total,samples,1047
+abp_lab,2019,2,319,lab,"Paris, France",Paris,France,,ic,samples,495
+abp_lab,2019,2,319,lab,"Paris, France",Paris,France,,ooc,samples,1080
+abp_lab,2019,2,319,lab,"Paris, France",Paris,France,,total,samples,1575
+abp_lab,2019,2,319,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,38
+abp_lab,2019,2,319,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,319
+abp_lab,2019,2,319,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,357
+abp_lab,2019,2,319,lab,"Rome, Italy",Rome,Italy,,ic,samples,58
+abp_lab,2019,2,319,lab,"Rome, Italy",Rome,Italy,,ooc,samples,661
+abp_lab,2019,2,319,lab,"Rome, Italy",Rome,Italy,,total,samples,719
+abp_lab,2019,2,319,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,317
+abp_lab,2019,2,319,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,1368
+abp_lab,2019,2,319,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,1685
+abp_lab,2019,2,319,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,4
+abp_lab,2019,2,319,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,217
+abp_lab,2019,2,319,lab,"Seoul, Korea",Seoul,Korea,,total,samples,221
+abp_lab,2019,2,319,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,73
+abp_lab,2019,2,319,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,1209
+abp_lab,2019,2,319,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,1282
+abp_lab,2019,2,319,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,3
+abp_lab,2019,2,319,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,1035
+abp_lab,2019,2,319,lab,"Sydney, Australia",Sydney,Australia,,total,samples,1038
+abp_lab,2019,2,319,lab,"Mexico City, Mexico",Mexico City,Mexico,,ic,samples,0
+abp_lab,2019,2,319,lab,"Mexico City, Mexico",Mexico City,Mexico,,ooc,samples,21
+abp_lab,2019,2,319,lab,"Mexico City, Mexico",Mexico City,Mexico,,total,samples,21
+abp_lab,2019,2,319,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,11
+abp_lab,2019,2,319,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,534
+abp_lab,2019,2,319,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,545
+abp_lab,2019,2,319,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,209
+abp_lab,2019,2,319,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,3540
+abp_lab,2019,2,319,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,3749
+abp_lab,2019,2,319,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,125
+abp_lab,2019,2,319,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,359
+abp_lab,2019,2,319,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,484
+abp_lab,2019,2,319,total,Totals,,,,ic,samples,4809
+abp_lab,2019,2,319,total,Totals,,,,ooc,samples,31592
+abp_lab,2019,2,319,total,Totals,,,,total,samples,36401
+abp_lab,2020,2,250,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,49
+abp_lab,2020,2,250,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,69
+abp_lab,2020,2,250,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,118
+abp_lab,2020,2,250,lab,"Athens, Greece",Athens,Greece,,ic,samples,0
+abp_lab,2020,2,250,lab,"Athens, Greece",Athens,Greece,,ooc,samples,0
+abp_lab,2020,2,250,lab,"Athens, Greece",Athens,Greece,,total,samples,0
+abp_lab,2020,2,250,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2020,2,250,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,0
+abp_lab,2020,2,250,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,0
+abp_lab,2020,2,250,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,102
+abp_lab,2020,2,250,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,488
+abp_lab,2020,2,250,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,590
+abp_lab,2020,2,250,lab,"Beijing, China",Beijing,China,,ic,samples,10
+abp_lab,2020,2,250,lab,"Beijing, China",Beijing,China,,ooc,samples,1572
+abp_lab,2020,2,250,lab,"Beijing, China",Beijing,China,,total,samples,1582
+abp_lab,2020,2,250,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,0
+abp_lab,2020,2,250,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,115
+abp_lab,2020,2,250,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,115
+abp_lab,2020,2,250,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,1
+abp_lab,2020,2,250,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,62
+abp_lab,2020,2,250,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,63
+abp_lab,2020,2,250,lab,"Cairo, Egypt",Cairo,Egypt,yes,ic,samples,0
+abp_lab,2020,2,250,lab,"Cairo, Egypt",Cairo,Egypt,yes,ooc,samples,13
+abp_lab,2020,2,250,lab,"Cairo, Egypt",Cairo,Egypt,yes,total,samples,13
+abp_lab,2020,2,250,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,283
+abp_lab,2020,2,250,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,3941
+abp_lab,2020,2,250,lab,"Cologne, Germany",Cologne,Germany,,total,samples,4224
+abp_lab,2020,2,250,lab,"New Delhi, India",New Delhi,India,,ic,samples,0
+abp_lab,2020,2,250,lab,"New Delhi, India",New Delhi,India,,ooc,samples,0
+abp_lab,2020,2,250,lab,"New Delhi, India",New Delhi,India,,total,samples,0
+abp_lab,2020,2,250,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,0
+abp_lab,2020,2,250,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,46
+abp_lab,2020,2,250,lab,"Doha, Qatar",Doha,Qatar,,total,samples,46
+abp_lab,2020,2,250,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,72
+abp_lab,2020,2,250,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,817
+abp_lab,2020,2,250,lab,"Dresden, Germany",Dresden,Germany,,total,samples,889
+abp_lab,2020,2,250,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,112
+abp_lab,2020,2,250,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1058
+abp_lab,2020,2,250,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1170
+abp_lab,2020,2,250,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2020,2,250,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,1
+abp_lab,2020,2,250,lab,"Havana, Cuba",Havana,Cuba,,total,samples,1
+abp_lab,2020,2,250,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,0
+abp_lab,2020,2,250,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,0
+abp_lab,2020,2,250,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,0
+abp_lab,2020,2,250,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,161
+abp_lab,2020,2,250,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,2529
+abp_lab,2020,2,250,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,2690
+abp_lab,2020,2,250,lab,"London, UK",London,UK,,ic,samples,5
+abp_lab,2020,2,250,lab,"London, UK",London,UK,,ooc,samples,269
+abp_lab,2020,2,250,lab,"London, UK",London,UK,,total,samples,274
+abp_lab,2020,2,250,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2020,2,250,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2020,2,250,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2020,2,250,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,204
+abp_lab,2020,2,250,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,733
+abp_lab,2020,2,250,lab,"Madrid, Spain",Madrid,Spain,,total,samples,937
+abp_lab,2020,2,250,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,23
+abp_lab,2020,2,250,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,357
+abp_lab,2020,2,250,lab,"Montreal, Canada",Montreal,Canada,,total,samples,381
+abp_lab,2020,2,250,lab,"Moscow, Russia",Moscow,Russia,,ic,samples,16
+abp_lab,2020,2,250,lab,"Moscow, Russia",Moscow,Russia,,ooc,samples,70
+abp_lab,2020,2,250,lab,"Moscow, Russia",Moscow,Russia,,total,samples,86
+abp_lab,2020,2,250,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ic,samples,28
+abp_lab,2020,2,250,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ooc,samples,1082
+abp_lab,2020,2,250,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,total,samples,1110
+abp_lab,2020,2,250,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,64
+abp_lab,2020,2,250,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,788
+abp_lab,2020,2,250,lab,"Oslo, Norway",Oslo,Norway,,total,samples,852
+abp_lab,2020,2,250,lab,"Paris, France",Paris,France,,ic,samples,362
+abp_lab,2020,2,250,lab,"Paris, France",Paris,France,,ooc,samples,890
+abp_lab,2020,2,250,lab,"Paris, France",Paris,France,,total,samples,1252
+abp_lab,2020,2,250,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,22
+abp_lab,2020,2,250,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,95
+abp_lab,2020,2,250,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,117
+abp_lab,2020,2,250,lab,"Rome, Italy",Rome,Italy,,ic,samples,32
+abp_lab,2020,2,250,lab,"Rome, Italy",Rome,Italy,,ooc,samples,286
+abp_lab,2020,2,250,lab,"Rome, Italy",Rome,Italy,,total,samples,318
+abp_lab,2020,2,250,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,179
+abp_lab,2020,2,250,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,1195
+abp_lab,2020,2,250,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,1374
+abp_lab,2020,2,250,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,0
+abp_lab,2020,2,250,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,127
+abp_lab,2020,2,250,lab,"Seoul, Korea",Seoul,Korea,,total,samples,127
+abp_lab,2020,2,250,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,131
+abp_lab,2020,2,250,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,1198
+abp_lab,2020,2,250,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,1329
+abp_lab,2020,2,250,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,38
+abp_lab,2020,2,250,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,1042
+abp_lab,2020,2,250,lab,"Sydney, Australia",Sydney,Australia,,total,samples,1080
+abp_lab,2020,2,250,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,0
+abp_lab,2020,2,250,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,384
+abp_lab,2020,2,250,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,384
+abp_lab,2020,2,250,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,43
+abp_lab,2020,2,250,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,1255
+abp_lab,2020,2,250,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,1298
+abp_lab,2020,2,250,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,32
+abp_lab,2020,2,250,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,214
+abp_lab,2020,2,250,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,246
+abp_lab,2020,2,250,total,Totals,,,,ic,samples,1969
+abp_lab,2020,2,250,total,Totals,,,,ooc,samples,20696
+abp_lab,2020,2,250,total,Totals,,,,total,samples,22666
+abp_lab,2021,2,273,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,29
+abp_lab,2021,2,273,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,213
+abp_lab,2021,2,273,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,242
+abp_lab,2021,2,273,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2021,2,273,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,0
+abp_lab,2021,2,273,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,0
+abp_lab,2021,2,273,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,16
+abp_lab,2021,2,273,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,997
+abp_lab,2021,2,273,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,1013
+abp_lab,2021,2,273,lab,"Beijing, China",Beijing,China,,ic,samples,39
+abp_lab,2021,2,273,lab,"Beijing, China",Beijing,China,,ooc,samples,1496
+abp_lab,2021,2,273,lab,"Beijing, China",Beijing,China,,total,samples,1535
+abp_lab,2021,2,273,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,2
+abp_lab,2021,2,273,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,78
+abp_lab,2021,2,273,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,80
+abp_lab,2021,2,273,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,2
+abp_lab,2021,2,273,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,149
+abp_lab,2021,2,273,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,151
+abp_lab,2021,2,273,lab,"Cairo, Egypt",Cairo,Egypt,yes,ic,samples,0
+abp_lab,2021,2,273,lab,"Cairo, Egypt",Cairo,Egypt,yes,ooc,samples,97
+abp_lab,2021,2,273,lab,"Cairo, Egypt",Cairo,Egypt,yes,total,samples,97
+abp_lab,2021,2,273,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,405
+abp_lab,2021,2,273,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,4590
+abp_lab,2021,2,273,lab,"Cologne, Germany",Cologne,Germany,,total,samples,4995
+abp_lab,2021,2,273,lab,"New Delhi, India",New Delhi,India,,ic,samples,0
+abp_lab,2021,2,273,lab,"New Delhi, India",New Delhi,India,,ooc,samples,0
+abp_lab,2021,2,273,lab,"New Delhi, India",New Delhi,India,,total,samples,0
+abp_lab,2021,2,273,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,8
+abp_lab,2021,2,273,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,227
+abp_lab,2021,2,273,lab,"Doha, Qatar",Doha,Qatar,,total,samples,235
+abp_lab,2021,2,273,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,42
+abp_lab,2021,2,273,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,1033
+abp_lab,2021,2,273,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1075
+abp_lab,2021,2,273,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,333
+abp_lab,2021,2,273,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1788
+abp_lab,2021,2,273,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,2121
+abp_lab,2021,2,273,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2021,2,273,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,24
+abp_lab,2021,2,273,lab,"Havana, Cuba",Havana,Cuba,,total,samples,24
+abp_lab,2021,2,273,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,17
+abp_lab,2021,2,273,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,330
+abp_lab,2021,2,273,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,347
+abp_lab,2021,2,273,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,152
+abp_lab,2021,2,273,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,2688
+abp_lab,2021,2,273,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,2840
+abp_lab,2021,2,273,lab,"London, UK",London,UK,,ic,samples,48
+abp_lab,2021,2,273,lab,"London, UK",London,UK,,ooc,samples,419
+abp_lab,2021,2,273,lab,"London, UK",London,UK,,total,samples,467
+abp_lab,2021,2,273,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2021,2,273,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2021,2,273,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2021,2,273,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,251
+abp_lab,2021,2,273,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,864
+abp_lab,2021,2,273,lab,"Madrid, Spain",Madrid,Spain,,total,samples,1115
+abp_lab,2021,2,273,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,5
+abp_lab,2021,2,273,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,580
+abp_lab,2021,2,273,lab,"Montreal, Canada",Montreal,Canada,,total,samples,585
+abp_lab,2021,2,273,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ic,samples,6
+abp_lab,2021,2,273,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ooc,samples,1344
+abp_lab,2021,2,273,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,total,samples,1350
+abp_lab,2021,2,273,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,86
+abp_lab,2021,2,273,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,865
+abp_lab,2021,2,273,lab,"Oslo, Norway",Oslo,Norway,,total,samples,951
+abp_lab,2021,2,273,lab,"Paris, France",Paris,France,,ic,samples,383
+abp_lab,2021,2,273,lab,"Paris, France",Paris,France,,ooc,samples,1100
+abp_lab,2021,2,273,lab,"Paris, France",Paris,France,,total,samples,1483
+abp_lab,2021,2,273,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,23
+abp_lab,2021,2,273,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,154
+abp_lab,2021,2,273,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,177
+abp_lab,2021,2,273,lab,"Rome, Italy",Rome,Italy,,ic,samples,47
+abp_lab,2021,2,273,lab,"Rome, Italy",Rome,Italy,,ooc,samples,736
+abp_lab,2021,2,273,lab,"Rome, Italy",Rome,Italy,,total,samples,783
+abp_lab,2021,2,273,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,341
+abp_lab,2021,2,273,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,2228
+abp_lab,2021,2,273,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,2569
+abp_lab,2021,2,273,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,0
+abp_lab,2021,2,273,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,165
+abp_lab,2021,2,273,lab,"Seoul, Korea",Seoul,Korea,,total,samples,165
+abp_lab,2021,2,273,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,106
+abp_lab,2021,2,273,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,1245
+abp_lab,2021,2,273,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,1351
+abp_lab,2021,2,273,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,7
+abp_lab,2021,2,273,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,600
+abp_lab,2021,2,273,lab,"Sydney, Australia",Sydney,Australia,,total,samples,607
+abp_lab,2021,2,273,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,18
+abp_lab,2021,2,273,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,1287
+abp_lab,2021,2,273,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,1305
+abp_lab,2021,2,273,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,20
+abp_lab,2021,2,273,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,2233
+abp_lab,2021,2,273,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,2253
+abp_lab,2021,2,273,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,308
+abp_lab,2021,2,273,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,597
+abp_lab,2021,2,273,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,905
+abp_lab,2021,2,273,total,Totals,,,,ic,samples,2694
+abp_lab,2021,2,273,total,Totals,,,,ooc,samples,28127
+abp_lab,2021,2,273,total,Totals,,,,total,samples,30821
+abp_lab,2022,2,285,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,329
+abp_lab,2022,2,285,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,1161
+abp_lab,2022,2,285,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,1490
+abp_lab,2022,2,285,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,1
+abp_lab,2022,2,285,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,38
+abp_lab,2022,2,285,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,39
+abp_lab,2022,2,285,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,20
+abp_lab,2022,2,285,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,872
+abp_lab,2022,2,285,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,892
+abp_lab,2022,2,285,lab,"Beijing, China",Beijing,China,,ic,samples,28
+abp_lab,2022,2,285,lab,"Beijing, China",Beijing,China,,ooc,samples,1835
+abp_lab,2022,2,285,lab,"Beijing, China",Beijing,China,,total,samples,1863
+abp_lab,2022,2,285,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,6
+abp_lab,2022,2,285,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,244
+abp_lab,2022,2,285,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,250
+abp_lab,2022,2,285,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,11
+abp_lab,2022,2,285,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,100
+abp_lab,2022,2,285,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,111
+abp_lab,2022,2,285,lab,"Cairo, Egypt",Cairo,Egypt,yes,ic,samples,1
+abp_lab,2022,2,285,lab,"Cairo, Egypt",Cairo,Egypt,yes,ooc,samples,181
+abp_lab,2022,2,285,lab,"Cairo, Egypt",Cairo,Egypt,yes,total,samples,182
+abp_lab,2022,2,285,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,123
+abp_lab,2022,2,285,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,3813
+abp_lab,2022,2,285,lab,"Cologne, Germany",Cologne,Germany,,total,samples,3936
+abp_lab,2022,2,285,lab,"New Delhi, India",New Delhi,India,,ic,samples,7
+abp_lab,2022,2,285,lab,"New Delhi, India",New Delhi,India,,ooc,samples,161
+abp_lab,2022,2,285,lab,"New Delhi, India",New Delhi,India,,total,samples,168
+abp_lab,2022,2,285,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,2
+abp_lab,2022,2,285,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,561
+abp_lab,2022,2,285,lab,"Doha, Qatar",Doha,Qatar,,total,samples,563
+abp_lab,2022,2,285,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,55
+abp_lab,2022,2,285,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,1009
+abp_lab,2022,2,285,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1064
+abp_lab,2022,2,285,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,61
+abp_lab,2022,2,285,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1698
+abp_lab,2022,2,285,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1759
+abp_lab,2022,2,285,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2022,2,285,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,86
+abp_lab,2022,2,285,lab,"Havana, Cuba",Havana,Cuba,,total,samples,86
+abp_lab,2022,2,285,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,32
+abp_lab,2022,2,285,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,477
+abp_lab,2022,2,285,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,509
+abp_lab,2022,2,285,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,160
+abp_lab,2022,2,285,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,2547
+abp_lab,2022,2,285,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,2707
+abp_lab,2022,2,285,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,2
+abp_lab,2022,2,285,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,14
+abp_lab,2022,2,285,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,16
+abp_lab,2022,2,285,lab,"London, UK",London,UK,,ic,samples,3
+abp_lab,2022,2,285,lab,"London, UK",London,UK,,ooc,samples,737
+abp_lab,2022,2,285,lab,"London, UK",London,UK,,total,samples,740
+abp_lab,2022,2,285,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2022,2,285,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2022,2,285,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2022,2,285,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,199
+abp_lab,2022,2,285,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,1210
+abp_lab,2022,2,285,lab,"Madrid, Spain",Madrid,Spain,,total,samples,1409
+abp_lab,2022,2,285,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,0
+abp_lab,2022,2,285,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,425
+abp_lab,2022,2,285,lab,"Montreal, Canada",Montreal,Canada,,total,samples,425
+abp_lab,2022,2,285,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ic,samples,15
+abp_lab,2022,2,285,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ooc,samples,1094
+abp_lab,2022,2,285,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,total,samples,1109
+abp_lab,2022,2,285,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,147
+abp_lab,2022,2,285,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,988
+abp_lab,2022,2,285,lab,"Oslo, Norway",Oslo,Norway,,total,samples,1135
+abp_lab,2022,2,285,lab,"Panama City, Panama",Panama City,Panama,yes,ic,samples,1
+abp_lab,2022,2,285,lab,"Panama City, Panama",Panama City,Panama,yes,ooc,samples,85
+abp_lab,2022,2,285,lab,"Panama City, Panama",Panama City,Panama,yes,total,samples,86
+abp_lab,2022,2,285,lab,"Paris, France",Paris,France,,ic,samples,438
+abp_lab,2022,2,285,lab,"Paris, France",Paris,France,,ooc,samples,1353
+abp_lab,2022,2,285,lab,"Paris, France",Paris,France,,total,samples,1791
+abp_lab,2022,2,285,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,25
+abp_lab,2022,2,285,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,192
+abp_lab,2022,2,285,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,217
+abp_lab,2022,2,285,lab,"Rome, Italy",Rome,Italy,,ic,samples,181
+abp_lab,2022,2,285,lab,"Rome, Italy",Rome,Italy,,ooc,samples,607
+abp_lab,2022,2,285,lab,"Rome, Italy",Rome,Italy,,total,samples,788
+abp_lab,2022,2,285,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,118
+abp_lab,2022,2,285,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,1650
+abp_lab,2022,2,285,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,1768
+abp_lab,2022,2,285,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,2
+abp_lab,2022,2,285,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,242
+abp_lab,2022,2,285,lab,"Seoul, Korea",Seoul,Korea,,total,samples,244
+abp_lab,2022,2,285,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,23
+abp_lab,2022,2,285,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,534
+abp_lab,2022,2,285,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,557
+abp_lab,2022,2,285,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,103
+abp_lab,2022,2,285,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,562
+abp_lab,2022,2,285,lab,"Sydney, Australia",Sydney,Australia,,total,samples,665
+abp_lab,2022,2,285,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,4
+abp_lab,2022,2,285,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,551
+abp_lab,2022,2,285,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,555
+abp_lab,2022,2,285,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,116
+abp_lab,2022,2,285,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,3231
+abp_lab,2022,2,285,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,3347
+abp_lab,2022,2,285,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,8
+abp_lab,2022,2,285,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,767
+abp_lab,2022,2,285,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,775
+abp_lab,2022,2,285,total,Totals,,,,ic,samples,2221
+abp_lab,2022,2,285,total,Totals,,,,ooc,samples,29025
+abp_lab,2022,2,285,total,Totals,,,,total,samples,31246
+abp_lab,2023,2,305,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,442
+abp_lab,2023,2,305,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,1333
+abp_lab,2023,2,305,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,1775
+abp_lab,2023,2,305,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2023,2,305,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,99
+abp_lab,2023,2,305,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,99
+abp_lab,2023,2,305,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,17
+abp_lab,2023,2,305,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,1160
+abp_lab,2023,2,305,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,1177
+abp_lab,2023,2,305,lab,"Beijing, China",Beijing,China,,ic,samples,43
+abp_lab,2023,2,305,lab,"Beijing, China",Beijing,China,,ooc,samples,1447
+abp_lab,2023,2,305,lab,"Beijing, China",Beijing,China,,total,samples,1490
+abp_lab,2023,2,305,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,5
+abp_lab,2023,2,305,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,385
+abp_lab,2023,2,305,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,390
+abp_lab,2023,2,305,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,2
+abp_lab,2023,2,305,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,107
+abp_lab,2023,2,305,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,109
+abp_lab,2023,2,305,lab,"Cairo, Egypt",Cairo,Egypt,yes,ic,samples,0
+abp_lab,2023,2,305,lab,"Cairo, Egypt",Cairo,Egypt,yes,ooc,samples,165
+abp_lab,2023,2,305,lab,"Cairo, Egypt",Cairo,Egypt,yes,total,samples,165
+abp_lab,2023,2,305,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,93
+abp_lab,2023,2,305,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,3681
+abp_lab,2023,2,305,lab,"Cologne, Germany",Cologne,Germany,,total,samples,3774
+abp_lab,2023,2,305,lab,"New Delhi, India",New Delhi,India,,ic,samples,0
+abp_lab,2023,2,305,lab,"New Delhi, India",New Delhi,India,,ooc,samples,188
+abp_lab,2023,2,305,lab,"New Delhi, India",New Delhi,India,,total,samples,188
+abp_lab,2023,2,305,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,2
+abp_lab,2023,2,305,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,192
+abp_lab,2023,2,305,lab,"Doha, Qatar",Doha,Qatar,,total,samples,194
+abp_lab,2023,2,305,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,126
+abp_lab,2023,2,305,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,1387
+abp_lab,2023,2,305,lab,"Dresden, Germany",Dresden,Germany,,total,samples,1513
+abp_lab,2023,2,305,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,44
+abp_lab,2023,2,305,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1493
+abp_lab,2023,2,305,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1537
+abp_lab,2023,2,305,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,0
+abp_lab,2023,2,305,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,76
+abp_lab,2023,2,305,lab,"Havana, Cuba",Havana,Cuba,,total,samples,76
+abp_lab,2023,2,305,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,41
+abp_lab,2023,2,305,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,377
+abp_lab,2023,2,305,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,418
+abp_lab,2023,2,305,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,65
+abp_lab,2023,2,305,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,2647
+abp_lab,2023,2,305,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,2712
+abp_lab,2023,2,305,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,399
+abp_lab,2023,2,305,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,361
+abp_lab,2023,2,305,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,760
+abp_lab,2023,2,305,lab,"London, UK",London,UK,,ic,samples,115
+abp_lab,2023,2,305,lab,"London, UK",London,UK,,ooc,samples,926
+abp_lab,2023,2,305,lab,"London, UK",London,UK,,total,samples,1041
+abp_lab,2023,2,305,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2023,2,305,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2023,2,305,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2023,2,305,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,239
+abp_lab,2023,2,305,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,1393
+abp_lab,2023,2,305,lab,"Madrid, Spain",Madrid,Spain,,total,samples,1632
+abp_lab,2023,2,305,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,1
+abp_lab,2023,2,305,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,670
+abp_lab,2023,2,305,lab,"Montreal, Canada",Montreal,Canada,,total,samples,671
+abp_lab,2023,2,305,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ic,samples,57
+abp_lab,2023,2,305,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ooc,samples,2983
+abp_lab,2023,2,305,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,total,samples,3040
+abp_lab,2023,2,305,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,64
+abp_lab,2023,2,305,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,1155
+abp_lab,2023,2,305,lab,"Oslo, Norway",Oslo,Norway,,total,samples,1219
+abp_lab,2023,2,305,lab,"Panama City, Panama",Panama City,Panama,yes,ic,samples,0
+abp_lab,2023,2,305,lab,"Panama City, Panama",Panama City,Panama,yes,ooc,samples,71
+abp_lab,2023,2,305,lab,"Panama City, Panama",Panama City,Panama,yes,total,samples,71
+abp_lab,2023,2,305,lab,"Paris, France",Paris,France,,ic,samples,202
+abp_lab,2023,2,305,lab,"Paris, France",Paris,France,,ooc,samples,1390
+abp_lab,2023,2,305,lab,"Paris, France",Paris,France,,total,samples,1592
+abp_lab,2023,2,305,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,6
+abp_lab,2023,2,305,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,265
+abp_lab,2023,2,305,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,271
+abp_lab,2023,2,305,lab,"Rome, Italy",Rome,Italy,,ic,samples,180
+abp_lab,2023,2,305,lab,"Rome, Italy",Rome,Italy,,ooc,samples,615
+abp_lab,2023,2,305,lab,"Rome, Italy",Rome,Italy,,total,samples,795
+abp_lab,2023,2,305,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,123
+abp_lab,2023,2,305,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,2222
+abp_lab,2023,2,305,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,2345
+abp_lab,2023,2,305,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,1
+abp_lab,2023,2,305,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,279
+abp_lab,2023,2,305,lab,"Seoul, Korea",Seoul,Korea,,total,samples,280
+abp_lab,2023,2,305,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,19
+abp_lab,2023,2,305,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,581
+abp_lab,2023,2,305,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,600
+abp_lab,2023,2,305,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,15
+abp_lab,2023,2,305,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,751
+abp_lab,2023,2,305,lab,"Sydney, Australia",Sydney,Australia,,total,samples,766
+abp_lab,2023,2,305,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,35
+abp_lab,2023,2,305,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,825
+abp_lab,2023,2,305,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,860
+abp_lab,2023,2,305,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,11
+abp_lab,2023,2,305,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,2407
+abp_lab,2023,2,305,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,2418
+abp_lab,2023,2,305,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,11
+abp_lab,2023,2,305,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,627
+abp_lab,2023,2,305,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,638
+abp_lab,2023,2,305,total,Totals,,,,ic,samples,2358
+abp_lab,2023,2,305,total,Totals,,,,ooc,samples,32258
+abp_lab,2023,2,305,total,Totals,,,,total,samples,34616
+abp_lab,2024,2,308,lab,"Ankara, Turkey",Ankara,Turkey,,ic,samples,495
+abp_lab,2024,2,308,lab,"Ankara, Turkey",Ankara,Turkey,,ooc,samples,1564
+abp_lab,2024,2,308,lab,"Ankara, Turkey",Ankara,Turkey,,total,samples,2059
+abp_lab,2024,2,308,lab,"Bangkok, Thailand",Bangkok,Thailand,,ic,samples,0
+abp_lab,2024,2,308,lab,"Bangkok, Thailand",Bangkok,Thailand,,ooc,samples,106
+abp_lab,2024,2,308,lab,"Bangkok, Thailand",Bangkok,Thailand,,total,samples,106
+abp_lab,2024,2,308,lab,"Barcelona, Spain",Barcelona,Spain,,ic,samples,33
+abp_lab,2024,2,308,lab,"Barcelona, Spain",Barcelona,Spain,,ooc,samples,1465
+abp_lab,2024,2,308,lab,"Barcelona, Spain",Barcelona,Spain,,total,samples,1498
+abp_lab,2024,2,308,lab,"Beijing, China",Beijing,China,,ic,samples,49
+abp_lab,2024,2,308,lab,"Beijing, China",Beijing,China,,ooc,samples,1755
+abp_lab,2024,2,308,lab,"Beijing, China",Beijing,China,,total,samples,1804
+abp_lab,2024,2,308,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ic,samples,1
+abp_lab,2024,2,308,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,ooc,samples,398
+abp_lab,2024,2,308,lab,"Bloemfontein, South Africa",Bloemfontein,South Africa,,total,samples,399
+abp_lab,2024,2,308,lab,"Bucharest, Romania",Bucharest,Romania,,ic,samples,4
+abp_lab,2024,2,308,lab,"Bucharest, Romania",Bucharest,Romania,,ooc,samples,125
+abp_lab,2024,2,308,lab,"Bucharest, Romania",Bucharest,Romania,,total,samples,129
+abp_lab,2024,2,308,lab,"Cairo, Egypt",Cairo,Egypt,yes,ic,samples,0
+abp_lab,2024,2,308,lab,"Cairo, Egypt",Cairo,Egypt,yes,ooc,samples,90
+abp_lab,2024,2,308,lab,"Cairo, Egypt",Cairo,Egypt,yes,total,samples,90
+abp_lab,2024,2,308,lab,"Cologne, Germany",Cologne,Germany,,ic,samples,280
+abp_lab,2024,2,308,lab,"Cologne, Germany",Cologne,Germany,,ooc,samples,3337
+abp_lab,2024,2,308,lab,"Cologne, Germany",Cologne,Germany,,total,samples,3617
+abp_lab,2024,2,308,lab,"New Delhi, India",New Delhi,India,,ic,samples,0
+abp_lab,2024,2,308,lab,"New Delhi, India",New Delhi,India,,ooc,samples,318
+abp_lab,2024,2,308,lab,"New Delhi, India",New Delhi,India,,total,samples,318
+abp_lab,2024,2,308,lab,"Doha, Qatar",Doha,Qatar,,ic,samples,37
+abp_lab,2024,2,308,lab,"Doha, Qatar",Doha,Qatar,,ooc,samples,209
+abp_lab,2024,2,308,lab,"Doha, Qatar",Doha,Qatar,,total,samples,246
+abp_lab,2024,2,308,lab,"Dresden, Germany",Dresden,Germany,,ic,samples,13
+abp_lab,2024,2,308,lab,"Dresden, Germany",Dresden,Germany,,ooc,samples,942
+abp_lab,2024,2,308,lab,"Dresden, Germany",Dresden,Germany,,total,samples,955
+abp_lab,2024,2,308,lab,"Ghent, Belgium",Ghent,Belgium,,ic,samples,57
+abp_lab,2024,2,308,lab,"Ghent, Belgium",Ghent,Belgium,,ooc,samples,1764
+abp_lab,2024,2,308,lab,"Ghent, Belgium",Ghent,Belgium,,total,samples,1821
+abp_lab,2024,2,308,lab,"Havana, Cuba",Havana,Cuba,,ic,samples,5
+abp_lab,2024,2,308,lab,"Havana, Cuba",Havana,Cuba,,ooc,samples,123
+abp_lab,2024,2,308,lab,"Havana, Cuba",Havana,Cuba,,total,samples,128
+abp_lab,2024,2,308,lab,"Helsinki, Finland",Helsinki,Finland,,ic,samples,20
+abp_lab,2024,2,308,lab,"Helsinki, Finland",Helsinki,Finland,,ooc,samples,409
+abp_lab,2024,2,308,lab,"Helsinki, Finland",Helsinki,Finland,,total,samples,429
+abp_lab,2024,2,308,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ic,samples,237
+abp_lab,2024,2,308,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,ooc,samples,2496
+abp_lab,2024,2,308,lab,"Lausanne, Switzerland",Lausanne,Switzerland,,total,samples,2733
+abp_lab,2024,2,308,lab,"Lisbon, Portugal",Lisbon,Portugal,,ic,samples,38
+abp_lab,2024,2,308,lab,"Lisbon, Portugal",Lisbon,Portugal,,ooc,samples,301
+abp_lab,2024,2,308,lab,"Lisbon, Portugal",Lisbon,Portugal,,total,samples,339
+abp_lab,2024,2,308,lab,"London, UK",London,UK,,ic,samples,17
+abp_lab,2024,2,308,lab,"London, UK",London,UK,,ooc,samples,685
+abp_lab,2024,2,308,lab,"London, UK",London,UK,,total,samples,702
+abp_lab,2024,2,308,lab,"Los Angeles, USA",Los Angeles,USA,,ic,samples,0
+abp_lab,2024,2,308,lab,"Los Angeles, USA",Los Angeles,USA,,ooc,samples,0
+abp_lab,2024,2,308,lab,"Los Angeles, USA",Los Angeles,USA,,total,samples,0
+abp_lab,2024,2,308,lab,"Madrid, Spain",Madrid,Spain,,ic,samples,283
+abp_lab,2024,2,308,lab,"Madrid, Spain",Madrid,Spain,,ooc,samples,1135
+abp_lab,2024,2,308,lab,"Madrid, Spain",Madrid,Spain,,total,samples,1418
+abp_lab,2024,2,308,lab,"Montreal, Canada",Montreal,Canada,,ic,samples,5
+abp_lab,2024,2,308,lab,"Montreal, Canada",Montreal,Canada,,ooc,samples,676
+abp_lab,2024,2,308,lab,"Montreal, Canada",Montreal,Canada,,total,samples,681
+abp_lab,2024,2,308,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ic,samples,65
+abp_lab,2024,2,308,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,ooc,samples,3861
+abp_lab,2024,2,308,lab,"Nairobi, Kenya",Nairobi,Kenya,yes,total,samples,3926
+abp_lab,2024,2,308,lab,"Oslo, Norway",Oslo,Norway,,ic,samples,128
+abp_lab,2024,2,308,lab,"Oslo, Norway",Oslo,Norway,,ooc,samples,988
+abp_lab,2024,2,308,lab,"Oslo, Norway",Oslo,Norway,,total,samples,1116
+abp_lab,2024,2,308,lab,"Paris, France",Paris,France,,ic,samples,98
+abp_lab,2024,2,308,lab,"Paris, France",Paris,France,,ooc,samples,2133
+abp_lab,2024,2,308,lab,"Paris, France",Paris,France,,total,samples,2231
+abp_lab,2024,2,308,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ic,samples,31
+abp_lab,2024,2,308,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,ooc,samples,249
+abp_lab,2024,2,308,lab,"Rio de Janeiro, Brazil",Rio de Janeiro,Brazil,,total,samples,280
+abp_lab,2024,2,308,lab,"Rome, Italy",Rome,Italy,,ic,samples,170
+abp_lab,2024,2,308,lab,"Rome, Italy",Rome,Italy,,ooc,samples,617
+abp_lab,2024,2,308,lab,"Rome, Italy",Rome,Italy,,total,samples,787
+abp_lab,2024,2,308,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ic,samples,89
+abp_lab,2024,2,308,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,ooc,samples,1918
+abp_lab,2024,2,308,lab,"Seibersdorf, Austria",Seibersdorf,Austria,,total,samples,2007
+abp_lab,2024,2,308,lab,"Seoul, Korea",Seoul,Korea,,ic,samples,1
+abp_lab,2024,2,308,lab,"Seoul, Korea",Seoul,Korea,,ooc,samples,290
+abp_lab,2024,2,308,lab,"Seoul, Korea",Seoul,Korea,,total,samples,291
+abp_lab,2024,2,308,lab,"Stockholm, Sweden",Stockholm,Sweden,,ic,samples,6
+abp_lab,2024,2,308,lab,"Stockholm, Sweden",Stockholm,Sweden,,ooc,samples,594
+abp_lab,2024,2,308,lab,"Stockholm, Sweden",Stockholm,Sweden,,total,samples,600
+abp_lab,2024,2,308,lab,"Sydney, Australia",Sydney,Australia,,ic,samples,37
+abp_lab,2024,2,308,lab,"Sydney, Australia",Sydney,Australia,,ooc,samples,648
+abp_lab,2024,2,308,lab,"Sydney, Australia",Sydney,Australia,,total,samples,685
+abp_lab,2024,2,308,lab,"Tokyo, Japan",Tokyo,Japan,,ic,samples,13
+abp_lab,2024,2,308,lab,"Tokyo, Japan",Tokyo,Japan,,ooc,samples,861
+abp_lab,2024,2,308,lab,"Tokyo, Japan",Tokyo,Japan,,total,samples,874
+abp_lab,2024,2,308,lab,"Salt Lake City, USA",Salt Lake City,USA,,ic,samples,11
+abp_lab,2024,2,308,lab,"Salt Lake City, USA",Salt Lake City,USA,,ooc,samples,2607
+abp_lab,2024,2,308,lab,"Salt Lake City, USA",Salt Lake City,USA,,total,samples,2618
+abp_lab,2024,2,308,lab,"Warsaw, Poland",Warsaw,Poland,,ic,samples,14
+abp_lab,2024,2,308,lab,"Warsaw, Poland",Warsaw,Poland,,ooc,samples,839
+abp_lab,2024,2,308,lab,"Warsaw, Poland",Warsaw,Poland,,total,samples,853
+abp_lab,2024,2,308,total,Totals,,,,ic,samples,2237
+abp_lab,2024,2,308,total,Totals,,,,ooc,samples,33503
+abp_lab,2024,2,308,total,Totals,,,,total,samples,35740

@@ -1,0 +1,1721 @@
+year,group,sport,discipline_group,discipline_family,samples,ic_samples,ooc_samples,urine_samples,blood_samples,aaf,atf,specialised_tests,printed_disciplines
+2013,AIOWF,Biathlon,(single discipline),(single discipline),2338,1240,1098,2244,94,15,34,1610,-
+2013,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,1079,175,904,974,105,1,12,335,Bobsleigh
+2013,AIOWF,Bobsleigh,Skeleton,Skeleton,293,143,150,287,6,1,2,30,Skeleton
+2013,AIOWF,Curling,(single discipline),(single discipline),537,193,344,537,0,2,3,9,-
+2013,AIOWF,Ice Hockey,(single discipline),(single discipline),3488,1684,1804,3435,53,32,63,363,-
+2013,AIOWF,Luge,(single discipline),(single discipline),477,156,321,477,0,1,8,28,-
+2013,AIOWF,Skating,Figure Skating,Figure Skating,707,405,302,706,1,2,9,17,Figure Skating
+2013,AIOWF,Skating,Short Track,Short Track,1079,449,630,1035,44,0,28,293,Short Track
+2013,AIOWF,Skating,Skating,Skating,256,137,119,254,2,1,5,18,Skating
+2013,AIOWF,Skating,Speed Skating,Speed Skating,2593,1383,1210,2457,136,6,12,136,Speed Skating
+2013,AIOWF,Skating,Synchronized Skating,Synchronized Skating,20,20,0,20,0,0,0,0,Synchronized Skating
+2013,AIOWF,Skiing,Alpine,Alpine,1676,482,1194,1633,43,3,12,185,Alpine
+2013,AIOWF,Skiing,Cross Country,Cross Country,2335,1056,1279,2166,169,15,32,1409,Cross Country
+2013,AIOWF,Skiing,Freestyle,Freestyle,699,318,381,699,0,0,7,17,Freestyle
+2013,AIOWF,Skiing,Nordic Combined,Nordic Combined,380,138,242,363,17,1,9,192,Nordic Combined
+2013,AIOWF,Skiing,Ski Jumping,Ski Jumping,509,238,271,502,7,0,1,39,Ski Jumping
+2013,AIOWF,Skiing,Skiing,Skiing,109,4,105,101,8,0,0,19,Skiing
+2013,AIOWF,Skiing,Slopestyle,Slopestyle,1,0,1,1,0,0,0,0,Slopestyle
+2013,AIOWF,Skiing,Snowboard,Snowboard,730,320,410,729,1,2,7,19,Snowboard
+2013,ASOIF,Aquatics,Aquatics,Aquatics,220,161,59,220,0,3,1,4,Aquatics
+2013,ASOIF,Aquatics,Diving,Diving,695,401,294,695,0,5,4,9,Diving
+2013,ASOIF,Aquatics,Open Water,Open Water,251,201,50,216,35,1,1,78,Open Water
+2013,ASOIF,Aquatics,Swimming,Swimming,8616,4385,4231,8355,261,68,37,1604,Swimming
+2013,ASOIF,Aquatics,Synchronized Swimming,Synchronized Swimming,299,153,146,299,0,2,0,14,Synchronized Swimming
+2013,ASOIF,Aquatics,Water Polo,Water Polo,1504,869,635,1485,19,9,16,81,Water Polo
+2013,ASOIF,Archery,Archery,Archery,857,663,194,854,3,3,2,0,Archery
+2013,ASOIF,Archery,Compound,Compound,1,0,1,1,0,0,0,0,Compound
+2013,ASOIF,Archery,Recurve,Recurve,13,3,10,13,0,0,0,0,Recurve
+2013,ASOIF,Athletics,Combined events,Combined events,167,118,49,163,4,0,0,47,Combined
+2013,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,458,448,10,425,33,5,4,98,Cross Country | Mountain Running
+2013,ASOIF,Athletics,Field (not split),Field,350,97,253,336,14,7,2,43,Field
+2013,ASOIF,Athletics,Indoor athletics,Track (not split),163,154,9,163,0,2,2,24,Indoor Athletics
+2013,ASOIF,Athletics,Jumps,Field,38,9,29,38,0,1,1,0,High Jump
+2013,ASOIF,Athletics,Marathon and road running,Long distance,902,676,226,852,50,10,11,461,Marathon | Road | Ultra Running
+2013,ASOIF,Athletics,Not specified,Not specified,20670,11856,8814,20047,623,244,171,5229,Athletics
+2013,ASOIF,Athletics,Race walk,Long distance,389,133,256,367,22,5,2,308,Walking
+2013,ASOIF,Athletics,Throws,Field,287,110,177,284,3,3,1,10,Discus Throwing | Shot Put
+2013,ASOIF,Athletics,Track (not split),Track (not split),1518,488,1030,1436,82,15,24,537,Track
+2013,ASOIF,Badminton,(single discipline),(single discipline),1264,760,504,1264,0,2,6,28,-
+2013,ASOIF,Basketball,(single discipline),(single discipline),5546,3572,1974,5425,121,35,52,271,-
+2013,ASOIF,Boxing,(single discipline),(single discipline),3522,1701,1821,3356,166,50,42,493,-
+2013,ASOIF,Canoe,Canoe Freestyle,Canoe Freestyle,6,0,6,6,0,0,0,0,Canoe Freestyle
+2013,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,3465,1418,2047,3336,129,27,24,908,Canoe Kayak
+2013,ASOIF,Canoe,Canoe Marathon,Canoe Marathon,36,26,10,32,4,0,0,9,Canoe Marathon
+2013,ASOIF,Canoe,Canoe Polo,Canoe Polo,35,32,3,35,0,2,0,12,Canoe Polo
+2013,ASOIF,Canoe,Canoe Sailing,Canoe Sailing,1,0,1,1,0,0,0,0,Canoe Sailing
+2013,ASOIF,Canoe,Canoe Slalom (Slalom),Canoe Slalom (Slalom),244,139,105,241,3,1,4,5,Canoe Slalom (Slalom)
+2013,ASOIF,Canoe,Canoe Sprint (Flatwater),Canoe Sprint (Flatwater),220,74,146,191,29,0,6,43,Canoe Sprint (Flatwater)
+2013,ASOIF,Canoe,Ocean Racing,Ocean Racing,7,7,0,7,0,0,0,0,Ocean Racing
+2013,ASOIF,Canoe,Wildwater Canoeing,Wildwater Canoeing,10,0,10,10,0,0,0,0,Wildwater Canoeing
+2013,ASOIF,Cycling,ABP blood samples (2013-2014),Other,14,1,13,0,14,0,0,2,Biological Passport**
+2013,ASOIF,Cycling,BMX,BMX,426,342,84,414,12,9,6,54,BMX
+2013,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,730,714,16,705,25,5,7,147,Cyclo Cross
+2013,ASOIF,Cycling,Indoor cycling,Other,34,32,2,34,0,1,0,1,Artistic Cycling | Cycle Ball
+2013,ASOIF,Cycling,Mountain bike,Mountain bike,1377,1114,263,1350,27,29,28,563,Mountain Bike
+2013,ASOIF,Cycling,Not specified,Not specified,9472,5734,3738,9063,409,133,165,3866,Cycling
+2013,ASOIF,Cycling,Road,Road,8271,5222,3049,7643,628,85,152,3583,Road
+2013,ASOIF,Cycling,Track (not split),Track,1896,1301,595,1787,109,16,26,602,Track
+2013,ASOIF,Cycling,Trials and bike handling,Other,32,31,1,32,0,0,0,1,Trial
+2013,ASOIF,Equestrian,Dressage,Dressage,43,31,12,43,0,0,0,0,Dressage
+2013,ASOIF,Equestrian,Endurance,Endurance,12,12,0,12,0,1,0,0,Endurance
+2013,ASOIF,Equestrian,Equestrian,Equestrian,387,335,52,386,1,9,0,5,Equestrian
+2013,ASOIF,Equestrian,Eventing,Eventing,35,30,5,35,0,1,0,0,Eventing
+2013,ASOIF,Equestrian,Jumping,Jumping,58,45,13,58,0,2,0,1,Jumping
+2013,ASOIF,Equestrian,Professional Racing,Professional Racing,20,19,1,20,0,0,0,0,Professional Racing
+2013,ASOIF,Equestrian,Vaulting,Vaulting,11,8,3,11,0,0,0,0,Vaulting
+2013,ASOIF,Fencing,Epee,Epee,157,84,73,157,0,1,3,4,Epee
+2013,ASOIF,Fencing,Fencing,Fencing,1554,954,600,1554,0,5,26,40,Fencing
+2013,ASOIF,Fencing,Foil,Foil,161,83,78,161,0,1,0,1,Foil
+2013,ASOIF,Fencing,Sabre,Sabre,108,51,57,108,0,0,4,1,Sabre
+2013,ASOIF,Field Hockey,Field Hockey,Field Hockey,1419,674,745,1415,4,2,5,0,Field Hockey
+2013,ASOIF,Field Hockey,Indoor,Indoor,33,30,3,33,0,0,0,0,Indoor
+2013,ASOIF,Football,Beach Football,Beach Football,18,10,8,18,0,0,1,3,Beach Football
+2013,ASOIF,Football,Football,Football,27353,21635,5718,26686,667,135,266,2960,Football
+2013,ASOIF,Football,Futsal,Futsal,631,487,144,631,0,5,3,11,Futsal
+2013,ASOIF,Golf,(single discipline),(single discipline),483,389,94,483,0,2,5,8,-
+2013,ASOIF,Gymnastics,Artistic,Artistic,615,220,395,598,17,4,5,13,Artistic
+2013,ASOIF,Gymnastics,Gymnastics,Gymnastics,803,347,456,792,11,3,5,14,Gymnastics
+2013,ASOIF,Gymnastics,Rhythmic,Rhythmic,289,159,130,289,0,2,0,1,Rhythmic
+2013,ASOIF,Gymnastics,Sport Acrobatics,Sport Acrobatics,70,45,25,70,0,0,0,0,Sport Acrobatics
+2013,ASOIF,Gymnastics,Sport Aerobics,Sport Aerobics,120,52,68,120,0,0,2,2,Sport Aerobics
+2013,ASOIF,Gymnastics,Trampoline,Trampoline,242,132,110,242,0,1,2,2,Trampoline
+2013,ASOIF,Gymnastics,Tumbling,Tumbling,3,0,3,3,0,0,0,0,Tumbling
+2013,ASOIF,Handball,Beach,Beach,26,16,10,26,0,0,5,0,Beach
+2013,ASOIF,Handball,Handball,Handball,3205,1790,1415,3188,17,15,37,0,Handball
+2013,ASOIF,Judo,(single discipline),(single discipline),4476,2577,1899,4447,29,65,21,119,-
+2013,ASOIF,Modern Pentathlon,(single discipline),(single discipline),555,297,258,529,26,2,4,69,-
+2013,ASOIF,Rowing,(single discipline),(single discipline),4343,1569,2774,4198,145,17,36,1236,-
+2013,ASOIF,Rugby,7-a-side,7-a-side,461,135,326,459,2,3,8,31,7-a-side
+2013,ASOIF,Rugby,Rugby Union,Rugby Union,5665,2563,3102,5287,378,75,41,301,Rugby Union
+2013,ASOIF,Sailing,(single discipline),(single discipline),631,358,273,630,1,5,3,12,-
+2013,ASOIF,Shooting,Pistol,Pistol,28,26,2,28,0,0,1,0,Pistol
+2013,ASOIF,Shooting,Rifle,Rifle,76,59,17,76,0,1,0,0,Rifle
+2013,ASOIF,Shooting,Running Target,Running Target,3,0,3,3,0,0,0,0,Running Target
+2013,ASOIF,Shooting,Shooting,Shooting,2000,1449,551,2000,0,14,4,11,Shooting
+2013,ASOIF,Shooting,Shotgun,Shotgun,243,232,11,243,0,3,1,1,Shotgun
+2013,ASOIF,Table Tennis,(single discipline),(single discipline),1035,653,382,1035,0,10,3,172,-
+2013,ASOIF,Taekwondo,(single discipline),(single discipline),1588,854,734,1585,3,17,10,39,-
+2013,ASOIF,Tennis,(single discipline),(single discipline),3476,2670,806,2819,657,14,15,678,-
+2013,ASOIF,Triathlon,Triathlon,Triathlon,3366,1782,1584,3154,212,27,36,1502,Triathlon
+2013,ASOIF,Triathlon,Triathlon Cross,Triathlon Cross,4,4,0,4,0,0,0,4,Triathlon Cross
+2013,ASOIF,Triathlon,Triathlon Duathlon,Triathlon Duathlon,96,92,4,90,6,2,0,24,Triathlon Duathlon
+2013,ASOIF,Triathlon,Triathlon Long Distance,Triathlon Long Distance,6,6,0,6,0,0,0,0,Triathlon Long Distance
+2013,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,23,23,0,23,0,0,0,12,Winter Triathlon
+2013,ASOIF,Volleyball,Beach volleyball,Beach volleyball,591,382,209,578,13,2,1,8,Beach volleyball
+2013,ASOIF,Volleyball,Hall,Hall,41,33,8,41,0,0,0,0,Hall
+2013,ASOIF,Volleyball,Volleyball,Volleyball,3743,2220,1523,3710,33,18,38,107,Volleyball
+2013,ASOIF,Weightlifting,(single discipline),(single discipline),8553,4439,4114,8281,272,287,49,837,-
+2013,ASOIF,Wrestling,Feminine,Feminine,39,39,0,39,0,1,0,0,Feminine
+2013,ASOIF,Wrestling,Freestyle,Freestyle,737,307,430,736,1,11,5,7,Freestyle
+2013,ASOIF,Wrestling,Grappling,Grappling,10,7,3,10,0,0,0,0,Grappling
+2013,ASOIF,Wrestling,Greco-Roman,Greco-Roman,511,204,307,509,2,14,11,12,Greco-Roman
+2013,ASOIF,Wrestling,Pankration,Pankration,5,4,1,5,0,0,0,0,Pankration
+2013,ASOIF,Wrestling,Wrestling,Wrestling,3029,1852,1177,2963,66,75,19,109,Wrestling
+2014,AIOWF,Biathlon,(single discipline),(single discipline),2297,1301,996,2004,293,11,4,1805,-
+2014,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,1102,330,772,885,217,9,4,369,Bobsleigh
+2014,AIOWF,Bobsleigh,Skeleton,Skeleton,239,94,145,231,8,0,0,29,Skeleton
+2014,AIOWF,Curling,(single discipline),(single discipline),306,190,116,306,0,1,0,5,-
+2014,AIOWF,Ice Hockey,Ice Hockey,Ice Hockey,3491,1667,1824,3380,111,36,12,161,Ice Hockey
+2014,AIOWF,Ice Hockey,Junior Ice Hockey,Junior Ice Hockey,245,180,65,241,4,5,1,10,Junior Ice Hockey
+2014,AIOWF,Luge,(single discipline),(single discipline),444,175,269,395,49,1,0,60,-
+2014,AIOWF,Skating,Figure Skating,Figure Skating,648,398,250,645,3,2,0,30,Figure Skating
+2014,AIOWF,Skating,Ice dancing,Ice dancing,10,10,0,10,0,0,0,0,Ice dancing*
+2014,AIOWF,Skating,Short Track,Short Track,1080,618,462,915,165,0,1,471,Short Track
+2014,AIOWF,Skating,Skating,Skating,95,67,28,92,3,2,0,29,Skating
+2014,AIOWF,Skating,Speed Skating,Speed Skating,2490,1278,1212,2242,248,7,4,1119,Speed Skating
+2014,AIOWF,Skating,Synchronized Skating,Synchronized Skating,18,15,3,18,0,0,0,0,Synchronized Skating
+2014,AIOWF,Skiing,Alpine,Alpine,1262,369,893,1175,87,3,1,247,Alpine
+2014,AIOWF,Skiing,Cross-Country,Cross-Country,2639,1181,1458,2158,481,28,4,1748,Cross-Country
+2014,AIOWF,Skiing,Freestyle,Freestyle,355,142,213,349,6,1,0,21,Freestyle
+2014,AIOWF,Skiing,Nordic Combined,Nordic Combined,431,163,268,370,61,1,0,237,Nordic Combined
+2014,AIOWF,Skiing,Ski Jumping,Ski Jumping,340,119,221,306,34,2,0,75,Ski Jumping
+2014,AIOWF,Skiing,Skiing,Skiing,294,247,47,278,16,4,0,155,Skiing
+2014,AIOWF,Skiing,Slopestyle,Slopestyle,3,0,3,3,0,0,0,0,Slopestyle
+2014,AIOWF,Skiing,Snowboard,Snowboard,440,211,229,436,4,1,3,30,Snowboard
+2014,ASOIF,Aquatics,Aquatics,Aquatics,271,233,38,227,44,4,0,102,Aquatics
+2014,ASOIF,Aquatics,Diving,Diving,586,367,219,585,1,3,1,7,Diving
+2014,ASOIF,Aquatics,Open Water,Open Water,188,100,88,175,13,0,1,76,Open Water
+2014,ASOIF,Aquatics,Swimming,Swimming,8952,4616,4336,8639,313,41,12,2161,Swimming
+2014,ASOIF,Aquatics,Synchronized Swimming,Synchronized Swimming,317,107,210,315,2,0,1,17,Synchronized Swimming
+2014,ASOIF,Aquatics,Water Polo,Water Polo,1806,1007,799,1794,12,9,8,81,Water Polo
+2014,ASOIF,Archery,Archery,Archery,891,585,306,891,0,7,0,0,Archery
+2014,ASOIF,Archery,Recurve,Recurve,7,0,7,7,0,0,0,0,Recurve
+2014,ASOIF,Athletics,Combined events,Combined events,91,34,57,89,2,1,0,51,Combined Events | Decathlon
+2014,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,648,641,7,615,33,10,2,193,Cross Country | Mountain Running
+2014,ASOIF,Athletics,Field (not split),Field,322,62,260,285,37,1,0,87,Field
+2014,ASOIF,Athletics,Indoor athletics,Track (not split),108,99,9,108,0,0,0,19,Indoor Athletics
+2014,ASOIF,Athletics,Jumps,Field,62,12,50,61,1,0,0,7,High Jump* | Jumps
+2014,ASOIF,Athletics,Marathon and road running,Long distance,1232,964,268,1116,116,25,3,602,Half Marathon | Marathon | Road Running | Ultra running
+2014,ASOIF,Athletics,Not specified,Not specified,21260,12560,8700,20262,998,208,42,5694,Athletics
+2014,ASOIF,Athletics,Race walk,Long distance,286,146,140,255,31,6,0,203,Race Walk
+2014,ASOIF,Athletics,Throws,Field,181,41,140,169,12,2,1,23,Discus Throwing* | Shot Put* | Throws
+2014,ASOIF,Athletics,Track (not split),Track (not split),1640,590,1050,1539,101,8,8,603,Track
+2014,ASOIF,Badminton,(single discipline),(single discipline),1139,733,406,1139,0,3,1,6,-
+2014,ASOIF,Basketball,Basketball,Basketball,5420,3475,1945,5313,107,37,16,0,Basketball
+2014,ASOIF,Basketball,Beach Basketball,Beach Basketball,19,4,15,19,0,0,0,0,Beach Basketball
+2014,ASOIF,Boxing,Boxing,Boxing,4210,2024,2186,3923,287,55,13,0,Boxing
+2014,ASOIF,Boxing,WSB Boxing,WSB Boxing,48,46,2,48,0,0,0,0,WSB Boxing
+2014,ASOIF,Canoe,Canoe / Kayak,Canoe / Kayak,3797,1694,2103,3607,190,19,9,1502,Canoe / Kayak
+2014,ASOIF,Canoe,Canoe Polo,Canoe Polo,21,21,0,21,0,0,0,0,Canoe Polo
+2014,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,275,135,140,262,13,1,1,135,Canoe Slalom
+2014,ASOIF,Canoe,Canoe Sprint (Flatwater),Canoe Sprint (Flatwater),327,114,213,259,68,0,0,114,Canoe Sprint (Flatwater)
+2014,ASOIF,Canoe,Freestyle,Freestyle,5,5,0,5,0,1,0,0,Freestyle
+2014,ASOIF,Canoe,Marathon,Marathon,14,12,2,13,1,0,0,2,Marathon
+2014,ASOIF,Canoe,Wildwater,Wildwater,46,19,27,46,0,2,0,0,Wildwater
+2014,ASOIF,Cycling,ABP blood samples (2013-2014),Other,1,0,1,0,1,0,0,1,Biological Passport*
+2014,ASOIF,Cycling,BMX,BMX,498,381,117,498,0,3,1,32,BMX
+2014,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,675,641,34,664,11,8,2,190,Cyclo Cross
+2014,ASOIF,Cycling,Indoor cycling,Other,29,28,1,29,0,0,0,0,Artistic Cycling | Cycle Ball
+2014,ASOIF,Cycling,Mountain bike,Mountain bike,1555,1215,340,1496,59,24,12,491,Mountain Bike
+2014,ASOIF,Cycling,Not specified,Not specified,8596,5481,3115,8214,382,92,25,3747,Amateur | Cycling
+2014,ASOIF,Cycling,Road,Road,8967,5558,3409,8260,707,74,43,4288,Road
+2014,ASOIF,Cycling,Track (not split),Track,2105,1486,619,1964,141,19,11,944,Track
+2014,ASOIF,Cycling,Track sprint,Track,30,30,0,30,0,1,0,0,Keirin*
+2014,ASOIF,Cycling,Trials and bike handling,Other,15,14,1,15,0,0,1,1,Trials
+2014,ASOIF,Equestrian,Dressage,Dressage,64,48,16,64,0,0,0,4,Dressage
+2014,ASOIF,Equestrian,Driving,Driving,5,3,2,5,0,0,0,0,Driving
+2014,ASOIF,Equestrian,Endurance,Endurance,19,8,11,19,0,0,0,0,Endurance
+2014,ASOIF,Equestrian,Equestrian,Equestrian,388,317,71,384,4,8,0,9,Equestrian
+2014,ASOIF,Equestrian,Eventing,Eventing,62,25,37,62,0,2,0,0,Eventing
+2014,ASOIF,Equestrian,Jumping,Jumping,56,34,22,56,0,1,0,0,Jumping
+2014,ASOIF,Equestrian,Reining,Reining,11,9,2,11,0,0,0,1,Reining
+2014,ASOIF,Equestrian,Vaulting,Vaulting,14,11,3,14,0,0,0,0,Vaulting
+2014,ASOIF,Fencing,Epee,Epee,121,46,75,121,0,0,0,1,Epee
+2014,ASOIF,Fencing,Fencing,Fencing,1264,817,447,1264,0,3,5,13,Fencing
+2014,ASOIF,Fencing,Foil,Foil,118,62,56,118,0,1,0,2,Foil
+2014,ASOIF,Fencing,Sabre,Sabre,106,34,72,106,0,0,0,1,Sabre
+2014,ASOIF,Field Hockey,Field Hockey,Field Hockey,1559,624,935,1542,17,8,3,19,Field Hockey
+2014,ASOIF,Field Hockey,Indoor,Indoor,82,82,0,82,0,0,2,2,Indoor
+2014,ASOIF,Football,Beach Football,Beach Football,62,11,51,62,0,0,0,0,Beach Football
+2014,ASOIF,Football,Football,Football,30664,23444,7220,29170,1494,140,50,3706,Football
+2014,ASOIF,Football,Futsal,Futsal,512,433,79,512,0,4,3,14,Futsal
+2014,ASOIF,Football,Indoor Football,Indoor Football,4,4,0,4,0,0,0,0,Indoor Football
+2014,ASOIF,Golf,(single discipline),(single discipline),507,391,116,507,0,8,3,6,-
+2014,ASOIF,Gymnastics,Artistic,Artistic,501,225,276,501,0,0,1,7,Artistic
+2014,ASOIF,Gymnastics,Gymnastics,Gymnastics,1052,508,544,1048,4,6,0,16,Gymnastics
+2014,ASOIF,Gymnastics,Rhythmic,Rhythmic,325,172,153,325,0,1,0,5,Rhythmic
+2014,ASOIF,Gymnastics,Sport Acrobatics,Sport Acrobatics,72,50,22,72,0,0,0,0,Sport Acrobatics
+2014,ASOIF,Gymnastics,Sport Aerobics,Sport Aerobics,88,71,17,88,0,0,0,0,Sport Aerobics
+2014,ASOIF,Gymnastics,Team Gymnastics,Team Gymnastics,5,5,0,5,0,0,0,0,Team Gymnastics*
+2014,ASOIF,Gymnastics,Trampoline,Trampoline,303,128,175,303,0,2,0,3,Trampoline
+2014,ASOIF,Gymnastics,Tumbling,Tumbling,9,5,4,9,0,1,0,0,Tumbling
+2014,ASOIF,Handball,Beach,Beach,64,20,44,64,0,0,0,0,Beach
+2014,ASOIF,Handball,Handball,Handball,3962,2125,1837,3926,36,26,5,0,Handball
+2014,ASOIF,Judo,(single discipline),(single discipline),4453,2610,1843,4413,40,40,4,115,-
+2014,ASOIF,Modern Pentathlon,Beach Modern Pentathlon,Beach Modern Pentathlon,7,7,0,7,0,0,0,0,Beach Modern Pentathlon
+2014,ASOIF,Modern Pentathlon,Biathle,Biathle,2,2,0,2,0,0,0,1,Biathle
+2014,ASOIF,Modern Pentathlon,Modern Pentathlon,Modern Pentathlon,656,329,327,638,18,4,1,40,Modern Pentathlon
+2014,ASOIF,Rowing,(single discipline),(single discipline),4699,1833,2866,4516,183,24,14,1745,-
+2014,ASOIF,Rugby,Rugby Union,Rugby Union,6315,2660,3655,6006,309,54,12,666,Rugby Union
+2014,ASOIF,Rugby,Sevens,Sevens,646,186,460,637,9,3,1,73,Sevens
+2014,ASOIF,Sailing,(single discipline),(single discipline),795,432,363,792,3,2,1,13,-
+2014,ASOIF,Shooting,Pistol,Pistol,76,65,11,76,0,1,0,0,Pistol
+2014,ASOIF,Shooting,Rifle,Rifle,79,57,22,79,0,0,0,0,Rifle
+2014,ASOIF,Shooting,Running Target,Running Target,7,0,7,7,0,0,0,0,Running Target
+2014,ASOIF,Shooting,Shooting,Shooting,2307,1741,566,2307,0,18,2,33,Shooting
+2014,ASOIF,Shooting,Shotgun,Shotgun,147,145,2,147,0,4,0,2,Shotgun
+2014,ASOIF,Table Tennis,(single discipline),(single discipline),991,539,452,991,0,4,4,7,-
+2014,ASOIF,Taekwondo,(single discipline),(single discipline),2034,1259,775,2030,4,22,5,34,-
+2014,ASOIF,Tennis,(single discipline),(single discipline),3841,2507,1334,3104,737,15,1,1322,-
+2014,ASOIF,Triathlon,Aquathlon,Aquathlon,14,14,0,14,0,0,0,1,Aquathlon
+2014,ASOIF,Triathlon,Duathlon,Duathlon,199,152,47,194,5,3,5,52,Duathlon
+2014,ASOIF,Triathlon,Triathlon,Triathlon,4089,2085,2004,3740,349,18,8,1703,Triathlon
+2014,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,6,6,0,6,0,0,0,0,Winter Triathlon
+2014,ASOIF,Volleyball,Beach volleyball,Beach volleyball,712,357,355,663,49,0,0,0,Beach volleyball
+2014,ASOIF,Volleyball,Hall,Hall,34,8,26,34,0,0,0,0,Hall*
+2014,ASOIF,Volleyball,Volleyball,Volleyball,3786,2127,1659,3657,129,10,6,184,Volleyball
+2014,ASOIF,Weightlifting,(single discipline),(single discipline),8806,4507,4299,8400,406,169,16,799,-
+2014,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,33,29,4,33,0,1,0,0,Beach Wrestling
+2014,ASOIF,Wrestling,Freestyle,Freestyle,671,230,441,657,14,3,1,18,Freestyle
+2014,ASOIF,Wrestling,Grappling,Grappling,16,16,0,16,0,1,0,1,Grappling
+2014,ASOIF,Wrestling,Greco-Roman,Greco-Roman,720,277,443,703,17,6,1,44,Greco-Roman
+2014,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,49,31,18,49,0,1,0,0,Women's Freestyle
+2014,ASOIF,Wrestling,Wrestling,Wrestling,3665,2177,1488,3550,115,48,4,236,Wrestling
+2015,AIOWF,Biathlon,(single discipline),(single discipline),1920,867,1053,1769,151,3,2,1606,-
+2015,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,631,93,538,545,86,2,7,348,Bobsleigh
+2015,AIOWF,Bobsleigh,Skeleton,Skeleton,223,63,160,204,19,0,0,55,Skeleton
+2015,AIOWF,Curling,(single discipline),(single discipline),265,143,122,261,4,1,1,54,-
+2015,AIOWF,Ice Hockey,Ice Hockey,Ice Hockey,3200,1536,1664,3063,137,30,11,408,Ice Hockey
+2015,AIOWF,Ice Hockey,Junior Ice Hockey,Junior Ice Hockey,159,134,25,159,0,6,0,133,Junior Ice Hockey
+2015,AIOWF,Luge,(single discipline),(single discipline),303,90,213,287,16,0,0,110,-
+2015,AIOWF,Skating,Figure Skating,Figure Skating,571,335,236,570,1,3,3,90,Figure Skating
+2015,AIOWF,Skating,Short Track,Short Track,810,401,409,769,41,1,10,388,Short Track
+2015,AIOWF,Skating,Short Track (1500m or less),Short Track (1500m or less),57,19,38,52,5,0,1,16,Short Track (1500m or less) (R)
+2015,AIOWF,Skating,Short Track (>1500m),Short Track (>1500m),6,2,4,6,0,0,0,2,Short Track (>1500m) (R)
+2015,AIOWF,Skating,Skating,Skating,121,58,63,94,27,0,0,63,Skating
+2015,AIOWF,Skating,Speed Skating,Speed Skating,1128,493,635,1048,80,0,7,610,Speed Skating
+2015,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,516,320,196,491,25,1,3,280,Speed Skating 1500m or less
+2015,AIOWF,Skating,Speed Skating >1500m,Speed Skating >1500m,370,166,204,330,40,0,4,216,Speed Skating >1500m
+2015,AIOWF,Skating,Synchronized Skating,Synchronized Skating,26,26,0,26,0,1,0,8,Synchronized Skating
+2015,AIOWF,Skiing,Alpine,Alpine,1319,380,939,1169,150,0,3,616,Alpine
+2015,AIOWF,Skiing,Cross-Country,Cross-Country,2732,1004,1728,2251,481,7,8,1886,Cross-Country
+2015,AIOWF,Skiing,Freestyle,Freestyle,372,200,172,371,1,1,7,84,Freestyle
+2015,AIOWF,Skiing,Nordic Combined,Nordic Combined,426,93,333,339,87,0,0,284,Nordic Combined
+2015,AIOWF,Skiing,Ski Jumping,Ski Jumping,303,124,179,272,31,1,2,82,Ski Jumping
+2015,AIOWF,Skiing,Skiing,Skiing,43,15,28,43,0,0,0,6,Skiing
+2015,AIOWF,Skiing,Slopestyle,Slopestyle,4,0,4,4,0,0,0,3,Slopestyle
+2015,AIOWF,Skiing,Snowboard,Snowboard,356,179,177,349,7,1,1,47,Snowboard
+2015,ASOIF,Aquatics,Aquatics,Aquatics,391,287,104,360,31,1,0,135,Aquatics
+2015,ASOIF,Aquatics,Diving,Diving,834,478,356,819,15,4,6,154,Diving
+2015,ASOIF,Aquatics,Open Water,Open Water,528,292,236,457,71,4,1,356,Open Water
+2015,ASOIF,Aquatics,Swimming,Swimming,6483,3099,3384,5995,488,28,61,2259,Swimming
+2015,ASOIF,Aquatics,Swimming Long Distance 800m+,Swimming Long Distance 800m+,260,145,115,247,13,1,1,157,Swimming Long Distance 800m+
+2015,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,1045,607,438,1003,42,0,1,555,Swimming Middle Distance 200-400m
+2015,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,1187,752,435,1119,68,9,2,478,Swimming Sprint 100m or less
+2015,ASOIF,Aquatics,Synchronized Swimming,Synchronized Swimming,375,139,236,357,18,1,0,82,Synchronized Swimming
+2015,ASOIF,Aquatics,Water Polo,Water Polo,1870,875,995,1800,70,6,22,399,Water Polo
+2015,ASOIF,Archery,Archery,Archery,868,578,290,867,1,6,6,28,Archery
+2015,ASOIF,Archery,Bow without sight,Bow without sight,1,0,1,1,0,0,0,0,Bow without sight
+2015,ASOIF,Archery,Compound,Compound,25,18,7,25,0,1,0,0,Compound
+2015,ASOIF,Archery,Recurve,Recurve,34,25,9,34,0,0,0,1,Recurve
+2015,ASOIF,Athletics,Combined events,Combined events,482,181,301,440,42,1,1,294,Combined Events | Decathlon (R)
+2015,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,795,785,10,720,75,9,3,351,Cross Country | Mountain Running
+2015,ASOIF,Athletics,Field (not split),Field,441,36,405,388,53,5,0,119,Field
+2015,ASOIF,Athletics,Indoor athletics,Track (not split),72,72,0,70,2,0,0,7,Indoor Athletics (R)
+2015,ASOIF,Athletics,Jumps,Field,1289,660,629,1213,76,10,4,490,High Jump (R) | Jumps
+2015,ASOIF,Athletics,Long distance (3000m or more),Long distance,3782,2467,1315,3463,319,24,31,2807,Long Distance 3000m+
+2015,ASOIF,Athletics,Marathon and road running,Long distance,922,776,146,861,61,15,2,476,Half Marathon | Marathon | Road Running | Ultra Running
+2015,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,1203,592,611,1096,107,5,4,784,Middle Distance 800-1500m
+2015,ASOIF,Athletics,Not specified,Not specified,15937,8918,7019,14642,1295,141,232,6471,Athletics
+2015,ASOIF,Athletics,Race walk,Long distance,410,189,221,389,21,20,1,370,Race Walk
+2015,ASOIF,Athletics,Sprint (400m or less),Sprint,2663,1223,1440,2370,293,19,19,1329,Sprint 400m or less
+2015,ASOIF,Athletics,Throws,Field,1436,775,661,1307,129,14,2,525,Discus Throwing (R) | Throws
+2015,ASOIF,Athletics,Track (not split),Track (not split),876,187,689,726,150,2,0,567,Track
+2015,ASOIF,Badminton,(single discipline),(single discipline),1285,785,500,1262,23,2,12,198,-
+2015,ASOIF,Basketball,3 on,3 on,19,16,3,19,0,0,0,2,3 on 3
+2015,ASOIF,Basketball,Basketball,Basketball,5477,3511,1966,5338,139,63,26,252,Basketball
+2015,ASOIF,Basketball,Beach Basketball,Beach Basketball,8,8,0,8,0,1,0,0,Beach Basketball
+2015,ASOIF,Boxing,AIBA Pro Boxing,AIBA Pro Boxing,4,4,0,4,0,0,0,0,AIBA Pro Boxing
+2015,ASOIF,Boxing,AIBA WSB Boxing,AIBA WSB Boxing,82,82,0,82,0,0,0,4,AIBA WSB Boxing
+2015,ASOIF,Boxing,Boxing,Boxing,4756,2574,2182,4206,550,85,28,446,Boxing
+2015,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,3067,1259,1808,2818,249,20,44,1082,Canoe Kayak
+2015,ASOIF,Canoe,Canoe Polo,Canoe Polo,63,55,8,63,0,1,0,0,Canoe Polo
+2015,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,410,179,231,361,49,4,1,227,Canoe Slalom
+2015,ASOIF,Canoe,Canoe Sprint (Flatwater),Canoe Sprint (Flatwater),119,81,38,104,15,0,0,53,Canoe Sprint (Flatwater) (R)
+2015,ASOIF,Canoe,Freestyle,Freestyle,6,1,5,5,1,0,0,3,Freestyle
+2015,ASOIF,Canoe,Long Distance (1000m),Long Distance (1000m),277,139,138,241,36,0,0,176,Long Distance (1000m)
+2015,ASOIF,Canoe,Marathon,Marathon,44,38,6,40,4,1,0,13,Marathon
+2015,ASOIF,Canoe,Middle Distance (500m),Middle Distance (500m),237,129,108,226,11,3,1,82,Middle Distance (500m)
+2015,ASOIF,Canoe,Ocean Racing,Ocean Racing,20,20,0,20,0,0,0,12,Ocean Racing
+2015,ASOIF,Canoe,Sprint (200m),Sprint (200m),280,141,139,249,31,1,2,175,Sprint (200m)
+2015,ASOIF,Canoe,Wildwater,Wildwater,24,24,0,24,0,1,0,0,Wildwater
+2015,ASOIF,Cycling,BMX,BMX,387,262,125,375,12,0,0,104,BMX
+2015,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,773,710,63,747,26,11,0,442,Cyclo-Cross
+2015,ASOIF,Cycling,Indoor cycling,Other,34,25,9,34,0,0,0,5,"Artistic | Cycle-Ball | Indoor (Artistic, Cycle Ball) (R)"
+2015,ASOIF,Cycling,Mountain bike,Mountain bike,2187,1746,441,2073,114,35,9,996,Mountain Bike
+2015,ASOIF,Cycling,Not specified,Not specified,5086,2913,2173,4617,469,72,50,3069,Cycling
+2015,ASOIF,Cycling,Road,Road,11559,6867,4692,10583,976,111,69,8221,Road
+2015,ASOIF,Cycling,Track (not split),Track,1400,951,449,1292,108,13,8,840,Track
+2015,ASOIF,Cycling,Track endurance,Track,592,383,209,546,46,2,4,350,Track Endurance
+2015,ASOIF,Cycling,Track sprint,Track,529,348,181,484,45,0,5,203,Track Sprint
+2015,ASOIF,Cycling,Trials and bike handling,Other,105,105,0,103,2,0,5,23,Trials
+2015,ASOIF,Equestrian,Dressage,Dressage,54,29,25,54,0,1,1,11,Dressage
+2015,ASOIF,Equestrian,Endurance,Endurance,23,19,4,23,0,0,0,4,Endurance
+2015,ASOIF,Equestrian,Equestrian,Equestrian,124,86,38,122,2,3,1,6,Equestrian
+2015,ASOIF,Equestrian,Eventing,Eventing,92,34,58,92,0,1,0,24,Eventing
+2015,ASOIF,Equestrian,Jumping,Jumping,104,81,23,104,0,4,1,16,Jumping
+2015,ASOIF,Equestrian,Professional Racing,Professional Racing,6,6,0,6,0,0,0,1,Professional Racing
+2015,ASOIF,Equestrian,Reining,Reining,4,2,2,4,0,0,0,0,Reining
+2015,ASOIF,Equestrian,Vaulting,Vaulting,12,10,2,12,0,0,0,5,Vaulting
+2015,ASOIF,Fencing,Epee,Epee,175,68,107,170,5,0,3,46,Epee
+2015,ASOIF,Fencing,Fencing,Fencing,1230,712,518,1215,15,4,14,95,Fencing
+2015,ASOIF,Fencing,Foil,Foil,223,102,121,217,6,2,0,47,Foil
+2015,ASOIF,Fencing,Sabre,Sabre,190,92,98,188,2,0,1,28,Sabre
+2015,ASOIF,Field Hockey,Field Hockey,Field Hockey,1385,594,791,1356,29,6,13,261,Field Hockey
+2015,ASOIF,Field Hockey,Indoor,Indoor,47,43,4,47,0,0,0,6,Indoor
+2015,ASOIF,Football,Beach,Beach,197,168,29,197,0,3,0,20,Beach
+2015,ASOIF,Football,Football,Football,31586,25351,6235,30272,1314,149,212,4607,Football
+2015,ASOIF,Football,Futsal,Futsal,579,513,66,579,0,8,12,25,Futsal
+2015,ASOIF,Golf,(single discipline),(single discipline),417,329,88,417,0,10,2,58,-
+2015,ASOIF,Gymnastics,Acrobatic,Acrobatic,92,44,48,92,0,0,0,7,Acrobatic
+2015,ASOIF,Gymnastics,Aerobic,Aerobic,112,72,40,109,3,0,0,7,Aerobic
+2015,ASOIF,Gymnastics,Artistic,Artistic,756,275,481,732,24,4,2,181,Artistic
+2015,ASOIF,Gymnastics,Gymnastics,Gymnastics,781,328,453,768,13,5,1,210,Gymnastics
+2015,ASOIF,Gymnastics,Rhythmic,Rhythmic,378,237,141,376,2,0,0,47,Rhythmic
+2015,ASOIF,Gymnastics,Trampoline,Trampoline,278,119,159,273,5,0,6,43,Trampoline
+2015,ASOIF,Gymnastics,Tumbling,Tumbling,19,19,0,19,0,1,0,0,Tumbling
+2015,ASOIF,Handball,Beach,Beach,35,32,3,35,0,0,0,0,Beach
+2015,ASOIF,Handball,Indoor,Indoor,3704,1968,1736,3617,87,25,8,621,Indoor
+2015,ASOIF,Judo,(single discipline),(single discipline),5104,2872,2232,4894,210,35,64,1011,-
+2015,ASOIF,Modern Pentathlon,Biathle,Biathle,11,11,0,11,0,0,0,2,Biathle
+2015,ASOIF,Modern Pentathlon,Modern Pentathlon,Modern Pentathlon,631,307,324,602,29,0,5,110,Modern Pentathlon
+2015,ASOIF,Rowing,(single discipline),(single discipline),5288,1833,3455,4833,455,37,69,2383,-
+2015,ASOIF,Rugby,Beach Rugby,Beach Rugby,4,4,0,4,0,0,0,0,Beach Rugby
+2015,ASOIF,Rugby,Fifteens,Fifteens,4045,1378,2667,3612,433,31,72,1755,Fifteens
+2015,ASOIF,Rugby,Rugby Union,Rugby Union,2775,1121,1654,2520,255,35,22,768,Rugby Union
+2015,ASOIF,Rugby,Sevens,Sevens,1627,677,950,1489,138,14,60,657,Sevens
+2015,ASOIF,Sailing,470 crew,470 crew,10,5,5,10,0,0,0,1,470 crew
+2015,ASOIF,Sailing,470 helm,470 helm,2,0,2,2,0,0,0,0,470 helm
+2015,ASOIF,Sailing,49er crew,49er crew,2,0,2,2,0,0,0,0,49er crew
+2015,ASOIF,Sailing,49erFX,49erFX,16,6,10,16,0,0,0,0,49erFX
+2015,ASOIF,Sailing,Finn,Finn,9,8,1,9,0,0,0,0,Finn
+2015,ASOIF,Sailing,Laser,Laser,8,6,2,8,0,0,0,2,Laser
+2015,ASOIF,Sailing,Laser-R,Laser-R,24,14,10,21,3,1,0,5,Laser-R
+2015,ASOIF,Sailing,Laser-S,Laser-S,4,4,0,4,0,0,0,0,Laser-S
+2015,ASOIF,Sailing,NACRA 17,NACRA 17,9,3,6,9,0,0,0,0,NACRA 17
+2015,ASOIF,Sailing,RS:X,RS:X,20,16,4,19,1,0,0,2,RS:X
+2015,ASOIF,Sailing,Sailing,Sailing,709,385,324,698,11,2,7,104,Sailing
+2015,ASOIF,Sailing,Sonar,Sonar,2,2,0,2,0,0,0,0,Sonar
+2015,ASOIF,Shooting,Pistol,Pistol,123,83,40,123,0,1,0,25,Pistol
+2015,ASOIF,Shooting,Rifle,Rifle,115,81,34,115,0,1,0,32,Rifle
+2015,ASOIF,Shooting,Shooting,Shooting,2409,1746,663,2409,0,17,16,118,Shooting
+2015,ASOIF,Shooting,Shotgun,Shotgun,202,164,38,202,0,2,2,38,Shotgun
+2015,ASOIF,Table Tennis,(single discipline),(single discipline),1019,620,399,1013,6,4,5,95,-
+2015,ASOIF,Taekwondo,Poomsae,Poomsae,49,37,12,48,1,0,0,4,Poomsae
+2015,ASOIF,Taekwondo,Sparring,Sparring,346,182,164,339,7,2,1,66,Sparring
+2015,ASOIF,Taekwondo,Taekwondo,Taekwondo,1789,1156,633,1740,49,19,20,249,Taekwondo
+2015,ASOIF,Tennis,Beach Tennis,Beach Tennis,4,4,0,4,0,0,0,0,Beach Tennis
+2015,ASOIF,Tennis,Tennis,Tennis,4447,2689,1758,3452,995,21,20,0,Tennis
+2015,ASOIF,Triathlon,Aquathlon,Aquathlon,10,10,0,10,0,0,0,5,Aquathlon
+2015,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,9,0,9,6,3,0,0,8,Cross Triathlon
+2015,ASOIF,Triathlon,Duathlon,Duathlon,203,172,31,199,4,7,0,80,Duathlon
+2015,ASOIF,Triathlon,Long Distance,Long Distance,31,21,10,30,1,0,0,28,Long Distance
+2015,ASOIF,Triathlon,Triathlon,Triathlon,3871,2005,1866,3413,458,13,13,2353,Triathlon
+2015,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,6,6,0,6,0,0,0,0,Winter Triathlon
+2015,ASOIF,Volleyball,Beach,Beach,692,438,254,656,36,3,1,209,Beach
+2015,ASOIF,Volleyball,Volleyball,Volleyball,3810,2104,1706,3653,157,18,16,654,Volleyball
+2015,ASOIF,Weightlifting,(single discipline),(single discipline),10262,5254,5008,9195,1067,272,100,3883,-
+2015,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,16,14,2,16,0,0,0,1,Beach Wrestling
+2015,ASOIF,Wrestling,Freestyle,Freestyle,940,473,467,885,55,6,0,201,Freestyle
+2015,ASOIF,Wrestling,Grappling,Grappling,5,4,1,5,0,0,0,0,Grappling
+2015,ASOIF,Wrestling,Greco-Roman,Greco-Roman,828,371,457,734,94,9,4,217,Greco-Roman
+2015,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,42,40,2,41,1,2,0,1,Women's Freestyle
+2015,ASOIF,Wrestling,Wrestling,Wrestling,3550,1947,1603,3346,204,45,78,814,Wrestling
+2016,AIOWF,Biathlon,(single discipline),(single discipline),1688,710,978,1530,158,16,1,1668,-
+2016,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,628,132,496,521,107,4,0,614,Bobsleigh
+2016,AIOWF,Bobsleigh,Skeleton,Skeleton,178,43,135,156,22,2,0,146,Skeleton
+2016,AIOWF,Curling,(single discipline),(single discipline),224,154,70,224,0,0,0,81,-
+2016,AIOWF,Ice Hockey,(single discipline),(single discipline),3229,1689,1540,3062,167,36,7,1340,-
+2016,AIOWF,Luge,(single discipline),(single discipline),284,92,192,275,9,1,0,246,-
+2016,AIOWF,Skating,Figure Skating,Figure Skating,582,401,181,576,6,7,1,248,Figure Skating
+2016,AIOWF,Skating,Short Track,Short Track,1005,495,510,929,76,7,9,734,Short Track
+2016,AIOWF,Skating,Skating,Skating,17,14,3,17,0,0,0,1,Skating
+2016,AIOWF,Skating,Speed Skating,Speed Skating,699,258,441,620,79,0,3,537,Speed Skating
+2016,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,619,315,304,585,34,3,2,471,Speed Skating 1500m or less
+2016,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,655,372,283,577,78,10,2,476,Speed Skating greater than 1500m
+2016,AIOWF,Skating,Synchronized Skating,Synchronized Skating,34,23,11,34,0,0,0,1,Synchronized Skating
+2016,AIOWF,Skiing,Alpine,Alpine,1188,369,819,1060,128,2,4,793,Alpine
+2016,AIOWF,Skiing,Cross-Country,Cross-Country,2135,642,1493,1786,349,9,5,1838,Cross-Country
+2016,AIOWF,Skiing,Freestyle,Freestyle,319,171,148,311,8,0,1,203,Freestyle
+2016,AIOWF,Skiing,Nordic Combined,Nordic Combined,393,94,299,333,60,2,0,277,Nordic Combined
+2016,AIOWF,Skiing,Ski Jumping,Ski Jumping,282,127,155,267,15,0,0,131,Ski Jumping
+2016,AIOWF,Skiing,Skiing,Skiing,86,62,24,82,4,0,2,32,Skiing
+2016,AIOWF,Skiing,Slopestyle,Slopestyle,4,0,4,4,0,0,0,9,Slopestyle
+2016,AIOWF,Skiing,Snowboard,Snowboard,323,178,145,322,1,0,1,97,Snowboard
+2016,AIOWF,Skiing,Telemark,Telemark,8,0,8,8,0,0,0,2,Telemark
+2016,ASOIF,Aquatics,Aquatics,Aquatics,253,98,155,171,82,0,0,186,Aquatics
+2016,ASOIF,Aquatics,Diving,Diving,742,383,359,709,33,6,0,422,Diving
+2016,ASOIF,Aquatics,Open Water,Open Water,618,230,388,540,78,5,0,591,Open Water
+2016,ASOIF,Aquatics,Swimming,Swimming,4068,1689,2379,3666,402,36,16,2349,Swimming
+2016,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,757,285,472,663,94,9,2,684,Swimming Long Distance 800m or greater
+2016,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,3138,1220,1918,2777,361,23,1,3122,Swimming Middle Distance 200-400m
+2016,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,3119,1264,1855,2805,314,35,7,2931,Swimming Sprint 100m or less
+2016,ASOIF,Aquatics,Synchronized Swimming,Synchronized Swimming,404,118,286,389,15,0,0,217,Synchronized Swimming
+2016,ASOIF,Aquatics,Water Polo,Water Polo,2075,1039,1036,1943,132,31,5,970,Water Polo
+2016,ASOIF,Archery,Archery,Archery,766,490,276,766,0,4,1,112,Archery
+2016,ASOIF,Archery,Compound,Compound,43,36,7,43,0,1,0,2,Compound
+2016,ASOIF,Archery,Recurve,Recurve,138,69,69,138,0,3,0,27,Recurve
+2016,ASOIF,Athletics,Combined events,Combined events,964,431,533,840,124,11,1,892,Combined Events
+2016,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,902,859,43,817,85,7,5,382,Cross Country | Mountain Running
+2016,ASOIF,Athletics,Field (not split),Field,53,30,23,51,2,0,0,25,Field
+2016,ASOIF,Athletics,Jumps,Field,2862,1221,1641,2654,208,34,2,1990,High Jump (R) | Jumps
+2016,ASOIF,Athletics,Long distance (3000m or more),Long distance,7372,3834,3538,6716,656,93,21,8029,Long Distance 3000m or greater
+2016,ASOIF,Athletics,Marathon and road running,Long distance,1584,1247,337,1530,54,26,2,1008,Half Marathon | Marathon | Marathon Track and Field | Road Running | Ultra Running
+2016,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,2515,1034,1481,2197,318,17,7,2590,Middle Distance 800-1500m
+2016,ASOIF,Athletics,Not specified,Not specified,5176,2533,2643,4876,300,61,44,2187,Athletics
+2016,ASOIF,Athletics,Race walk,Long distance,620,94,526,541,79,7,0,618,Race Walk
+2016,ASOIF,Athletics,Sprint (400m or less),Sprint,5980,2425,3555,5230,750,74,11,5542,Sprint 400m or less
+2016,ASOIF,Athletics,Throws,Field,3257,1478,1779,2897,360,42,4,2495,Shot-put (R) | Throws
+2016,ASOIF,Athletics,Track (not split),Track (not split),148,125,23,141,7,1,0,39,Track
+2016,ASOIF,Badminton,(single discipline),(single discipline),1286,743,543,1252,34,6,2,432,-
+2016,ASOIF,Basketball,3 on,3 on,18,16,2,18,0,0,0,2,3 on 3
+2016,ASOIF,Basketball,Basketball,Basketball,5038,3531,1507,4962,76,50,11,870,Basketball
+2016,ASOIF,Basketball,Beach Basketball,Beach Basketball,23,11,12,23,0,1,0,2,Beach Basketball
+2016,ASOIF,Boxing,AIBA Pro Boxing,AIBA Pro Boxing,3,3,0,3,0,1,0,0,AIBA Pro Boxing
+2016,ASOIF,Boxing,AIBA WSB Boxing,AIBA WSB Boxing,53,26,27,40,13,1,0,80,AIBA WSB Boxing
+2016,ASOIF,Boxing,Boxing,Boxing,4713,2181,2532,4104,609,95,5,2879,Boxing
+2016,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,1885,651,1234,1686,199,27,11,1171,Canoe Kayak
+2016,ASOIF,Canoe,Canoe Polo,Canoe Polo,36,34,2,35,1,0,0,8,Canoe Polo
+2016,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,620,195,425,571,49,3,1,575,Canoe Slalom
+2016,ASOIF,Canoe,Freestyle,Freestyle,15,14,1,13,2,0,0,9,Freestyle
+2016,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,568,232,336,532,36,28,1,550,Long Distance 1000m
+2016,ASOIF,Canoe,Marathon,Marathon,56,52,4,56,0,0,0,27,Marathon
+2016,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,373,152,221,349,24,6,1,278,Middle Distance 500m
+2016,ASOIF,Canoe,Ocean Racing,Ocean Racing,5,4,1,5,0,0,0,1,Ocean Racing
+2016,ASOIF,Canoe,Sprint 200m,Sprint 200m,620,221,399,545,75,7,1,534,Sprint 200m
+2016,ASOIF,Canoe,Wildwater,Wildwater,18,9,9,18,0,0,0,3,Wildwater
+2016,ASOIF,Cycling,BMX,BMX,531,330,201,515,16,2,2,352,BMX
+2016,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,999,837,162,944,55,7,3,588,Cyclo-Cross
+2016,ASOIF,Cycling,Indoor cycling,Other,65,65,0,65,0,0,0,4,Artistic | Cycle-Ball
+2016,ASOIF,Cycling,Mountain bike,Mountain bike,2525,1813,712,2350,175,15,5,1696,Mountain Bike
+2016,ASOIF,Cycling,Not specified,Not specified,2304,1296,1008,2101,203,36,9,1358,Cycling
+2016,ASOIF,Cycling,Road,Road,13372,7407,5965,11883,1489,161,17,11066,Road
+2016,ASOIF,Cycling,Track (not split),Track,854,468,386,756,98,6,0,682,Track
+2016,ASOIF,Cycling,Track endurance,Track,1201,675,526,1076,125,15,0,1223,Track Endurance
+2016,ASOIF,Cycling,Track sprint,Track,1127,621,506,977,150,10,3,1008,Track Sprint
+2016,ASOIF,Cycling,Trials and bike handling,Other,154,153,1,154,0,0,0,13,Trials
+2016,ASOIF,Equestrian,Dressage,Dressage,155,80,75,155,0,1,0,63,Dressage
+2016,ASOIF,Equestrian,Driving,Driving,5,2,3,5,0,0,0,0,Driving
+2016,ASOIF,Equestrian,Endurance,Endurance,14,12,2,14,0,0,0,6,Endurance
+2016,ASOIF,Equestrian,Equestrian,Equestrian,103,61,42,100,3,0,0,32,Equestrian
+2016,ASOIF,Equestrian,Eventing,Eventing,137,49,88,137,0,1,0,93,Eventing
+2016,ASOIF,Equestrian,Jumping,Jumping,246,137,109,244,2,3,1,114,Jumping
+2016,ASOIF,Equestrian,Reining,Reining,7,7,0,7,0,0,0,1,Reining
+2016,ASOIF,Equestrian,Vaulting,Vaulting,4,0,4,4,0,0,0,6,Vaulting
+2016,ASOIF,Fencing,Epee,Epee,216,72,144,211,5,0,1,91,Epee
+2016,ASOIF,Fencing,Fencing,Fencing,942,626,316,928,14,6,5,308,Fencing
+2016,ASOIF,Fencing,Foil,Foil,242,94,148,239,3,1,0,84,Foil
+2016,ASOIF,Fencing,Sabre,Sabre,218,73,145,210,8,0,0,106,Sabre
+2016,ASOIF,Field Hockey,Field Hockey,Field Hockey,1618,743,875,1601,17,6,1,510,Field Hockey
+2016,ASOIF,Field Hockey,Indoor,Indoor,33,33,0,33,0,0,0,13,Indoor
+2016,ASOIF,Football,Beach Football,Beach Football,126,59,67,126,0,2,0,6,Beach Football
+2016,ASOIF,Football,Football,Football,32397,24537,7860,30676,1721,158,115,8939,Football
+2016,ASOIF,Football,Futsal,Futsal,704,582,122,696,8,8,0,124,Futsal
+2016,ASOIF,Golf,(single discipline),(single discipline),612,468,144,594,18,3,0,235,-
+2016,ASOIF,Gymnastics,Acrobatic,Acrobatic,40,19,21,40,0,0,0,7,Acrobatic
+2016,ASOIF,Gymnastics,Aerobic,Aerobic,75,53,22,73,2,0,0,10,Aerobic
+2016,ASOIF,Gymnastics,Artistic,Artistic,969,342,627,914,55,12,1,785,Artistic
+2016,ASOIF,Gymnastics,Gymnastics,Gymnastics,465,232,233,443,22,2,6,206,Gymnastics
+2016,ASOIF,Gymnastics,Rhythmic,Rhythmic,388,203,185,386,2,2,0,166,Rhythmic
+2016,ASOIF,Gymnastics,Trampoline,Trampoline,177,97,80,173,4,2,0,119,Trampoline
+2016,ASOIF,Gymnastics,Tumbling,Tumbling,9,9,0,9,0,0,0,1,Tumbling
+2016,ASOIF,Handball,Beach,Beach,136,54,82,136,0,0,0,18,Beach
+2016,ASOIF,Handball,Indoor,Indoor,3753,2089,1664,3582,171,16,2,1795,Indoor
+2016,ASOIF,Judo,(single discipline),(single discipline),4272,2221,2051,4085,187,49,11,2119,-
+2016,ASOIF,Modern Pentathlon,(single discipline),(single discipline),639,275,364,577,62,7,0,410,-
+2016,ASOIF,Rowing,(single discipline),(single discipline),4930,1459,3471,4564,366,30,9,4148,-
+2016,ASOIF,Rugby,Fifteens,Fifteens,4117,1413,2704,3705,412,46,21,2630,Fifteens
+2016,ASOIF,Rugby,Rugby Union,Rugby Union,1372,690,682,1265,107,20,10,684,Rugby Union
+2016,ASOIF,Rugby,Sevens,Sevens,1877,570,1307,1666,211,9,14,1923,Sevens
+2016,ASOIF,Sailing,470 crew,470 crew,40,24,16,40,0,0,0,7,470 crew
+2016,ASOIF,Sailing,49er crew,49er crew,12,9,3,12,0,0,0,0,49er crew
+2016,ASOIF,Sailing,49er helm,49er helm,2,0,2,2,0,0,0,0,49er helm
+2016,ASOIF,Sailing,49erFX,49erFX,25,14,11,25,0,0,0,5,49erFX
+2016,ASOIF,Sailing,Finn,Finn,13,5,8,13,0,0,0,2,Finn
+2016,ASOIF,Sailing,Laser,Laser,21,9,12,21,0,0,0,6,Laser
+2016,ASOIF,Sailing,Laser-R,Laser-R,17,6,11,16,1,0,0,1,Laser-R
+2016,ASOIF,Sailing,Laser-S,Laser-S,1,0,1,1,0,0,0,0,Laser-S
+2016,ASOIF,Sailing,NACRA 17,NACRA 17,17,10,7,17,0,0,0,0,NACRA 17
+2016,ASOIF,Sailing,RS:X,RS:X,21,3,18,21,0,0,0,4,RS:X
+2016,ASOIF,Sailing,Sailing,Sailing,697,234,463,684,13,6,1,378,Sailing
+2016,ASOIF,Sailing,Sonar,Sonar,4,2,2,4,0,0,0,4,Sonar
+2016,ASOIF,Sailing,Star,Star,6,6,0,6,0,0,0,6,Star
+2016,ASOIF,Shooting,Pistol,Pistol,173,111,62,170,3,1,1,94,Pistol
+2016,ASOIF,Shooting,Rifle,Rifle,227,143,84,224,3,2,0,123,Rifle
+2016,ASOIF,Shooting,Running Target,Running Target,13,12,1,13,0,0,0,0,Running Target
+2016,ASOIF,Shooting,Shooting,Shooting,1276,838,438,1270,6,4,0,171,Shooting
+2016,ASOIF,Shooting,Shotgun,Shotgun,122,68,54,122,0,1,0,107,Shotgun
+2016,ASOIF,Table Tennis,(single discipline),(single discipline),1037,498,539,1018,19,2,2,327,-
+2016,ASOIF,Taekwondo,Poomsae,Poomsae,39,24,15,37,2,1,0,16,Poomsae
+2016,ASOIF,Taekwondo,Sparring,Sparring,519,319,200,494,25,6,4,519,Sparring
+2016,ASOIF,Taekwondo,Taekwondo,Taekwondo,1158,756,402,1146,12,18,4,392,Taekwondo
+2016,ASOIF,Tennis,(single discipline),(single discipline),4544,2681,1863,3571,973,33,0,6138,-
+2016,ASOIF,Triathlon,Aquathlon,Aquathlon,22,19,3,22,0,1,0,4,Aquathlon
+2016,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,16,16,0,16,0,0,0,0,Cross Triathlon
+2016,ASOIF,Triathlon,Duathlon,Duathlon,176,144,32,172,4,0,1,109,Duathlon
+2016,ASOIF,Triathlon,Long Distance,Long Distance,14,6,8,13,1,0,0,13,Long Distance
+2016,ASOIF,Triathlon,Triathlon,Triathlon,3433,1872,1561,3102,331,33,5,2782,Triathlon
+2016,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,4,4,0,4,0,0,0,0,Winter Triathlon
+2016,ASOIF,Volleyball,Beach,Beach,870,444,426,811,59,5,1,511,Beach
+2016,ASOIF,Volleyball,Volleyball,Volleyball,3329,2055,1274,3223,106,26,4,1061,Volleyball
+2016,ASOIF,Weightlifting,(single discipline),(single discipline),8834,4129,4705,7712,1122,167,29,6309,-
+2016,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,29,21,8,29,0,0,0,7,Beach Wrestling
+2016,ASOIF,Wrestling,Freestyle,Freestyle,1061,511,550,970,91,27,2,1040,Freestyle
+2016,ASOIF,Wrestling,Grappling,Grappling,23,21,2,23,0,1,0,45,Grappling
+2016,ASOIF,Wrestling,Greco-Roman,Greco-Roman,784,360,424,721,63,16,1,703,Greco-Roman
+2016,ASOIF,Wrestling,Pankration,Pankration,36,36,0,18,18,6,0,74,Pankration
+2016,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,120,116,4,120,0,5,1,68,Traditional Wrestling
+2016,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,159,98,61,137,22,8,0,66,Women's Freestyle
+2016,ASOIF,Wrestling,Wrestling,Wrestling,2857,1315,1542,2672,185,72,17,1622,Wrestling
+2017,AIOWF,Biathlon,(single discipline),(single discipline),2343,839,1504,2027,316,1,1,2920,-
+2017,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,1110,214,896,978,132,5,1,1120,Bobsleigh
+2017,AIOWF,Bobsleigh,Skeleton,Skeleton,412,151,261,392,20,5,0,358,Skeleton
+2017,AIOWF,Curling,(single discipline),(single discipline),472,205,267,472,0,1,0,318,-
+2017,AIOWF,Ice Hockey,(single discipline),(single discipline),3992,1941,2051,3718,274,29,1,2256,-
+2017,AIOWF,Luge,(single discipline),(single discipline),488,122,366,468,20,2,0,503,-
+2017,AIOWF,Skating,Figure Skating,Figure Skating,867,457,410,841,26,3,0,587,Figure Skating
+2017,AIOWF,Skating,Short Track,Short Track,1501,451,1050,1327,174,0,0,1206,Short Track
+2017,AIOWF,Skating,Skating,Skating,9,0,9,9,0,0,0,0,Skating
+2017,AIOWF,Skating,Speed Skating,Speed Skating,3,0,3,3,0,0,0,3,Speed Skating
+2017,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,1403,584,819,1249,154,2,1,1557,Speed Skating 1500m or less
+2017,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,1229,423,806,1058,171,1,1,1345,Speed Skating greater than 1500m
+2017,AIOWF,Skating,Synchronized Skating,Synchronized Skating,101,29,72,98,3,0,0,46,Synchronized Skating
+2017,AIOWF,Skiing,Alpine,Alpine,1669,468,1201,1459,210,2,0,1137,Alpine
+2017,AIOWF,Skiing,Cross-Country,Cross-Country,2971,919,2052,2537,434,9,1,2836,Cross-Country
+2017,AIOWF,Skiing,Freestyle,Freestyle,1155,374,781,1102,53,1,0,790,Freestyle
+2017,AIOWF,Skiing,Nordic Combined,Nordic Combined,572,135,437,486,86,0,0,628,Nordic Combined
+2017,AIOWF,Skiing,Ski Jumping,Ski Jumping,504,156,348,475,29,0,3,217,Ski Jumping
+2017,AIOWF,Skiing,Skiing,Skiing,2,0,2,2,0,0,0,0,Skiing
+2017,AIOWF,Skiing,Snowboard,Snowboard,888,204,684,855,33,3,0,658,Snowboard
+2017,ASOIF,Aquatics,Aquatics,Aquatics,18,12,6,18,0,1,0,22,Aquatics
+2017,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,452,205,247,422,30,0,0,251,Artistic Swimming
+2017,ASOIF,Aquatics,Diving,Diving,846,474,372,802,44,5,0,454,Diving
+2017,ASOIF,Aquatics,Open Water,Open Water,947,427,520,762,185,6,0,960,Open Water
+2017,ASOIF,Aquatics,Swimming,Swimming,127,92,35,126,1,0,0,28,Swimming
+2017,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,1208,461,747,994,214,4,0,1135,Swimming Long Distance 800m or greater
+2017,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,4788,1878,2910,4063,725,13,1,4515,Swimming Middle Distance 200-400m
+2017,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,4819,1863,2956,4134,685,30,2,4385,Swimming Sprint 100m or less
+2017,ASOIF,Aquatics,Water Polo,Water Polo,1933,1055,878,1801,132,5,0,837,Water Polo
+2017,ASOIF,Archery,Archery,Archery,501,393,108,501,0,3,2,42,Archery
+2017,ASOIF,Archery,Compound,Compound,133,91,42,133,0,1,1,25,Compound
+2017,ASOIF,Archery,Recurve,Recurve,188,120,68,188,0,1,0,37,Recurve
+2017,ASOIF,Athletics,Combined events,Combined events,1287,568,719,1138,149,9,0,1008,Combined Events
+2017,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,645,550,95,621,24,5,0,447,Cross Country | Mountain Running
+2017,ASOIF,Athletics,Jumps,Field,3431,1411,2020,3017,414,14,0,2326,Jumps
+2017,ASOIF,Athletics,Long distance (3000m or more),Long distance,9776,5470,4306,8867,909,109,9,10133,Long Distance 3000m or greater
+2017,ASOIF,Athletics,Marathon and road running,Long distance,1229,892,337,1165,64,23,3,957,Half Marathon | Marathon | Marathon Track and Field | Road Running | Ultra Running
+2017,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,2913,1217,1696,2595,318,14,0,2767,Middle Distance 800-1500m
+2017,ASOIF,Athletics,Not specified,Not specified,447,345,102,444,3,4,0,280,Athletics
+2017,ASOIF,Athletics,Race walk,Long distance,595,260,335,550,45,7,0,447,Race Walk
+2017,ASOIF,Athletics,Sprint (400m or less),Sprint,6989,3039,3950,6113,876,67,5,5740,Sprint 400m or less
+2017,ASOIF,Athletics,Throws,Field,4166,1794,2372,3582,584,42,2,2794,Throws
+2017,ASOIF,Athletics,Track (not split),Track (not split),5,4,1,5,0,1,0,0,Track
+2017,ASOIF,Badminton,(single discipline),(single discipline),1372,776,596,1308,64,1,1,593,-
+2017,ASOIF,Basketball,3 on,3 on,83,78,5,81,2,1,0,23,3 on 3
+2017,ASOIF,Basketball,Basketball,Basketball,5614,3743,1871,5419,195,36,0,1350,Basketball
+2017,ASOIF,Boxing,(single discipline),(single discipline),4036,2217,1819,3702,334,75,2,2439,
+2017,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,29,21,8,28,1,0,0,6,Canoe Kayak
+2017,ASOIF,Canoe,Canoe Polo,Canoe Polo,57,39,18,55,2,0,0,17,Canoe Polo
+2017,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,772,322,450,685,87,3,0,598,Canoe Slalom
+2017,ASOIF,Canoe,Canoe Sprint (Flatwater),Canoe Sprint (Flatwater),5,4,1,5,0,0,0,3,Canoe Sprint (Flatwater) (R)
+2017,ASOIF,Canoe,Freestyle,Freestyle,104,57,47,99,5,1,0,65,Freestyle
+2017,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,914,267,647,781,133,6,0,718,Long Distance 1000m
+2017,ASOIF,Canoe,Marathon,Marathon,89,63,26,87,2,1,0,56,Marathon
+2017,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,900,298,602,810,90,4,0,577,Middle Distance 500m
+2017,ASOIF,Canoe,Ocean Racing,Ocean Racing,17,17,0,15,2,0,0,33,Ocean Racing
+2017,ASOIF,Canoe,Sprint 200m,Sprint 200m,979,359,620,851,128,9,1,606,Sprint 200m
+2017,ASOIF,Canoe,Wildwater,Wildwater,79,27,52,76,3,1,0,40,Wildwater
+2017,ASOIF,Cycling,BMX,BMX,565,345,220,543,22,8,0,375,BMX
+2017,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,1172,925,247,1101,71,12,0,896,Cyclo-Cross
+2017,ASOIF,Cycling,Indoor cycling,Other,65,61,4,65,0,2,0,8,Artistic | Cycle-Ball
+2017,ASOIF,Cycling,Mountain bike,Mountain bike,2693,1896,797,2429,264,22,1,2086,Mountain Bike
+2017,ASOIF,Cycling,Not specified,Not specified,480,422,58,477,3,3,0,114,Cycling
+2017,ASOIF,Cycling,Road,Road,14753,8168,6585,13001,1752,204,14,14937,Road
+2017,ASOIF,Cycling,Track (not split),Track,27,26,1,27,0,1,0,1,Track
+2017,ASOIF,Cycling,Track endurance,Track,1747,1006,741,1580,167,15,1,1620,Track Endurance
+2017,ASOIF,Cycling,Track sprint,Track,1984,1235,749,1740,244,13,2,1662,Track Sprint
+2017,ASOIF,Cycling,Trials and bike handling,Other,89,88,1,89,0,0,0,7,Trials
+2017,ASOIF,Equestrian,Dressage,Dressage,92,66,26,91,1,1,0,23,Dressage
+2017,ASOIF,Equestrian,Driving,Driving,1,0,1,1,0,0,0,0,Driving
+2017,ASOIF,Equestrian,Endurance,Endurance,48,36,12,48,0,1,0,13,Endurance
+2017,ASOIF,Equestrian,Equestrian,Equestrian,4,2,2,4,0,0,0,0,Equestrian
+2017,ASOIF,Equestrian,Eventing,Eventing,79,53,26,77,2,4,0,48,Eventing
+2017,ASOIF,Equestrian,Jumping,Jumping,162,115,47,157,5,0,0,49,Jumping
+2017,ASOIF,Equestrian,Vaulting,Vaulting,48,34,14,47,1,0,0,14,Vaulting
+2017,ASOIF,Fencing,Epee,Epee,565,297,268,557,8,1,0,133,Epee
+2017,ASOIF,Fencing,Fencing,Fencing,31,23,8,30,1,0,0,3,Fencing
+2017,ASOIF,Fencing,Foil,Foil,445,258,187,442,3,3,0,136,Foil
+2017,ASOIF,Fencing,Sabre,Sabre,488,287,201,476,12,2,0,132,Sabre
+2017,ASOIF,Field Hockey,Field Hockey,Field Hockey,1333,688,645,1277,56,7,0,611,Field Hockey
+2017,ASOIF,Field Hockey,Indoor,Indoor,143,96,47,141,2,1,0,62,Indoor
+2017,ASOIF,Football,Beach Football,Beach Football,92,71,21,92,0,1,0,24,Beach Football
+2017,ASOIF,Football,Football,Football,36158,26575,9583,34214,1944,159,12,16163,Football
+2017,ASOIF,Football,Futsal,Futsal,868,754,114,853,15,7,0,143,Futsal
+2017,ASOIF,Golf,(single discipline),(single discipline),389,322,67,384,5,4,2,87,-
+2017,ASOIF,Gymnastics,Acrobatic,Acrobatic,142,84,58,135,7,1,0,44,Acrobatic
+2017,ASOIF,Gymnastics,Aerobic,Aerobic,114,76,38,108,6,1,0,28,Aerobic
+2017,ASOIF,Gymnastics,Artistic,Artistic,1220,459,761,1153,67,7,0,725,Artistic
+2017,ASOIF,Gymnastics,Gymnastics,Gymnastics,14,13,1,14,0,0,0,0,Gymnastics
+2017,ASOIF,Gymnastics,Rhythmic,Rhythmic,413,246,167,401,12,5,0,156,Rhythmic
+2017,ASOIF,Gymnastics,Trampoline,Trampoline,271,163,108,259,12,1,0,116,Trampoline
+2017,ASOIF,Gymnastics,Tumbling,Tumbling,13,11,2,12,1,0,0,5,Tumbling
+2017,ASOIF,Handball,Beach,Beach,49,34,15,47,2,0,0,10,Beach
+2017,ASOIF,Handball,Indoor,Indoor,3456,2034,1422,3286,170,24,1,1410,Indoor
+2017,ASOIF,Judo,(single discipline),(single discipline),3968,2114,1854,3783,185,53,3,1918,-
+2017,ASOIF,Modern Pentathlon,(single discipline),(single discipline),588,328,260,561,27,2,1,242,-
+2017,ASOIF,Rowing,(single discipline),(single discipline),4417,1532,2885,3914,503,23,0,3854,-
+2017,ASOIF,Rugby,Fifteens,Fifteens,5763,2056,3707,5005,758,64,3,3647,Fifteens
+2017,ASOIF,Rugby,Rugby Union,Rugby Union,85,73,12,85,0,3,0,7,Rugby Union
+2017,ASOIF,Rugby,Sevens,Sevens,1783,615,1168,1555,228,11,0,1778,Sevens
+2017,ASOIF,Sailing,470 crew,470 crew,4,0,4,4,0,0,0,0,470 crew
+2017,ASOIF,Sailing,470 helm,470 helm,3,0,3,3,0,0,0,0,470 helm
+2017,ASOIF,Sailing,49er crew,49er crew,5,0,5,4,1,0,0,9,49er crew
+2017,ASOIF,Sailing,49er helm,49er helm,1,0,1,1,0,0,0,0,49er helm
+2017,ASOIF,Sailing,49erFX,49erFX,5,1,4,5,0,0,0,2,49erFX
+2017,ASOIF,Sailing,Laser,Laser,19,17,2,18,1,0,0,3,Laser
+2017,ASOIF,Sailing,Laser-R,Laser-R,18,10,8,17,1,1,0,4,Laser-R
+2017,ASOIF,Sailing,Laser-S,Laser-S,6,6,0,6,0,0,0,0,Laser-S
+2017,ASOIF,Sailing,Match Racing,Match Racing,3,3,0,3,0,0,0,0,Match Racing
+2017,ASOIF,Sailing,NACRA 17,NACRA 17,2,0,2,2,0,0,0,0,NACRA 17
+2017,ASOIF,Sailing,RS:X,RS:X,25,4,21,25,0,0,0,5,RS:X
+2017,ASOIF,Sailing,Sailing,Sailing,476,304,172,465,11,2,0,166,Sailing
+2017,ASOIF,Shooting,Pistol,Pistol,199,172,27,199,0,0,0,10,Pistol
+2017,ASOIF,Shooting,Rifle,Rifle,234,199,35,234,0,0,0,28,Rifle
+2017,ASOIF,Shooting,Running Target,Running Target,15,15,0,15,0,0,0,0,Running Target
+2017,ASOIF,Shooting,Shooting,Shooting,872,662,210,871,1,9,1,67,Shooting
+2017,ASOIF,Shooting,Shotgun,Shotgun,213,192,21,213,0,4,0,32,Shotgun
+2017,ASOIF,Shooting,Target sprint,Target sprint,8,8,0,8,0,0,0,1,Target sprint
+2017,ASOIF,Table Tennis,(single discipline),(single discipline),842,514,328,819,23,3,1,212,-
+2017,ASOIF,Taekwondo,Poomsae,Poomsae,153,107,46,152,1,2,1,26,Poomsae
+2017,ASOIF,Taekwondo,Sparring,Sparring,1608,994,614,1535,73,8,2,743,Sparring
+2017,ASOIF,Taekwondo,Taekwondo,Taekwondo,223,196,27,223,0,2,0,64,Taekwondo
+2017,ASOIF,Tennis,(single discipline),(single discipline),5959,4019,1940,4712,1247,31,2,9146,-
+2017,ASOIF,Triathlon,Aquathlon,Aquathlon,11,11,0,11,0,1,0,2,Aquathlon
+2017,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,17,14,3,17,0,1,0,25,Cross Triathlon
+2017,ASOIF,Triathlon,Duathlon,Duathlon,194,186,8,192,2,3,0,159,Duathlon
+2017,ASOIF,Triathlon,Long Distance,Long Distance,48,24,24,43,5,1,0,60,Long Distance
+2017,ASOIF,Triathlon,Triathlon,Triathlon,3400,2029,1371,3068,332,18,3,2965,Triathlon
+2017,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,11,11,0,11,0,0,0,7,Winter Triathlon
+2017,ASOIF,Volleyball,Beach,Beach,680,414,266,625,55,4,0,434,Beach
+2017,ASOIF,Volleyball,Hall,Hall,18,7,11,13,5,0,0,16,Hall (R)
+2017,ASOIF,Volleyball,Volleyball,Volleyball,3684,2255,1429,3533,151,17,1,1041,Volleyball
+2017,ASOIF,Weightlifting,(single discipline),(single discipline),10570,4980,5590,8981,1589,155,14,9725,-
+2017,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,10,10,0,10,0,0,0,0,Beach Wrestling
+2017,ASOIF,Wrestling,Freestyle,Freestyle,869,427,442,812,57,14,1,630,Freestyle
+2017,ASOIF,Wrestling,Grappling,Grappling,21,17,4,21,0,2,0,9,Grappling
+2017,ASOIF,Wrestling,Greco-Roman,Greco-Roman,828,413,415,781,47,11,0,446,Greco-Roman
+2017,ASOIF,Wrestling,Pankration,Pankration,10,10,0,10,0,1,0,15,Pankration
+2017,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,197,155,42,197,0,9,0,16,Traditional Wrestling
+2017,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,340,186,154,326,14,1,0,143,Women's Freestyle
+2017,ASOIF,Wrestling,Wrestling,Wrestling,2603,1287,1316,2359,244,43,1,1238,Wrestling
+2018,AIOWF,Biathlon,(single discipline),(single discipline),3133,926,2207,2321,812,5,0,4787,-
+2018,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,1075,251,824,897,178,8,1,969,Bobsleigh
+2018,AIOWF,Bobsleigh,Skeleton,Skeleton,382,169,213,339,43,3,0,291,Skeleton
+2018,AIOWF,Curling,(single discipline),(single discipline),390,212,178,390,0,6,0,145,-
+2018,AIOWF,Ice Hockey,(single discipline),(single discipline),4085,1910,2175,3721,364,34,1,2472,-
+2018,AIOWF,Luge,(single discipline),(single discipline),577,158,419,536,41,3,0,545,-
+2018,AIOWF,Skating,Figure Skating,Figure Skating,812,435,377,735,77,4,0,653,Figure Skating
+2018,AIOWF,Skating,Short Track,Short Track,1168,475,693,997,171,2,1,1149,Short Track
+2018,AIOWF,Skating,Skating,Skating,23,14,9,23,0,1,0,0,Skating
+2018,AIOWF,Skating,Speed Skating,Speed Skating,26,25,1,26,0,0,0,0,Speed Skating
+2018,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,1195,597,598,1068,127,2,0,1105,Speed Skating 1500m or less
+2018,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,1269,571,698,1072,197,1,0,1372,Speed Skating greater than 1500m
+2018,AIOWF,Skating,Synchronized Skating,Synchronized Skating,19,18,1,19,0,0,0,3,Synchronized Skating
+2018,AIOWF,Skiing,Alpine,Alpine,1663,481,1182,1447,216,3,0,1201,Alpine
+2018,AIOWF,Skiing,Cross-Country,Cross-Country,2916,1034,1882,2389,527,7,0,3002,Cross-Country
+2018,AIOWF,Skiing,Freestyle,Freestyle,752,265,487,695,57,2,0,749,Freestyle
+2018,AIOWF,Skiing,Nordic Combined,Nordic Combined,499,169,330,413,86,1,0,449,Nordic Combined
+2018,AIOWF,Skiing,Ski Jumping,Ski Jumping,422,110,312,395,27,0,1,170,Ski Jumping
+2018,AIOWF,Skiing,Slopestyle,Slopestyle,1,0,1,1,0,0,0,0,Slopestyle
+2018,AIOWF,Skiing,Snowboard,Snowboard,665,267,398,633,32,2,0,400,Snowboard
+2018,ASOIF,Aquatics,Aquatics,Aquatics,40,0,40,40,0,0,0,1,Aquatics
+2018,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,590,187,403,548,42,0,0,359,Artistic Swimming
+2018,ASOIF,Aquatics,Diving,Diving,822,357,465,766,56,2,0,391,Diving
+2018,ASOIF,Aquatics,Open Water,Open Water,832,402,430,731,101,3,0,792,Open Water
+2018,ASOIF,Aquatics,Swimming,Swimming,88,71,17,86,2,1,0,11,Swimming
+2018,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,1214,522,692,1069,145,5,0,1031,Swimming Long Distance 800m or greater
+2018,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,4515,1831,2684,4070,445,25,1,3581,Swimming Middle Distance 200-400m
+2018,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,4468,2159,2309,4035,433,31,1,3195,Swimming Sprint 100m or less
+2018,ASOIF,Aquatics,Water Polo,Water Polo,1911,1000,911,1791,120,10,3,717,Water Polo
+2018,ASOIF,Archery,Archery,Archery,713,485,228,710,3,2,0,102,Archery
+2018,ASOIF,Archery,Bow without Sight,Bow without Sight,3,3,0,3,0,0,0,1,Bow without Sight
+2018,ASOIF,Archery,Compound,Compound,139,84,55,139,0,1,0,34,Compound
+2018,ASOIF,Archery,Recurve,Recurve,217,104,113,217,0,1,0,29,Recurve
+2018,ASOIF,Athletics,Combined events,Combined events,1134,513,621,988,146,4,0,1065,Combined Events
+2018,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,96,88,8,94,2,0,0,51,Cross Country | Mountain Running
+2018,ASOIF,Athletics,Jumps,Field,3619,1714,1905,3285,334,16,2,2731,Jumps
+2018,ASOIF,Athletics,Long distance (3000m or more),Long distance,12290,7426,4864,11411,879,108,27,10665,Long Distance 3000m or greater
+2018,ASOIF,Athletics,Marathon and road running,Long distance,269,238,31,259,10,5,0,201,Half Marathon | Marathon | Road Running | Ultra Running
+2018,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,3352,1518,1834,3073,279,29,1,2882,Middle Distance 800-1500m
+2018,ASOIF,Athletics,Not specified,Not specified,186,90,96,180,6,1,0,37,Athletics
+2018,ASOIF,Athletics,Race walk,Long distance,88,45,43,79,9,0,0,77,Race Walk
+2018,ASOIF,Athletics,Sprint (400m or less),Sprint,7131,3273,3858,6400,731,49,6,6020,Sprint 400m or less
+2018,ASOIF,Athletics,Throws,Field,4143,1889,2254,3589,554,30,8,3117,Discus Throwing (R) | Shot-put (R) | Throws
+2018,ASOIF,Athletics,Track (not split),Track (not split),1,1,0,1,0,0,0,0,Track
+2018,ASOIF,Badminton,(single discipline),(single discipline),2008,949,1059,1765,243,1,1,963,-
+2018,ASOIF,Basketball,3 on,3 on,198,76,122,194,4,2,0,135,3 on 3
+2018,ASOIF,Basketball,Basketball,Basketball,5538,3410,2128,5249,289,41,1,2126,Basketball
+2018,ASOIF,Boxing,AIBA WSB Boxing,AIBA WSB Boxing,62,30,32,61,1,3,0,26,AIBA WSB Boxing
+2018,ASOIF,Boxing,Boxing,Boxing,4490,2303,2187,4192,298,67,6,2369,Boxing
+2018,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,55,11,44,46,9,0,0,19,Canoe Kayak
+2018,ASOIF,Canoe,Canoe Polo,Canoe Polo,81,43,38,75,6,3,0,79,Canoe Polo
+2018,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,972,372,600,871,101,3,0,727,Canoe Slalom
+2018,ASOIF,Canoe,Freestyle,Freestyle,44,19,25,39,5,2,1,35,Freestyle
+2018,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,1069,417,652,951,118,5,1,813,Long Distance 1000m
+2018,ASOIF,Canoe,Marathon,Marathon,137,83,54,119,18,2,0,71,Marathon
+2018,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,1208,450,758,1059,149,5,1,643,Middle Distance 500m
+2018,ASOIF,Canoe,Ocean Racing,Ocean Racing,7,7,0,6,1,0,0,7,Ocean Racing
+2018,ASOIF,Canoe,Sprint 200m,Sprint 200m,1320,367,953,1141,179,7,1,1000,Sprint 200m
+2018,ASOIF,Canoe,Stand-Up Paddling,Stand-Up Paddling,1,1,0,1,0,0,0,0,Stand-Up Paddling
+2018,ASOIF,Canoe,Wildwater,Wildwater,20,14,6,17,3,0,0,13,Wildwater
+2018,ASOIF,Cycling,BMX,BMX,694,402,292,644,50,2,0,407,BMX
+2018,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,1138,856,282,1033,105,9,0,901,Cyclo-Cross
+2018,ASOIF,Cycling,Indoor cycling,Other,37,29,8,36,1,2,0,10,Artistic | Cycle-Ball
+2018,ASOIF,Cycling,Mountain bike,Mountain bike,3023,2104,919,2727,296,48,1,2144,Mountain Bike
+2018,ASOIF,Cycling,Not specified,Not specified,297,257,40,284,13,4,0,78,Cycling
+2018,ASOIF,Cycling,Road,Road,15774,8311,7463,13840,1934,204,20,16780,Road
+2018,ASOIF,Cycling,Track (not split),Track,33,30,3,33,0,1,0,18,Track
+2018,ASOIF,Cycling,Track endurance,Track,2054,1140,914,1793,261,16,2,2134,Track Endurance
+2018,ASOIF,Cycling,Track sprint,Track,2214,1161,1053,1963,251,20,1,1519,Track Sprint
+2018,ASOIF,Cycling,Trials and bike handling,Other,127,125,2,125,2,1,0,24,Trials
+2018,ASOIF,Equestrian,Dressage,Dressage,117,70,47,115,2,3,0,25,Dressage
+2018,ASOIF,Equestrian,Driving,Driving,19,14,5,19,0,1,0,0,Driving
+2018,ASOIF,Equestrian,Endurance,Endurance,24,19,5,24,0,0,0,9,Endurance
+2018,ASOIF,Equestrian,Equestrian,Equestrian,78,28,50,78,0,1,0,0,Equestrian
+2018,ASOIF,Equestrian,Eventing,Eventing,151,73,78,146,5,3,0,111,Eventing
+2018,ASOIF,Equestrian,Jumping,Jumping,261,166,95,256,5,5,0,150,Jumping
+2018,ASOIF,Equestrian,Reining,Reining,12,10,2,12,0,0,0,0,Reining
+2018,ASOIF,Equestrian,Vaulting,Vaulting,49,37,12,49,0,1,0,37,Vaulting
+2018,ASOIF,Fencing,Epee,Epee,634,336,298,615,19,3,1,200,Epee
+2018,ASOIF,Fencing,Fencing,Fencing,38,10,28,38,0,0,0,1,Fencing
+2018,ASOIF,Fencing,Foil,Foil,490,253,237,463,27,1,1,163,Foil
+2018,ASOIF,Fencing,Sabre,Sabre,484,240,244,461,23,0,0,140,Sabre
+2018,ASOIF,Field Hockey,Field Hockey,Field Hockey,1809,714,1095,1716,93,18,1,626,Field Hockey
+2018,ASOIF,Field Hockey,Indoor,Indoor,78,73,5,73,5,0,0,35,Indoor
+2018,ASOIF,Football,Beach Football,Beach Football,79,63,16,75,4,2,0,25,Beach Football
+2018,ASOIF,Football,Football,Football,37729,25050,12679,34154,3575,118,18,18996,Football
+2018,ASOIF,Football,Futsal,Futsal,785,625,160,756,29,5,0,177,Futsal
+2018,ASOIF,Golf,(single discipline),(single discipline),452,329,123,433,19,5,0,132,-
+2018,ASOIF,Gymnastics,Acrobatic,Acrobatic,154,76,78,138,16,1,0,67,Acrobatic
+2018,ASOIF,Gymnastics,Aerobic,Aerobic,121,70,51,114,7,1,0,33,Aerobic
+2018,ASOIF,Gymnastics,Artistic,Artistic,1548,552,996,1428,120,5,1,918,Artistic
+2018,ASOIF,Gymnastics,Gymnastics,Gymnastics,36,17,19,36,0,0,0,1,Gymnastics
+2018,ASOIF,Gymnastics,Parkour,Parkour,5,5,0,5,0,0,0,0,Parkour
+2018,ASOIF,Gymnastics,Rhythmic,Rhythmic,509,259,250,489,20,2,0,188,Rhythmic
+2018,ASOIF,Gymnastics,TeamGym,TeamGym,12,12,0,12,0,0,0,0,TeamGym
+2018,ASOIF,Gymnastics,Trampoline,Trampoline,346,162,184,328,18,0,0,164,Trampoline
+2018,ASOIF,Gymnastics,Tumbling,Tumbling,6,2,4,5,1,0,0,4,Tumbling
+2018,ASOIF,Handball,Beach,Beach,172,85,87,167,5,3,0,40,Beach
+2018,ASOIF,Handball,Indoor,Indoor,3687,2046,1641,3521,166,37,1,1286,Indoor
+2018,ASOIF,Judo,Judo,Judo,5067,2626,2441,4798,269,47,4,0,Judo
+2018,ASOIF,Modern Pentathlon,Biathle,Biathle,4,4,0,4,0,0,0,0,Biathle
+2018,ASOIF,Modern Pentathlon,Modern Pentathlon,Modern Pentathlon,862,397,465,817,45,2,0,0,Modern Pentathlon
+2018,ASOIF,Rowing,Beach Sprint,Beach Sprint,3,0,3,3,0,0,0,5,Beach Sprint
+2018,ASOIF,Rowing,Rowing,Rowing,4933,1647,3286,4408,525,28,3,2980,Rowing
+2018,ASOIF,Rugby,Fifteens,Fifteens,5684,2163,3521,5066,618,50,4,3256,Fifteens
+2018,ASOIF,Rugby,Rugby Union,Rugby Union,88,27,61,88,0,2,0,5,Rugby Union
+2018,ASOIF,Rugby,Sevens,Sevens,2246,765,1481,2033,213,9,1,1948,Sevens
+2018,ASOIF,Sailing,470 crew,470 crew,21,8,13,20,1,0,0,4,470 crew
+2018,ASOIF,Sailing,470 helm,470 helm,7,2,5,7,0,0,0,0,470 helm
+2018,ASOIF,Sailing,49er crew,49er crew,8,5,3,8,0,0,0,2,49er crew
+2018,ASOIF,Sailing,49er helm,49er helm,1,0,1,1,0,0,0,2,49er helm
+2018,ASOIF,Sailing,49erFX,49erFX,13,7,6,12,1,0,0,4,49erFX
+2018,ASOIF,Sailing,Finn,Finn,19,9,10,17,2,0,0,5,Finn
+2018,ASOIF,Sailing,Laser,Laser,21,8,13,19,2,0,0,18,Laser
+2018,ASOIF,Sailing,Laser-R,Laser-R,26,15,11,25,1,0,0,6,Laser-R
+2018,ASOIF,Sailing,Laser-S,Laser-S,4,2,2,4,0,0,0,3,Laser-S
+2018,ASOIF,Sailing,NACRA 17,NACRA 17,9,5,4,9,0,0,0,2,NACRA 17
+2018,ASOIF,Sailing,RS:X,RS:X,41,14,27,37,4,0,0,13,RS:X
+2018,ASOIF,Sailing,Sailing,Sailing,530,214,316,511,19,3,0,161,Sailing
+2018,ASOIF,Shooting,Pistol,Pistol,359,298,61,358,1,3,2,69,Pistol
+2018,ASOIF,Shooting,Rifle,Rifle,403,320,83,401,2,5,0,86,Rifle
+2018,ASOIF,Shooting,Running Target,Running Target,40,36,4,40,0,0,0,0,Running Target
+2018,ASOIF,Shooting,Shooting,Shooting,868,543,325,868,0,15,0,16,Shooting
+2018,ASOIF,Shooting,Shotgun,Shotgun,274,233,41,274,0,3,0,60,Shotgun
+2018,ASOIF,Shooting,Target sprint,Target sprint,5,5,0,5,0,0,0,0,Target sprint
+2018,ASOIF,Table Tennis,(single discipline),(single discipline),910,481,429,857,53,3,0,321,-
+2018,ASOIF,Taekwondo,Poomsae,Poomsae,179,118,61,175,4,2,0,54,Poomsae
+2018,ASOIF,Taekwondo,Sparring,Sparring,2117,1257,860,1998,119,18,3,1097,Sparring
+2018,ASOIF,Taekwondo,Taekwondo,Taekwondo,134,20,114,132,2,0,0,15,Taekwondo
+2018,ASOIF,Tennis,(single discipline),(single discipline),6643,4267,2376,5638,1005,40,3,9174,-
+2018,ASOIF,Triathlon,Aquathlon,Aquathlon,41,41,0,41,0,1,0,10,Aquathlon
+2018,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,31,27,4,30,1,0,0,23,Cross Triathlon
+2018,ASOIF,Triathlon,Duathlon,Duathlon,137,112,25,136,1,2,0,77,Duathlon
+2018,ASOIF,Triathlon,Long Distance,Long Distance,38,25,13,35,3,2,0,23,Long Distance
+2018,ASOIF,Triathlon,Triathlon,Triathlon,3981,2273,1708,3493,488,37,2,3862,Triathlon
+2018,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,16,16,0,16,0,0,0,0,Winter Triathlon
+2018,ASOIF,Volleyball,Beach,Beach,836,459,377,735,101,2,0,708,Beach
+2018,ASOIF,Volleyball,Hall,Hall,5,3,2,3,2,0,0,7,Hall (R)
+2018,ASOIF,Volleyball,Volleyball,Volleyball,3343,2044,1299,3116,227,34,3,1361,Volleyball
+2018,ASOIF,Weightlifting,(single discipline),(single discipline),13544,5675,7869,11506,2038,205,13,11971,-
+2018,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,8,7,1,8,0,0,0,0,Beach Wrestling
+2018,ASOIF,Wrestling,Freestyle,Freestyle,1386,712,674,1298,88,15,0,928,Freestyle
+2018,ASOIF,Wrestling,Grappling,Grappling,41,30,11,41,0,1,0,44,Grappling
+2018,ASOIF,Wrestling,Greco-Roman,Greco-Roman,1204,605,599,1099,105,21,0,655,Greco-Roman
+2018,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,350,291,59,335,15,14,1,131,Traditional Wrestling
+2018,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,366,202,164,349,17,3,0,135,Women's Freestyle
+2018,ASOIF,Wrestling,Wrestling,Wrestling,2409,1084,1325,2181,228,22,1,1247,Wrestling
+2019,AIOWF,Biathlon,(single discipline),(single discipline),2896,976,1920,2432,464,4,1,3737,-
+2019,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,851,202,649,760,91,2,1,1002,Bobsleigh
+2019,AIOWF,Bobsleigh,Skeleton,Skeleton,366,122,244,328,38,0,0,367,Skeleton
+2019,AIOWF,Curling,(single discipline),(single discipline),336,206,130,336,0,4,2,135,-
+2019,AIOWF,Ice Hockey,(single discipline),(single discipline),4235,2053,2182,3764,471,21,2,2394,-
+2019,AIOWF,Luge,(single discipline),(single discipline),511,128,383,456,55,1,0,451,-
+2019,AIOWF,Skating,Figure Skating,Figure Skating,638,381,257,620,18,5,0,277,Figure Skating
+2019,AIOWF,Skating,Short Track,Short Track,1245,642,603,1110,135,2,1,817,Short Track
+2019,AIOWF,Skating,Short Track (1500m or less),Short Track (1500m or less),2,0,2,2,0,0,0,0,Short Track (1500m or less) (R)
+2019,AIOWF,Skating,Skating,Skating,10,10,0,9,1,0,0,4,Skating
+2019,AIOWF,Skating,Speed Skating,Speed Skating,5,5,0,5,0,0,0,0,Speed Skating
+2019,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,1203,604,599,1072,131,1,1,1092,Speed Skating 1500m or less
+2019,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,1041,516,525,934,107,2,1,883,Speed Skating greater than 1500m
+2019,AIOWF,Skating,Synchronized Skating,Synchronized Skating,30,30,0,28,2,0,0,15,Synchronized Skating
+2019,AIOWF,Skiing,Alpine,Alpine,1478,472,1006,1277,201,2,0,1340,Alpine
+2019,AIOWF,Skiing,Cross-Country,Cross-Country,2797,979,1818,2297,500,8,0,2942,Cross-Country
+2019,AIOWF,Skiing,Freestyle,Freestyle,588,249,339,571,17,0,0,383,Freestyle
+2019,AIOWF,Skiing,Nordic Combined,Nordic Combined,474,126,348,384,90,0,0,528,Nordic Combined
+2019,AIOWF,Skiing,Ski Jumping,Ski Jumping,372,145,227,348,24,0,1,180,Ski Jumping
+2019,AIOWF,Skiing,Snowboard,Snowboard,568,287,281,550,18,1,0,269,Snowboard
+2019,ASOIF,Aquatics,Aquatics,Aquatics,34,31,3,31,3,1,0,3,Aquatics
+2019,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,790,243,547,634,156,3,0,668,Artistic Swimming
+2019,ASOIF,Aquatics,Diving,Diving,1063,477,586,998,65,3,3,730,Diving
+2019,ASOIF,Aquatics,Open Water,Open Water,1000,439,561,825,175,1,0,1061,Open Water
+2019,ASOIF,Aquatics,Swimming,Swimming,13,3,10,11,2,0,0,14,Swimming
+2019,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,1470,596,874,1193,277,8,0,1575,Swimming Long Distance 800m or greater
+2019,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,5220,1989,3231,4306,914,24,3,5535,Swimming Middle Distance 200-400m
+2019,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,5619,2334,3285,4651,968,33,2,5801,Swimming Sprint 100m or less
+2019,ASOIF,Aquatics,Water Polo,Water Polo,1982,976,1006,1763,219,6,4,1282,Water Polo
+2019,ASOIF,Archery,Archery,Archery,575,364,211,575,0,2,0,57,Archery
+2019,ASOIF,Archery,Compound,Compound,189,143,46,189,0,3,0,23,Compound
+2019,ASOIF,Archery,Recurve,Recurve,291,183,108,291,0,1,0,57,Recurve
+2019,ASOIF,Athletics,Combined events,Combined events,1161,502,659,1033,128,0,1,1018,Combined Events
+2019,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,54,54,0,54,0,0,0,21,Cross Country | Mountain Running
+2019,ASOIF,Athletics,Jumps,Field,3980,1864,2116,3640,340,27,4,2759,High Jump (R) | Jumps
+2019,ASOIF,Athletics,Long distance (3000m or more),Long distance,13100,7601,5499,12336,764,108,35,10450,Long Distance 3000m and greater | Long Distance 3000m or greater
+2019,ASOIF,Athletics,Marathon and road running,Long distance,70,66,4,70,0,2,0,42,Half Marathon | Marathon | Road Running | Ultra Running
+2019,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,3574,1620,1954,3294,280,30,5,3088,Middle Distance 800-1500m
+2019,ASOIF,Athletics,Not specified,Not specified,49,34,15,49,0,1,0,15,Athletics
+2019,ASOIF,Athletics,Race walk,Long distance,19,11,8,19,0,0,0,2,Race Walk
+2019,ASOIF,Athletics,Sprint (400m or less),Sprint,8119,3668,4451,7372,747,51,10,6598,Sprint 400m or less
+2019,ASOIF,Athletics,Throws,Field,4448,2076,2372,3991,457,34,6,3208,Discus Throwing (R) | Shot-put (R) | Throws
+2019,ASOIF,Athletics,Track (not split),Track (not split),2,2,0,2,0,0,0,0,Track
+2019,ASOIF,Badminton,(single discipline),(single discipline),2171,990,1181,1818,353,5,1,1228,-
+2019,ASOIF,Basketball,3 on,3 on,379,197,182,344,35,1,0,155,3 on 3
+2019,ASOIF,Basketball,Basketball,Basketball,5437,3188,2249,5082,355,35,7,2386,Basketball
+2019,ASOIF,Basketball,Beach Basketball,Beach Basketball,6,5,1,5,1,0,0,2,Beach Basketball
+2019,ASOIF,Boxing,(single discipline),(single discipline),4145,1616,2529,3842,303,54,5,2520,-
+2019,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,1,1,0,1,0,0,0,0,Canoe Kayak
+2019,ASOIF,Canoe,Canoe Polo,Canoe Polo,65,42,23,61,4,1,0,34,Canoe Polo
+2019,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,883,348,535,748,135,1,0,644,Canoe Slalom
+2019,ASOIF,Canoe,Canoe Sprint (Flatwater),Canoe Sprint (Flatwater),1,0,1,1,0,0,0,0,Canoe Sprint (Flatwater) (R)
+2019,ASOIF,Canoe,Dragon Boat,Dragon Boat,19,18,1,18,1,0,0,2,Dragon Boat
+2019,ASOIF,Canoe,Freestyle,Freestyle,100,82,18,90,10,2,1,83,Freestyle
+2019,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,1125,456,669,1033,92,7,1,681,Long Distance 1000m
+2019,ASOIF,Canoe,Marathon,Marathon,100,79,21,95,5,1,0,40,Marathon
+2019,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,1640,459,1181,1401,239,7,1,1120,Middle Distance 500m
+2019,ASOIF,Canoe,Ocean Racing,Ocean Racing,27,26,1,27,0,0,0,19,Ocean Racing
+2019,ASOIF,Canoe,Sprint 200m,Sprint 200m,1047,404,643,942,105,8,3,703,Sprint 200m
+2019,ASOIF,Canoe,Stand-Up Paddling,Stand-Up Paddling,2,2,0,2,0,0,0,0,Stand-Up Paddling
+2019,ASOIF,Canoe,Wildwater,Wildwater,58,49,9,57,1,2,0,22,Wildwater
+2019,ASOIF,Cycling,BMX,BMX,872,481,391,828,44,2,1,615,BMX
+2019,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,1012,796,216,959,53,3,1,616,Cyclo-Cross
+2019,ASOIF,Cycling,Indoor cycling,Other,44,37,7,44,0,0,0,18,"Artistic | Cycle-Ball | Indoor (Artistic, Cycle Ball) (R)"
+2019,ASOIF,Cycling,Mountain bike,Mountain bike,2995,2159,836,2759,236,42,3,2080,Mountain Bike | Mountain Bike - Cross Country | Mountain Bike - Down Hill
+2019,ASOIF,Cycling,Not specified,Not specified,44,3,41,44,0,2,0,4,Cycling
+2019,ASOIF,Cycling,Road,Road,15066,7904,7162,13509,1557,166,13,15381,Road
+2019,ASOIF,Cycling,Track (not split),Track,14,10,4,14,0,0,1,3,Track
+2019,ASOIF,Cycling,Track endurance,Track,2226,1137,1089,1984,242,5,3,1951,Track Endurance
+2019,ASOIF,Cycling,Track sprint,Track,2211,1135,1076,1970,241,22,2,1516,Keirin (R) | Track Sprint
+2019,ASOIF,Cycling,Trials and bike handling,Other,93,93,0,88,5,1,0,35,Trials
+2019,ASOIF,Equestrian,Dressage,Dressage,189,89,100,189,0,1,2,48,Dressage
+2019,ASOIF,Equestrian,Driving,Driving,3,2,1,3,0,1,0,0,Driving
+2019,ASOIF,Equestrian,Endurance,Endurance,27,21,6,27,0,0,0,3,Endurance
+2019,ASOIF,Equestrian,Equestrian,Equestrian,3,2,1,3,0,0,0,0,Equestrian
+2019,ASOIF,Equestrian,Eventing,Eventing,187,78,109,181,6,1,2,101,Eventing
+2019,ASOIF,Equestrian,Jumping,Jumping,316,195,121,305,11,10,0,192,Jumping
+2019,ASOIF,Equestrian,Vaulting,Vaulting,8,4,4,7,1,0,0,3,Vaulting
+2019,ASOIF,Fencing,Epee,Epee,675,364,311,642,33,7,2,252,Epee
+2019,ASOIF,Fencing,Fencing,Fencing,2,2,0,2,0,0,0,0,Fencing
+2019,ASOIF,Fencing,Foil,Foil,618,345,273,603,15,5,2,207,Foil
+2019,ASOIF,Fencing,Sabre,Sabre,629,332,297,611,18,3,1,269,Sabre
+2019,ASOIF,Field Hockey,Field Hockey,Field Hockey,1582,736,846,1491,91,5,5,751,Field Hockey
+2019,ASOIF,Field Hockey,Indoor,Indoor,55,40,15,55,0,0,0,15,Indoor
+2019,ASOIF,Football,Beach Football,Beach Football,492,340,152,470,22,10,3,118,Beach Football
+2019,ASOIF,Football,FIFA eSports,FIFA eSports,10,10,0,10,0,0,0,0,FIFA eSports
+2019,ASOIF,Football,Football,Football,38992,26248,12744,36110,2882,123,31,14469,Football
+2019,ASOIF,Football,Futsal,Futsal,739,673,66,722,17,5,0,144,Futsal
+2019,ASOIF,Golf,(single discipline),(single discipline),394,315,79,382,12,3,0,166,-
+2019,ASOIF,Gymnastics,Acrobatic,Acrobatic,174,85,89,159,15,1,0,88,Acrobatic
+2019,ASOIF,Gymnastics,Aerobic,Aerobic,139,84,55,127,12,0,0,62,Aerobic
+2019,ASOIF,Gymnastics,Artistic,Artistic,1837,677,1160,1662,175,9,6,1111,Artistic
+2019,ASOIF,Gymnastics,Gymnastics,Gymnastics,5,5,0,5,0,0,0,4,Gymnastics
+2019,ASOIF,Gymnastics,Parkour,Parkour,30,24,6,27,3,0,0,10,Parkour
+2019,ASOIF,Gymnastics,Rhythmic,Rhythmic,568,338,230,533,35,3,1,223,Rhythmic
+2019,ASOIF,Gymnastics,TeamGym,TeamGym,7,4,3,7,0,0,0,2,TeamGym
+2019,ASOIF,Gymnastics,Trampoline,Trampoline,325,173,152,305,20,2,0,141,Trampoline
+2019,ASOIF,Gymnastics,Tumbling,Tumbling,20,11,9,20,0,0,0,2,Tumbling
+2019,ASOIF,Handball,Beach,Beach,143,77,66,139,4,0,0,34,Beach
+2019,ASOIF,Handball,Indoor,Indoor,4267,2240,2027,4032,235,17,6,1844,Indoor
+2019,ASOIF,Judo,(single discipline),(single discipline),5145,2058,3087,4813,332,47,4,2747,-
+2019,ASOIF,Modern Pentathlon,(single discipline),(single discipline),814,395,419,759,55,0,3,430,-
+2019,ASOIF,Rowing,Beach Sprint,Beach Sprint,13,13,0,13,0,0,0,2,Beach Sprint
+2019,ASOIF,Rowing,Rowing,Rowing,5213,1592,3621,4626,587,46,8,1529,Rowing
+2019,ASOIF,Rugby,Fifteens,Fifteens,6363,2154,4209,5730,633,75,3,4433,Fifteens
+2019,ASOIF,Rugby,Rugby Union,Rugby Union,11,11,0,11,0,0,0,0,Rugby Union
+2019,ASOIF,Rugby,Sevens,Sevens,1846,703,1143,1689,157,6,0,1611,Sevens
+2019,ASOIF,Sailing,470 crew,470 crew,38,17,21,37,1,0,0,5,470 crew
+2019,ASOIF,Sailing,470 helm,470 helm,13,7,6,12,1,0,0,7,470 helm
+2019,ASOIF,Sailing,49er crew,49er crew,13,9,4,12,1,0,0,10,49er crew
+2019,ASOIF,Sailing,49er helm,49er helm,6,6,0,5,1,0,0,2,49er helm
+2019,ASOIF,Sailing,49erFX,49erFX,13,7,6,13,0,0,0,3,49erFX
+2019,ASOIF,Sailing,Finn,Finn,7,0,7,6,1,1,0,10,Finn
+2019,ASOIF,Sailing,Laser,Laser,29,10,19,26,3,0,0,11,Laser
+2019,ASOIF,Sailing,Laser-R,Laser-R,21,10,11,21,0,0,0,10,Laser-R
+2019,ASOIF,Sailing,Laser-S,Laser-S,16,13,3,15,1,0,0,10,Laser-S
+2019,ASOIF,Sailing,NACRA 17,NACRA 17,22,14,8,21,1,0,0,14,NACRA 17
+2019,ASOIF,Sailing,RS:X,RS:X,34,12,22,31,3,0,0,19,RS:X
+2019,ASOIF,Sailing,Sailing,Sailing,538,220,318,521,17,2,0,285,Sailing
+2019,ASOIF,Shooting,Pistol,Pistol,340,257,83,340,0,3,0,79,Pistol
+2019,ASOIF,Shooting,Rifle,Rifle,414,316,98,413,1,6,0,84,Rifle
+2019,ASOIF,Shooting,Running Target,Running Target,14,14,0,14,0,0,0,0,Running Target
+2019,ASOIF,Shooting,Shooting,Shooting,899,577,322,898,1,6,0,76,Shooting
+2019,ASOIF,Shooting,Shotgun,Shotgun,305,228,77,305,0,2,0,56,Shotgun
+2019,ASOIF,Table Tennis,(single discipline),(single discipline),1084,518,566,1043,41,0,0,438,-
+2019,ASOIF,Taekwondo,Poomsae,Poomsae,148,68,80,144,4,1,1,83,Poomsae
+2019,ASOIF,Taekwondo,Sparring,Sparring,2108,1032,1076,1974,134,13,9,1093,Sparring
+2019,ASOIF,Taekwondo,Taekwondo,Taekwondo,4,2,2,4,0,0,0,3,Taekwondo
+2019,ASOIF,Tennis,(single discipline),(single discipline),6871,4314,2557,5751,1120,30,2,11265,-
+2019,ASOIF,Triathlon,Aquathlon,Aquathlon,95,88,7,79,16,0,0,75,Aquathlon
+2019,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,30,24,6,29,1,1,0,33,Cross Triathlon
+2019,ASOIF,Triathlon,Duathlon,Duathlon,248,206,42,248,0,3,0,184,Duathlon
+2019,ASOIF,Triathlon,Long Distance,Long Distance,125,82,43,114,11,3,0,109,Long Distance
+2019,ASOIF,Triathlon,Triathlon,Triathlon,3775,2242,1533,3350,425,22,3,3670,Triathlon
+2019,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,20,20,0,20,0,0,0,14,Winter Triathlon
+2019,ASOIF,Volleyball,Beach,Beach,848,543,305,714,134,1,1,675,Beach
+2019,ASOIF,Volleyball,Hall,Hall,4,2,2,2,2,0,0,3,Hall (R)
+2019,ASOIF,Volleyball,Volleyball,Volleyball,3755,2156,1599,3342,413,20,3,1918,Volleyball
+2019,ASOIF,Weightlifting,(single discipline),(single discipline),12849,5972,6877,10828,2021,188,34,13614,-
+2019,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,50,47,3,46,4,2,0,21,Beach Wrestling
+2019,ASOIF,Wrestling,Freestyle,Freestyle,1428,694,734,1313,115,16,5,1130,Freestyle
+2019,ASOIF,Wrestling,Grappling,Grappling,13,8,5,13,0,0,0,0,Grappling
+2019,ASOIF,Wrestling,Greco-Roman,Greco-Roman,1259,624,635,1153,106,19,10,847,Greco-Roman
+2019,ASOIF,Wrestling,Pankration,Pankration,1,0,1,1,0,0,0,0,Pankration
+2019,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,233,187,46,231,2,9,2,58,Traditional Wrestling
+2019,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,559,310,249,513,46,2,6,259,Women's Freestyle
+2019,ASOIF,Wrestling,Wrestling,Wrestling,2711,1011,1700,2447,264,31,1,1504,Wrestling
+2020,AIOWF,Biathlon,(single discipline),(single discipline),2280,625,1655,1894,386,3,0,2298,-
+2020,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,859,243,616,754,105,1,4,858,Bobsleigh
+2020,AIOWF,Bobsleigh,Skeleton,Skeleton,328,119,209,294,34,0,1,318,Skeleton
+2020,AIOWF,Curling,(single discipline),(single discipline),217,92,125,217,0,0,2,65,-
+2020,AIOWF,Ice Hockey,(single discipline),(single discipline),2348,1241,1107,2207,141,13,2,792,-
+2020,AIOWF,Luge,(single discipline),(single discipline),523,129,394,460,63,1,0,263,-
+2020,AIOWF,Skating,Figure Skating,Figure Skating,378,173,205,366,12,4,1,325,Figure Skating
+2020,AIOWF,Skating,Short Track,Short Track,759,221,538,696,63,1,0,559,Short Track
+2020,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,773,292,481,695,78,2,0,923,Speed Skating 1500m or less
+2020,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,705,280,425,608,97,0,2,791,Speed Skating greater than 1500m
+2020,AIOWF,Skating,Synchronized Skating,Synchronized Skating,16,6,10,16,0,0,0,3,Synchronized Skating
+2020,AIOWF,Skiing,Alpine,Alpine,990,173,817,870,120,0,0,815,Alpine
+2020,AIOWF,Skiing,Cross-Country,Cross-Country,2104,538,1566,1810,294,2,0,2200,Cross-Country
+2020,AIOWF,Skiing,Freestyle,Freestyle,400,132,268,391,9,0,0,362,Freestyle
+2020,AIOWF,Skiing,Nordic Combined,Nordic Combined,435,75,360,357,78,0,1,442,Nordic Combined
+2020,AIOWF,Skiing,Ski Jumping,Ski Jumping,285,95,190,275,10,0,0,167,Ski Jumping
+2020,AIOWF,Skiing,Snowboard,Snowboard,377,91,286,362,15,2,0,237,Snowboard
+2020,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,396,52,344,379,17,0,0,217,Artistic Swimming
+2020,ASOIF,Aquatics,Diving,Diving,428,97,331,414,14,1,0,193,Diving
+2020,ASOIF,Aquatics,Open Water,Open Water,562,120,442,520,42,0,0,551,Open Water
+2020,ASOIF,Aquatics,Swimming,Swimming,2,1,1,2,0,0,0,7,Swimming
+2020,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,923,181,742,846,77,1,0,854,Swimming Long Distance 800m or greater
+2020,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,3177,756,2421,2931,246,6,2,2880,Swimming Middle Distance 200-400m
+2020,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,3094,939,2155,2855,239,14,3,2550,Swimming Sprint 100m or less
+2020,ASOIF,Aquatics,Water Polo,Water Polo,1133,419,714,1051,82,3,0,693,Water Polo
+2020,ASOIF,Archery,Archery,Archery,286,110,176,285,1,1,0,13,Archery
+2020,ASOIF,Archery,Compound,Compound,41,25,16,41,0,0,0,28,Compound
+2020,ASOIF,Archery,Recurve,Recurve,124,51,73,124,0,4,2,25,Recurve
+2020,ASOIF,Athletics,Combined events,Combined events,746,267,479,678,68,2,0,692,Combined Events
+2020,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,10,10,0,10,0,0,0,8,Cross Country
+2020,ASOIF,Athletics,Jumps,Field,2369,803,1566,2211,158,7,2,2071,High Jump (R) | Jumps
+2020,ASOIF,Athletics,Long distance (3000m or more),Long distance,6182,2296,3886,5779,403,37,27,6515,Long Distance 3000m or greater
+2020,ASOIF,Athletics,Marathon and road running,Long distance,15,14,1,15,0,1,0,17,Half Marathon | Marathon | Road Running
+2020,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,1989,659,1330,1839,150,6,2,2284,Middle Distance 800-1500m
+2020,ASOIF,Athletics,Not specified,Not specified,27,27,0,27,0,0,0,8,Athletics
+2020,ASOIF,Athletics,Race walk,Long distance,14,8,6,11,3,0,0,23,Race Walk
+2020,ASOIF,Athletics,Sprint (400m or less),Sprint,4519,1419,3100,4201,318,40,8,4935,Sprint 400m or less
+2020,ASOIF,Athletics,Throws,Field,2444,792,1652,2238,206,11,2,2175,Discus Throwing (R) | Shot-put (R) | Throws
+2020,ASOIF,Athletics,Track (not split),Track (not split),11,11,0,11,0,0,0,0,Track
+2020,ASOIF,Badminton,(single discipline),(single discipline),1176,305,871,953,223,4,1,896,-
+2020,ASOIF,Basketball,3 on,3 on,257,40,217,235,22,0,1,157,3 on 3
+2020,ASOIF,Basketball,Basketball,Basketball,2926,1528,1398,2760,166,17,5,1737,Basketball
+2020,ASOIF,Boxing,(single discipline),(single discipline),2656,768,1888,2477,179,20,1,1819,-
+2020,ASOIF,Canoe,Canoe Polo,Canoe Polo,10,10,0,10,0,0,0,2,Canoe Polo
+2020,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,614,168,446,577,37,0,0,570,Canoe Slalom
+2020,ASOIF,Canoe,Dragon Boat,Dragon Boat,8,4,4,8,0,0,0,1,Dragon Boat
+2020,ASOIF,Canoe,Freestyle,Freestyle,30,1,29,24,6,0,0,25,Freestyle
+2020,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,735,163,572,668,67,2,2,617,Long Distance 1000m
+2020,ASOIF,Canoe,Marathon,Marathon,56,45,11,52,4,2,0,45,Marathon
+2020,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,974,166,808,881,93,3,0,779,Middle Distance 500m
+2020,ASOIF,Canoe,Ocean Racing,Ocean Racing,4,4,0,4,0,1,0,4,Ocean Racing
+2020,ASOIF,Canoe,Sprint 200m,Sprint 200m,653,187,466,587,66,4,2,570,Sprint 200m
+2020,ASOIF,Canoe,Wildwater,Wildwater,37,8,29,34,3,0,0,35,Wildwater
+2020,ASOIF,Cycling,BMX,BMX,465,132,333,432,33,4,2,491,BMX
+2020,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,668,449,219,622,46,7,0,640,Cyclo-Cross
+2020,ASOIF,Cycling,Indoor cycling,Other,4,4,0,4,0,0,0,2,Cycle-Ball
+2020,ASOIF,Cycling,Mountain bike,Mountain bike,1684,1017,667,1506,178,21,2,1952,Mountain Bike | Mountain Bike - Cross Country | Mountain Bike - Down Hill
+2020,ASOIF,Cycling,Not specified,Not specified,3,3,0,3,0,1,0,3,Cycling
+2020,ASOIF,Cycling,Road,Road,8539,3040,5499,7553,986,49,10,10362,Road
+2020,ASOIF,Cycling,Track (not split),Track,10,10,0,10,0,0,0,0,Track
+2020,ASOIF,Cycling,Track endurance,Track,1345,465,880,1208,137,2,1,1606,Track Endurance
+2020,ASOIF,Cycling,Track sprint,Track,1108,347,761,983,125,4,1,1212,Track Sprint
+2020,ASOIF,Cycling,Trials and bike handling,Other,18,13,5,18,0,0,0,7,Trials
+2020,ASOIF,Equestrian,Dressage,Dressage,87,37,50,87,0,1,0,26,Dressage
+2020,ASOIF,Equestrian,Endurance,Endurance,11,8,3,10,1,0,0,8,Endurance
+2020,ASOIF,Equestrian,Eventing,Eventing,71,26,45,70,1,1,0,60,Eventing
+2020,ASOIF,Equestrian,Jumping,Jumping,140,62,78,136,4,1,0,85,Jumping
+2020,ASOIF,Equestrian,Vaulting,Vaulting,8,7,1,7,1,1,0,3,Vaulting
+2020,ASOIF,Fencing,Epee,Epee,423,91,332,408,15,2,0,160,Epee
+2020,ASOIF,Fencing,Foil,Foil,421,110,311,411,10,0,1,131,Foil
+2020,ASOIF,Fencing,Sabre,Sabre,386,84,302,378,8,2,0,123,Sabre
+2020,ASOIF,Field Hockey,Field Hockey,Field Hockey,600,203,397,573,27,1,0,357,Field Hockey
+2020,ASOIF,Field Hockey,Indoor,Indoor,46,45,1,41,5,1,0,50,Indoor
+2020,ASOIF,Football,Beach Football,Beach Football,4,0,4,4,0,0,0,0,Beach Football
+2020,ASOIF,Football,Football,Football,21630,13444,8186,20697,933,65,11,12397,Football
+2020,ASOIF,Football,Futsal,Futsal,372,302,70,366,6,1,0,108,Futsal
+2020,ASOIF,Golf,(single discipline),(single discipline),154,114,40,151,3,1,0,89,-
+2020,ASOIF,Gymnastics,Acrobatic,Acrobatic,82,12,70,75,7,1,1,48,Acrobatic
+2020,ASOIF,Gymnastics,Aerobic,Aerobic,45,22,23,41,4,0,0,35,Aerobic
+2020,ASOIF,Gymnastics,Artistic,Artistic,1340,229,1111,1252,88,1,0,1027,Artistic
+2020,ASOIF,Gymnastics,Parkour,Parkour,2,0,2,2,0,0,0,0,Parkour
+2020,ASOIF,Gymnastics,Rhythmic,Rhythmic,370,76,294,360,10,3,0,160,Rhythmic
+2020,ASOIF,Gymnastics,TeamGym,TeamGym,2,0,2,2,0,0,0,0,TeamGym
+2020,ASOIF,Gymnastics,Trampoline,Trampoline,199,43,156,196,3,0,0,129,Trampoline
+2020,ASOIF,Gymnastics,Tumbling,Tumbling,15,2,13,14,1,0,0,6,Tumbling
+2020,ASOIF,Handball,Beach,Beach,9,4,5,8,1,0,0,11,Beach
+2020,ASOIF,Handball,Indoor,Indoor,2582,1116,1466,2423,159,12,3,1412,Indoor
+2020,ASOIF,Judo,(single discipline),(single discipline),2730,672,2058,2559,171,9,2,1867,-
+2020,ASOIF,Modern Pentathlon,(single discipline),(single discipline),417,107,310,391,26,1,0,243,-
+2020,ASOIF,Rowing,(single discipline),(single discipline),3383,675,2708,3080,303,9,4,3371,-
+2020,ASOIF,Rugby,Fifteens,Fifteens,3465,873,2592,3159,306,19,3,3572,Fifteens
+2020,ASOIF,Rugby,Rugby Union,Rugby Union,1,1,0,1,0,0,0,6,Rugby Union
+2020,ASOIF,Rugby,Sevens,Sevens,851,218,633,790,61,5,0,973,Sevens
+2020,ASOIF,Sailing,470 crew,470 crew,7,3,4,7,0,0,0,4,470 crew
+2020,ASOIF,Sailing,470 helm,470 helm,6,3,3,6,0,0,0,4,470 helm
+2020,ASOIF,Sailing,49er crew,49er crew,20,5,15,20,0,0,0,11,49er crew
+2020,ASOIF,Sailing,49er helm,49er helm,16,7,9,14,2,0,0,12,49er helm
+2020,ASOIF,Sailing,49erFX,49erFX,12,5,7,12,0,0,0,3,49erFX
+2020,ASOIF,Sailing,Finn,Finn,4,1,3,4,0,0,0,3,Finn
+2020,ASOIF,Sailing,Laser,Laser,1,0,1,0,1,0,0,6,Laser (R)
+2020,ASOIF,Sailing,Laser-R,Laser-R,26,8,18,26,0,0,0,3,Laser-R
+2020,ASOIF,Sailing,Laser-S,Laser-S,8,3,5,8,0,0,0,1,Laser-S
+2020,ASOIF,Sailing,NACRA 17,NACRA 17,13,7,6,13,0,0,0,5,NACRA 17
+2020,ASOIF,Sailing,RS:X,RS:X,16,8,8,16,0,0,0,9,RS:X
+2020,ASOIF,Sailing,Sailing,Sailing,311,102,209,304,7,0,0,161,Sailing
+2020,ASOIF,Shooting,Pistol,Pistol,118,79,39,117,1,2,0,42,Pistol
+2020,ASOIF,Shooting,Rifle,Rifle,137,90,47,135,2,0,0,13,Rifle
+2020,ASOIF,Shooting,Running Target,Running Target,4,4,0,4,0,0,0,0,Running Target
+2020,ASOIF,Shooting,Shooting,Shooting,553,175,378,552,1,2,2,25,Shooting
+2020,ASOIF,Shooting,Shotgun,Shotgun,69,37,32,69,0,0,0,13,Shotgun
+2020,ASOIF,Table Tennis,(single discipline),(single discipline),644,263,381,628,16,4,0,245,-
+2020,ASOIF,Taekwondo,Poomsae,Poomsae,33,19,14,33,0,1,0,27,Poomsae
+2020,ASOIF,Taekwondo,Sparring,Sparring,978,276,702,925,53,1,3,625,Sparring
+2020,ASOIF,Taekwondo,Taekwondo,Taekwondo,6,0,6,6,0,0,0,6,Taekwondo
+2020,ASOIF,Tennis,(single discipline),(single discipline),2987,1716,1271,2744,243,6,23,5141,-
+2020,ASOIF,Triathlon,Aquathlon,Aquathlon,1,1,0,1,0,0,0,1,Aquathlon
+2020,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,7,4,3,7,0,1,0,3,Cross Triathlon
+2020,ASOIF,Triathlon,Duathlon,Duathlon,86,56,30,85,1,0,0,78,Duathlon
+2020,ASOIF,Triathlon,Long Distance,Long Distance,38,12,26,37,1,0,0,40,Long Distance
+2020,ASOIF,Triathlon,Triathlon,Triathlon,2081,624,1457,1896,185,8,3,2127,Triathlon
+2020,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,26,22,4,26,0,0,0,29,Winter Triathlon
+2020,ASOIF,Volleyball,Beach,Beach,357,126,231,335,22,1,0,211,Beach
+2020,ASOIF,Volleyball,Hall,Hall,6,1,5,6,0,0,0,4,Hall (R)
+2020,ASOIF,Volleyball,Volleyball,Volleyball,1749,934,815,1709,40,15,3,791,Volleyball
+2020,ASOIF,Weightlifting,(single discipline),(single discipline),7333,2204,5129,6374,959,89,15,6802,-
+2020,ASOIF,Wrestling,Freestyle,Freestyle,830,230,600,784,46,12,2,633,Freestyle
+2020,ASOIF,Wrestling,Grappling,Grappling,24,24,0,24,0,4,0,1,Grappling
+2020,ASOIF,Wrestling,Greco-Roman,Greco-Roman,789,197,592,705,84,2,0,530,Greco-Roman
+2020,ASOIF,Wrestling,Icelandic Wrestling,Icelandic Wrestling,1,0,1,1,0,0,0,0,Icelandic Wrestling
+2020,ASOIF,Wrestling,Pankration,Pankration,2,0,2,2,0,0,0,0,Pankration
+2020,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,17,16,1,17,0,3,0,7,Traditional Wrestling
+2020,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,345,67,278,308,37,2,0,206,Women's Freestyle
+2020,ASOIF,Wrestling,Wrestling,Wrestling,1741,434,1307,1625,116,18,3,1033,Wrestling
+2021,AIOWF,Biathlon,Biathlon,Biathlon,3177,993,2184,2652,525,6,0,4523,Biathlon
+2021,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,1713,349,1364,1439,274,0,1,1886,Bobsleigh
+2021,AIOWF,Bobsleigh,Skeleton,Skeleton,493,95,398,422,71,0,0,442,Skeleton
+2021,AIOWF,Curling,Curling,Curling,545,147,398,522,23,0,0,287,Curling
+2021,AIOWF,Ice Hockey,Ice Hockey,Ice Hockey,3763,1533,2230,3422,341,15,3,2345,Ice Hockey
+2021,AIOWF,Luge,Luge,Luge,721,179,542,653,68,0,0,525,Luge
+2021,AIOWF,Skating,Figure Skating,Figure Skating,938,304,634,834,104,14,0,722,Figure Skating
+2021,AIOWF,Skating,Short Track,Short Track,1403,371,1032,1191,212,0,0,1365,Short Track
+2021,AIOWF,Skating,Skating,Skating,2,0,2,2,0,0,0,1,Skating
+2021,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,1294,472,822,1101,193,0,1,1632,Speed Skating 1500m or less
+2021,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,1187,339,848,974,213,2,0,1540,Speed Skating greater than 1500m
+2021,AIOWF,Skating,Synchronized Skating,Synchronized Skating,8,8,0,8,0,0,0,1,Synchronized Skating
+2021,AIOWF,Skiing,Alpine,Alpine,1627,330,1297,1426,201,1,0,1123,Alpine
+2021,AIOWF,Skiing,Cross-Country,Cross-Country,3066,741,2325,2496,570,3,1,3184,Cross-Country
+2021,AIOWF,Skiing,Freestyle,Freestyle,1334,219,1115,1227,107,0,0,1063,Freestyle
+2021,AIOWF,Skiing,Freestyle/Aerials,Freestyle/Aerials,13,12,1,13,0,0,0,4,Freestyle/Aerials
+2021,AIOWF,Skiing,Freestyle/Halfpipe,Freestyle/Halfpipe,1,0,1,1,0,0,0,3,Freestyle/Halfpipe
+2021,AIOWF,Skiing,Nordic Combined,Nordic Combined,692,165,527,556,136,0,0,627,Nordic Combined
+2021,AIOWF,Skiing,Ski Jumping,Ski Jumping,604,194,410,553,51,0,0,319,Ski Jumping
+2021,AIOWF,Skiing,Skiing,Skiing,2,0,2,2,0,0,0,0,Skiing
+2021,AIOWF,Skiing,Snowboard,Snowboard,1086,160,926,962,124,0,0,957,Snowboard
+2021,AIOWF,Skiing,Snowboard/Big Air,Snowboard/Big Air,11,0,11,11,0,0,0,24,Snowboard/Big Air
+2021,AIOWF,Skiing,Snowboard/Halfpipe,Snowboard/Halfpipe,4,0,4,4,0,0,0,9,Snowboard/Halfpipe
+2021,ASOIF,Aquatics,Aquatics,Aquatics,23,3,20,23,0,0,0,1,Aquatics
+2021,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,759,124,635,715,44,1,0,438,Artistic Swimming
+2021,ASOIF,Aquatics,Diving,Diving,1032,313,719,971,61,1,1,555,Diving
+2021,ASOIF,Aquatics,Open Water,Open Water,841,252,589,770,71,3,0,812,Open Water
+2021,ASOIF,Aquatics,Swimming,Swimming,35,0,35,34,1,0,0,12,Swimming
+2021,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,1460,484,976,1296,164,9,1,1390,Swimming Long Distance 800m or greater
+2021,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,5220,1743,3477,4705,515,32,0,4545,Swimming Middle Distance 200-400m
+2021,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,4978,1994,2984,4504,474,39,3,4058,Swimming Sprint 100m or less
+2021,ASOIF,Aquatics,Water Polo,Water Polo,1915,637,1278,1738,177,3,0,1031,Water Polo
+2021,ASOIF,Archery,Archery,Archery,621,260,361,608,13,5,0,112,Archery
+2021,ASOIF,Archery,Compound,Compound,143,107,36,143,0,6,2,24,Compound
+2021,ASOIF,Archery,Recurve,Recurve,326,147,179,325,1,0,3,90,Recurve
+2021,ASOIF,Athletics,Combined events,Combined events,1104,394,710,1001,103,1,1,1174,Combined Events
+2021,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,30,30,0,30,0,0,0,0,Cross Country
+2021,ASOIF,Athletics,Field (not split),Field,1,0,1,0,1,0,0,1,Field
+2021,ASOIF,Athletics,Jumps,Field,3824,1458,2366,3517,307,15,2,3696,High Jump | Jumps
+2021,ASOIF,Athletics,Long distance (3000m or more),Long distance,10479,4171,6308,9359,1120,60,16,12510,Long Distance 3000m or greater
+2021,ASOIF,Athletics,Marathon and road running,Long distance,10,10,0,10,0,0,0,0,Marathon
+2021,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,3206,1320,1886,2865,341,13,9,3740,Middle Distance 800-1500m
+2021,ASOIF,Athletics,Not specified,Not specified,9,3,6,9,0,0,0,1,Athletics
+2021,ASOIF,Athletics,Race walk,Long distance,1,1,0,1,0,0,0,0,Race Walk
+2021,ASOIF,Athletics,Sprint (400m or less),Sprint,8249,3124,5125,7491,758,69,12,8614,Sprint 400m or less
+2021,ASOIF,Athletics,Throws,Field,4265,1657,2608,3817,448,26,6,4066,Discus Throwing | Shot-put | Throws
+2021,ASOIF,Badminton,Badminton,Badminton,1631,546,1085,1462,169,2,1,936,Badminton
+2021,ASOIF,Basketball,3 on,3 on,664,149,515,623,41,2,1,403,3 on 3
+2021,ASOIF,Basketball,Basketball,Basketball,4707,2470,2237,4485,222,22,5,2767,Basketball
+2021,ASOIF,Boxing,Boxing,Boxing,4146,1189,2957,3787,359,36,6,3075,Boxing
+2021,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,4,4,0,4,0,0,0,3,Canoe Kayak
+2021,ASOIF,Canoe,Canoe Polo,Canoe Polo,18,8,10,14,4,0,0,16,Canoe Polo
+2021,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,989,314,675,886,103,1,0,1031,Canoe Slalom
+2021,ASOIF,Canoe,Dragon Boat,Dragon Boat,16,15,1,16,0,0,0,4,Dragon Boat
+2021,ASOIF,Canoe,Freestyle,Freestyle,26,16,10,26,0,0,1,21,Freestyle
+2021,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,1234,406,828,1096,138,8,6,1052,Long Distance 1000m
+2021,ASOIF,Canoe,Marathon,Marathon,72,64,8,65,7,0,0,59,Marathon
+2021,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,1649,466,1183,1486,163,2,1,1373,Middle Distance 500m
+2021,ASOIF,Canoe,Ocean Racing,Ocean Racing,4,4,0,4,0,0,0,1,Ocean Racing
+2021,ASOIF,Canoe,Sprint 200m,Sprint 200m,1108,437,671,984,124,8,1,952,Sprint 200m
+2021,ASOIF,Canoe,Stand-Up Paddling,Stand-Up Paddling,6,6,0,6,0,0,0,1,Stand-Up Paddling
+2021,ASOIF,Canoe,Wildwater,Wildwater,45,11,34,43,2,0,0,49,Wildwater
+2021,ASOIF,Cycling,BMX,BMX,901,360,541,836,65,5,1,751,BMX
+2021,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,897,637,260,822,75,4,0,808,Cyclo-Cross
+2021,ASOIF,Cycling,Indoor cycling,Other,37,36,1,37,0,0,0,7,Artistic | Cycle-Ball
+2021,ASOIF,Cycling,Mountain bike,Mountain bike,2410,1357,1053,2185,225,17,6,2132,Mountain Bike | Mountain Bike - Cross Country | Mountain Bike - Down Hill
+2021,ASOIF,Cycling,Road,Road,12586,5498,7088,10996,1590,105,15,13345,Road
+2021,ASOIF,Cycling,Track (not split),Track,14,12,2,13,1,0,0,42,Track
+2021,ASOIF,Cycling,Track endurance,Track,1937,807,1130,1720,217,10,2,2026,Track Endurance
+2021,ASOIF,Cycling,Track sprint,Track,1765,750,1015,1594,171,5,1,1586,Track Sprint
+2021,ASOIF,Cycling,Trials and bike handling,Other,70,57,13,68,2,0,0,32,Trials
+2021,ASOIF,Equestrian,Dressage,Dressage,217,79,138,216,1,0,0,80,Dressage
+2021,ASOIF,Equestrian,Driving,Driving,4,4,0,4,0,0,0,0,Driving
+2021,ASOIF,Equestrian,Endurance,Endurance,41,29,12,41,0,1,0,21,Endurance
+2021,ASOIF,Equestrian,Eventing,Eventing,261,62,199,248,13,2,3,153,Eventing
+2021,ASOIF,Equestrian,Jumping,Jumping,381,141,240,365,16,3,0,187,Jumping
+2021,ASOIF,Equestrian,Vaulting,Vaulting,32,30,2,32,0,0,0,7,Vaulting
+2021,ASOIF,Fencing,Epee,Epee,710,235,475,658,52,0,0,348,Epee
+2021,ASOIF,Fencing,Fencing,Fencing,2,0,2,2,0,0,0,0,Fencing
+2021,ASOIF,Fencing,Foil,Foil,522,191,331,498,24,1,2,222,Foil
+2021,ASOIF,Fencing,Sabre,Sabre,591,199,392,549,42,2,6,298,Sabre
+2021,ASOIF,Field Hockey,Field Hockey,Field Hockey,1655,476,1179,1547,108,4,0,1201,Field Hockey
+2021,ASOIF,Field Hockey,Indoor,Indoor,47,44,3,46,1,0,0,44,Indoor
+2021,ASOIF,Football,Beach Football,Beach Football,195,181,14,193,2,2,0,26,Beach Football
+2021,ASOIF,Football,Football,Football,30750,18021,12729,28659,2091,63,30,14215,Football
+2021,ASOIF,Football,Futsal,Futsal,726,601,125,688,38,3,2,203,Futsal
+2021,ASOIF,Golf,Golf,Golf,571,301,270,553,18,7,0,284,Golf
+2021,ASOIF,Gymnastics,Acrobatic,Acrobatic,130,69,61,122,8,0,0,67,Acrobatic
+2021,ASOIF,Gymnastics,Aerobic,Aerobic,91,62,29,85,6,0,0,47,Aerobic
+2021,ASOIF,Gymnastics,Artistic,Artistic,2258,632,1626,2092,166,11,4,1802,Artistic
+2021,ASOIF,Gymnastics,Gymnastics,Gymnastics,11,6,5,11,0,1,0,7,Gymnastics
+2021,ASOIF,Gymnastics,Parkour,Parkour,7,7,0,6,1,0,0,3,Parkour
+2021,ASOIF,Gymnastics,Rhythmic,Rhythmic,691,273,418,651,40,2,4,317,Rhythmic
+2021,ASOIF,Gymnastics,TeamGym,TeamGym,1,0,1,1,0,0,0,0,TeamGym
+2021,ASOIF,Gymnastics,Trampoline,Trampoline,437,153,284,413,24,1,1,238,Trampoline
+2021,ASOIF,Gymnastics,Tumbling,Tumbling,15,5,10,14,1,0,0,7,Tumbling
+2021,ASOIF,Handball,Beach,Beach,37,31,6,36,1,0,0,3,Beach
+2021,ASOIF,Handball,Indoor,Indoor,3710,1481,2229,3461,249,14,3,1943,Indoor
+2021,ASOIF,Judo,Judo,Judo,4269,1297,2972,3991,278,21,6,2693,Judo
+2021,ASOIF,Modern Pentathlon,Modern Pentathlon,Modern Pentathlon,817,250,567,744,73,1,0,541,Modern Pentathlon
+2021,ASOIF,Rowing,Beach Sprint,Beach Sprint,6,4,2,5,1,0,0,1,Beach Sprint
+2021,ASOIF,Rowing,Rowing,Rowing,5459,1215,4244,4689,770,10,2,5822,Rowing
+2021,ASOIF,Rugby,Fifteens,Fifteens,4752,1624,3128,4372,380,53,4,2265,Fifteens
+2021,ASOIF,Rugby,Sevens,Sevens,1870,555,1315,1687,183,6,1,1625,Sevens
+2021,ASOIF,Sailing,470 crew,470 crew,20,8,12,19,1,0,0,19,470 crew
+2021,ASOIF,Sailing,470 helm,470 helm,13,9,4,12,1,0,0,14,470 helm
+2021,ASOIF,Sailing,49er crew,49er crew,8,3,5,8,0,0,0,8,49er crew
+2021,ASOIF,Sailing,49er helm,49er helm,3,2,1,3,0,1,0,1,49er helm
+2021,ASOIF,Sailing,49erFX,49erFX,11,4,7,11,0,0,0,0,49erFX
+2021,ASOIF,Sailing,Finn,Finn,5,1,4,5,0,0,0,3,Finn
+2021,ASOIF,Sailing,Laser,Laser,4,0,4,4,0,0,0,3,Laser
+2021,ASOIF,Sailing,Laser-R,Laser-R,37,7,30,34,3,0,0,28,Laser-R
+2021,ASOIF,Sailing,Laser-S,Laser-S,17,8,9,16,1,0,0,7,Laser-S
+2021,ASOIF,Sailing,NACRA 17,NACRA 17,16,1,15,16,0,0,0,3,NACRA 17
+2021,ASOIF,Sailing,RS:X,RS:X,43,10,33,42,1,0,0,23,RS:X
+2021,ASOIF,Sailing,Sailing,Sailing,1049,336,713,994,55,1,0,675,Sailing
+2021,ASOIF,Shooting,Pistol,Pistol,249,125,124,249,0,2,0,19,Pistol
+2021,ASOIF,Shooting,Rifle,Rifle,306,174,132,306,0,1,0,68,Rifle
+2021,ASOIF,Shooting,Running Target,Running Target,1,0,1,1,0,0,0,0,Running Target
+2021,ASOIF,Shooting,Shooting,Shooting,1353,477,876,1302,51,6,0,318,Shooting
+2021,ASOIF,Shooting,Shotgun,Shotgun,267,145,122,267,0,1,0,37,Shotgun
+2021,ASOIF,Table Tennis,Table Tennis,Table Tennis,1057,326,731,983,74,3,2,640,Table Tennis
+2021,ASOIF,Taekwondo,Poomsae,Poomsae,44,27,17,43,1,1,0,20,Poomsae
+2021,ASOIF,Taekwondo,Sparring,Sparring,1813,610,1203,1679,134,7,7,1179,Sparring
+2021,ASOIF,Taekwondo,Taekwondo,Taekwondo,13,6,7,13,0,0,0,6,Taekwondo
+2021,ASOIF,Tennis,Tennis,Tennis,6256,3994,2262,5347,909,30,6,10921,Tennis
+2021,ASOIF,Triathlon,Aquathlon,Aquathlon,21,20,1,21,0,0,0,20,Aquathlon
+2021,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,28,26,2,28,0,0,0,37,Cross Triathlon
+2021,ASOIF,Triathlon,Duathlon,Duathlon,156,117,39,144,12,7,0,147,Duathlon
+2021,ASOIF,Triathlon,Long Distance,Long Distance,75,54,21,58,17,0,0,60,Long Distance
+2021,ASOIF,Triathlon,Triathlon,Triathlon,2843,1313,1530,2514,329,21,2,3863,Triathlon
+2021,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,43,32,11,43,0,1,0,51,Winter Triathlon
+2021,ASOIF,Volleyball,Beach,Beach,908,318,590,815,93,1,0,624,Beach
+2021,ASOIF,Volleyball,Hall,Hall,1,1,0,1,0,0,0,0,Hall
+2021,ASOIF,Volleyball,Volleyball,Volleyball,2922,1346,1576,2720,202,15,4,1458,Volleyball
+2021,ASOIF,Weightlifting,Weightlifting,Weightlifting,10602,4299,6303,8900,1702,100,19,10235,Weightlifting
+2021,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,19,19,0,18,1,1,0,6,Beach Wrestling
+2021,ASOIF,Wrestling,Freestyle,Freestyle,1720,657,1063,1553,167,16,4,1457,Freestyle
+2021,ASOIF,Wrestling,Grappling,Grappling,30,30,0,30,0,2,0,14,Grappling
+2021,ASOIF,Wrestling,Greco-Roman,Greco-Roman,1588,655,933,1420,168,18,7,1267,Greco-Roman
+2021,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,140,74,66,140,0,8,1,46,Traditional Wrestling
+2021,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,727,356,371,688,39,2,3,419,Women's Freestyle
+2021,ASOIF,Wrestling,Wrestling,Wrestling,2183,638,1545,2012,171,9,3,1087,Wrestling
+2022,AIOWF,Biathlon,Biathlon,Biathlon,2813,1000,1813,2514,299,1,1,3114,Biathlon
+2022,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,1406,273,1133,1211,195,7,2,1147,Bobsleigh
+2022,AIOWF,Bobsleigh,Skeleton,Skeleton,439,92,347,376,63,1,0,320,Skeleton
+2022,AIOWF,Curling,Curling,Curling,483,203,280,452,31,7,0,234,Curling
+2022,AIOWF,Ice Hockey,Ice Hockey,Ice Hockey,3779,1460,2319,3373,406,15,1,2046,Ice Hockey
+2022,AIOWF,Luge,Luge,Luge,746,205,541,667,79,0,0,455,Luge
+2022,AIOWF,Skating,Figure Skating,Figure Skating,961,477,484,886,75,5,0,642,Figure Skating
+2022,AIOWF,Skating,Short Track,Short Track,1441,446,995,1276,165,0,1,1340,Short Track
+2022,AIOWF,Skating,Skating,Skating,2,0,2,2,0,0,0,0,Skating
+2022,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,1065,361,704,916,149,0,0,1064,Speed Skating 1500m or less
+2022,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,1113,374,739,927,186,1,0,1052,Speed Skating greater than 1500m
+2022,AIOWF,Skating,Synchronized Skating,Synchronized Skating,25,22,3,25,0,0,0,14,Synchronized Skating
+2022,AIOWF,Skiing,Alpine,Alpine,1830,442,1388,1607,223,5,0,1447,Alpine
+2022,AIOWF,Skiing,Cross-Country,Cross-Country,3329,1075,2254,2813,516,3,1,3324,Cross-Country
+2022,AIOWF,Skiing,Freestyle (all subdisciplines),Freestyle (all subdisciplines),981,247,734,878,103,0,1,739,Freestyle (all subdisciplines)
+2022,AIOWF,Skiing,Freestyle/Aerials,Freestyle/Aerials,10,9,1,10,0,0,0,31,Freestyle/Aerials
+2022,AIOWF,Skiing,Freestyle/Halfpipe,Freestyle/Halfpipe,13,10,3,12,1,0,0,7,Freestyle/Halfpipe
+2022,AIOWF,Skiing,Nordic Combined,Nordic Combined,654,154,500,534,120,0,1,560,Nordic Combined
+2022,AIOWF,Skiing,Ski Jumping,Ski Jumping,510,166,344,474,36,0,0,204,Ski Jumping
+2022,AIOWF,Skiing,Skiing,Skiing,1,0,1,1,0,0,0,0,Skiing
+2022,AIOWF,Skiing,Snowboard (all subdisciplines),Snowboard (all subdisciplines),1031,298,733,943,88,2,0,553,Snowboard (all subdisciplines)
+2022,AIOWF,Skiing,Snowboard/Big Air,Snowboard/Big Air,3,0,3,3,0,0,0,6,Snowboard/Big Air
+2022,AIOWF,Skiing,Snowboard/Halfpipe,Snowboard/Halfpipe,16,10,6,15,1,0,0,27,Snowboard/Halfpipe
+2022,AIOWF,Skiing,Telemark,Telemark,20,10,10,20,0,0,0,0,Telemark
+2022,ASOIF,Aquatics,Aquatics,Aquatics,26,26,0,25,1,0,0,7,Aquatics
+2022,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,598,179,419,552,46,2,0,353,Artistic Swimming
+2022,ASOIF,Aquatics,Diving,Diving,901,416,485,871,30,4,3,357,Diving
+2022,ASOIF,Aquatics,Open Water,Open Water,1050,314,736,939,111,3,0,917,Open Water
+2022,ASOIF,Aquatics,Swimming,Swimming,24,21,3,23,1,0,1,18,Swimming
+2022,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,1504,512,992,1306,198,4,0,1342,Swimming Long Distance 800m or greater
+2022,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,4899,1944,2955,4408,491,17,7,3723,Swimming Middle Distance 200-400m
+2022,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,5131,2386,2745,4653,478,28,2,3514,Swimming Sprint 100m or less
+2022,ASOIF,Aquatics,Water Polo,Water Polo,1810,769,1041,1605,205,7,0,1267,Water Polo
+2022,ASOIF,Archery,Archery,Archery,498,297,201,498,0,4,1,24,Archery
+2022,ASOIF,Archery,Compound,Compound,194,130,64,194,0,0,1,9,Compound
+2022,ASOIF,Archery,Recurve,Recurve,247,142,105,247,0,3,1,47,Recurve
+2022,ASOIF,Athletics,Combined events,Combined events,1215,513,702,1052,163,6,0,1018,Combined Events
+2022,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,5,5,0,5,0,0,0,4,Cross Country
+2022,ASOIF,Athletics,Jumps,Field,4058,1629,2429,3517,541,19,2,2902,Jumps
+2022,ASOIF,Athletics,Long distance (3000m or more),Long distance,11943,5815,6128,10401,1542,119,17,11104,Long Distance 3000m or greater
+2022,ASOIF,Athletics,Marathon and road running,Long distance,19,18,1,19,0,2,0,9,Half Marathon | Marathon
+2022,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,3511,1461,2050,3022,489,33,12,3184,Middle Distance 800-1500m
+2022,ASOIF,Athletics,Not specified,Not specified,20,11,9,20,0,1,0,11,Athletics
+2022,ASOIF,Athletics,Race walk,Long distance,2,2,0,2,0,0,0,2,Race Walk
+2022,ASOIF,Athletics,Sprint (400m or less),Sprint,8813,3460,5353,7695,1118,55,12,7594,Sprint 400m or less
+2022,ASOIF,Athletics,Throws,Field,4374,1736,2638,3712,662,24,4,3372,Shot-put | Throws
+2022,ASOIF,Badminton,Badminton,Badminton,1763,846,917,1589,174,4,2,943,Badminton
+2022,ASOIF,Basketball,3 on,3 on,481,181,300,453,28,2,1,239,3 on 3
+2022,ASOIF,Basketball,Basketball,Basketball,5306,3055,2251,5070,236,43,10,2558,Basketball
+2022,ASOIF,Boxing,Boxing,Boxing,4547,1805,2742,4165,382,49,14,3045,Boxing
+2022,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,1,0,1,1,0,0,0,2,Canoe Kayak
+2022,ASOIF,Canoe,Canoe Polo,Canoe Polo,61,57,4,60,1,1,0,25,Canoe Polo
+2022,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,795,363,432,747,48,0,0,804,Canoe Slalom
+2022,ASOIF,Canoe,Dragon Boat,Dragon Boat,22,22,0,22,0,0,1,11,Dragon Boat
+2022,ASOIF,Canoe,Freestyle,Freestyle,42,6,36,39,3,0,0,31,Freestyle
+2022,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,1152,523,629,1078,74,6,0,854,Long Distance 1000m
+2022,ASOIF,Canoe,Marathon,Marathon,141,87,54,134,7,0,0,88,Marathon
+2022,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,1527,515,1012,1377,150,5,0,1344,Middle Distance 500m
+2022,ASOIF,Canoe,Ocean Racing,Ocean Racing,4,4,0,4,0,0,0,2,Ocean Racing
+2022,ASOIF,Canoe,Sprint 200m,Sprint 200m,889,360,529,819,70,10,0,631,Sprint 200m
+2022,ASOIF,Canoe,Stand-Up Paddling,Stand-Up Paddling,6,6,0,6,0,0,0,3,Stand-Up Paddling
+2022,ASOIF,Canoe,Wildwater,Wildwater,67,47,20,66,1,0,0,90,Wildwater
+2022,ASOIF,Cycling,BMX,BMX,1000,524,476,939,61,4,3,563,BMX | BMX Freestyle Park | BMX Racing
+2022,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,957,624,333,870,87,2,0,716,Cyclo-Cross
+2022,ASOIF,Cycling,Indoor cycling,Other,34,34,0,34,0,1,0,7,Artistic | Cycle-Ball
+2022,ASOIF,Cycling,Mountain bike,Mountain bike,2796,1756,1040,2515,281,12,4,2363,Mountain Bike | Mountain Bike - Cross Country | Mountain Bike Downhill | Mountain Bike Endurance
+2022,ASOIF,Cycling,Not specified,Not specified,1,1,0,1,0,0,0,0,Cycling
+2022,ASOIF,Cycling,Road,Road,13701,6377,7324,11787,1914,90,16,13824,Road
+2022,ASOIF,Cycling,Track (not split),Track,11,10,1,11,0,0,0,1,Track
+2022,ASOIF,Cycling,Track endurance,Track,2149,992,1157,1877,272,17,1,1860,Track Endurance
+2022,ASOIF,Cycling,Track sprint,Track,1823,873,950,1625,198,6,2,1296,Track Sprint
+2022,ASOIF,Cycling,Trials and bike handling,Other,79,77,2,78,1,1,0,32,Trials
+2022,ASOIF,Equestrian,Dressage,Dressage,185,117,68,181,4,1,2,25,Dressage
+2022,ASOIF,Equestrian,Driving,Driving,6,6,0,6,0,0,0,0,Driving
+2022,ASOIF,Equestrian,Endurance,Endurance,83,51,32,83,0,2,1,21,Endurance
+2022,ASOIF,Equestrian,Equestrian,Equestrian,12,9,3,12,0,1,0,6,Equestrian
+2022,ASOIF,Equestrian,Eventing,Eventing,262,149,113,255,7,4,0,92,Eventing
+2022,ASOIF,Equestrian,Jumping,Jumping,328,229,99,305,23,5,0,117,Jumping
+2022,ASOIF,Equestrian,Vaulting,Vaulting,77,61,16,77,0,0,0,17,Vaulting
+2022,ASOIF,Fencing,Epee,Epee,659,359,300,645,14,5,0,177,Epee
+2022,ASOIF,Fencing,Fencing,Fencing,3,2,1,3,0,0,0,0,Fencing
+2022,ASOIF,Fencing,Foil,Foil,544,292,252,528,16,3,4,139,Foil
+2022,ASOIF,Fencing,Sabre,Sabre,607,293,314,593,14,3,1,157,Sabre
+2022,ASOIF,Field Hockey,Field Hockey,Field Hockey,1504,681,823,1409,95,8,2,989,Field Hockey
+2022,ASOIF,Field Hockey,Indoor,Indoor,40,31,9,37,3,2,0,12,Indoor
+2022,ASOIF,Football,Beach Football,Beach Football,171,138,33,166,5,3,0,68,Beach Football
+2022,ASOIF,Football,FIFA eSports,FIFA eSports,56,56,0,56,0,0,0,5,FIFA eSports
+2022,ASOIF,Football,Football,Football,32319,18664,13655,29384,2935,82,36,15306,Football
+2022,ASOIF,Football,Futsal,Futsal,1055,949,106,1039,16,7,0,327,Futsal
+2022,ASOIF,Golf,Golf,Golf,372,258,114,369,3,4,0,108,Golf
+2022,ASOIF,Gymnastics,Acrobatic,Acrobatic,193,132,61,177,16,1,0,95,Acrobatic
+2022,ASOIF,Gymnastics,Aerobic,Aerobic,193,135,58,179,14,0,0,104,Aerobic
+2022,ASOIF,Gymnastics,Artistic,Artistic,2021,689,1332,1863,158,4,0,1125,Artistic
+2022,ASOIF,Gymnastics,Gymnastics,Gymnastics,14,13,1,14,0,1,0,0,Gymnastics
+2022,ASOIF,Gymnastics,Parkour,Parkour,34,30,4,32,2,0,0,16,Parkour
+2022,ASOIF,Gymnastics,Rhythmic,Rhythmic,671,347,324,645,26,1,0,226,Rhythmic
+2022,ASOIF,Gymnastics,TeamGym,TeamGym,9,5,4,9,0,0,0,0,TeamGym
+2022,ASOIF,Gymnastics,Trampoline,Trampoline,429,197,232,414,15,2,0,189,Trampoline
+2022,ASOIF,Gymnastics,Tumbling,Tumbling,31,17,14,29,2,0,0,17,Tumbling
+2022,ASOIF,Handball,Beach,Beach,180,172,8,173,7,0,1,73,Beach
+2022,ASOIF,Handball,Indoor,Indoor,4423,2088,2335,4105,318,17,4,2023,Indoor
+2022,ASOIF,Judo,Judo,Judo,4244,1759,2485,3972,272,33,7,2120,Judo
+2022,ASOIF,Modern Pentathlon,Modern Pentathlon,Modern Pentathlon,718,272,446,693,25,0,0,303,Modern Pentathlon
+2022,ASOIF,Rowing,Beach Sprint,Beach Sprint,4,4,0,4,0,0,0,1,Beach Sprint
+2022,ASOIF,Rowing,Rowing,Rowing,4973,1578,3395,4325,648,17,8,4425,Rowing
+2022,ASOIF,Rugby,Fifteens,Fifteens,6517,2577,3940,5927,590,59,2,3268,Fifteens
+2022,ASOIF,Rugby,Rugby Union,Rugby Union,4,1,3,3,1,0,0,2,Rugby Union
+2022,ASOIF,Rugby,Sevens,Sevens,2008,861,1147,1903,105,11,2,1486,Sevens
+2022,ASOIF,Sailing,470 crew,470 crew,12,2,10,11,1,0,0,3,470 crew
+2022,ASOIF,Sailing,470 helm,470 helm,13,4,9,12,1,0,0,4,470 helm
+2022,ASOIF,Sailing,49er crew,49er crew,14,9,5,13,1,0,0,3,49er crew
+2022,ASOIF,Sailing,49er helm,49er helm,6,1,5,5,1,0,0,3,49er helm
+2022,ASOIF,Sailing,49erFX,49erFX,2,2,0,2,0,0,0,0,49erFX
+2022,ASOIF,Sailing,Laser-R,Laser-R,19,7,12,17,2,0,0,5,Laser-R
+2022,ASOIF,Sailing,Laser-S,Laser-S,14,4,10,13,1,0,0,4,Laser-S
+2022,ASOIF,Sailing,NACRA 17,NACRA 17,7,2,5,7,0,0,0,0,NACRA 17
+2022,ASOIF,Sailing,RS:X,RS:X,35,7,28,33,2,0,0,18,RS:X
+2022,ASOIF,Sailing,Sailing,Sailing,647,240,407,627,20,2,0,317,Sailing
+2022,ASOIF,Shooting,Pistol,Pistol,385,298,87,385,0,0,0,30,Pistol
+2022,ASOIF,Shooting,Rifle,Rifle,392,301,91,392,0,2,0,45,Rifle
+2022,ASOIF,Shooting,Running Target,Running Target,5,5,0,5,0,0,0,0,Running Target
+2022,ASOIF,Shooting,Shooting,Shooting,970,424,546,964,6,1,0,38,Shooting
+2022,ASOIF,Shooting,Shotgun,Shotgun,259,188,71,259,0,2,0,77,Shotgun
+2022,ASOIF,Table Tennis,Table Tennis,Table Tennis,1138,571,567,1083,55,2,1,415,Table Tennis
+2022,ASOIF,Taekwondo,Poomsae,Poomsae,117,93,24,114,3,4,4,25,Poomsae
+2022,ASOIF,Taekwondo,Sparring,Sparring,2103,1070,1033,1997,106,11,5,987,Sparring
+2022,ASOIF,Taekwondo,Taekwondo,Taekwondo,36,30,6,35,1,1,1,22,Taekwondo
+2022,ASOIF,Tennis,Tennis,Tennis,7068,4582,2486,5945,1123,28,19,11353,Tennis
+2022,ASOIF,Triathlon,Aquathlon,Aquathlon,18,18,0,17,1,0,0,12,Aquathlon
+2022,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,32,26,6,30,2,0,0,28,Cross Triathlon
+2022,ASOIF,Triathlon,Duathlon,Duathlon,220,194,26,206,14,5,0,199,Duathlon
+2022,ASOIF,Triathlon,Long Distance,Long Distance,66,29,37,61,5,0,0,69,Long Distance
+2022,ASOIF,Triathlon,Triathlon,Triathlon,3475,1958,1517,3094,381,20,3,3933,Triathlon
+2022,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,41,38,3,37,4,0,0,38,Winter Triathlon
+2022,ASOIF,Volleyball,Beach,Beach,854,426,428,807,47,2,2,318,Beach
+2022,ASOIF,Volleyball,Volleyball,Volleyball,3207,1712,1495,3102,105,12,8,1199,Volleyball
+2022,ASOIF,Weightlifting,Weightlifting,Weightlifting,12897,5960,6937,10619,2278,153,61,11410,Weightlifting
+2022,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,58,57,1,55,3,0,0,23,Beach Wrestling
+2022,ASOIF,Wrestling,Freestyle,Freestyle,1973,930,1043,1800,173,27,4,1449,Freestyle
+2022,ASOIF,Wrestling,Grappling,Grappling,21,19,2,20,1,2,0,9,Grappling
+2022,ASOIF,Wrestling,Greco-Roman,Greco-Roman,1717,889,828,1570,147,26,3,1047,Greco-Roman
+2022,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,122,115,7,122,0,4,4,14,Traditional Wrestling
+2022,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,902,513,389,847,55,3,6,530,Women's Freestyle
+2022,ASOIF,Wrestling,Wrestling,Wrestling,2112,822,1290,1972,140,8,0,965,Wrestling
+2023,AIOWF,Biathlon,Biathlon,Biathlon,2579,957,1622,2275,304,2,1,2573,Biathlon
+2023,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,1111,294,817,978,133,2,1,938,Bobsleigh
+2023,AIOWF,Bobsleigh,Skeleton,Skeleton,437,99,338,366,71,0,0,317,Skeleton
+2023,AIOWF,Curling,Curling,Curling,477,177,300,467,10,4,0,180,Curling
+2023,AIOWF,Ice Hockey,Ice Hockey,Ice Hockey,3598,1670,1928,3231,367,25,5,1911,Ice Hockey
+2023,AIOWF,Luge,Luge,Luge,654,172,482,582,72,0,1,445,Luge
+2023,AIOWF,Skating,Figure Skating,Figure Skating,1004,439,565,923,81,7,1,656,Figure Skating
+2023,AIOWF,Skating,Short Track,Short Track,1407,521,886,1307,100,3,2,1164,Short Track
+2023,AIOWF,Skating,Skating,Skating,2,0,2,2,0,0,0,2,Skating
+2023,AIOWF,Skating,Speed Skating,Speed Skating,8,0,8,7,1,0,0,1,Speed Skating
+2023,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,968,362,606,863,105,0,0,952,Speed Skating 1500m or less
+2023,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,1019,335,684,870,149,1,0,1034,Speed Skating greater than 1500m
+2023,AIOWF,Skating,Synchronized Skating,Synchronized Skating,34,26,8,33,1,1,0,13,Synchronized Skating
+2023,AIOWF,Skiing,Alpine,Alpine,1525,419,1106,1339,186,3,1,1205,Alpine
+2023,AIOWF,Skiing,Cross-Country,Cross-Country,2996,1006,1990,2438,558,4,1,3052,Cross-Country
+2023,AIOWF,Skiing,Freestyle (all subdisciplines),Freestyle (all subdisciplines),944,312,632,889,55,2,0,633,Freestyle (all subdisciplines)
+2023,AIOWF,Skiing,Freestyle/Aerials,Freestyle/Aerials,31,28,3,31,0,0,0,18,Freestyle/Aerials
+2023,AIOWF,Skiing,Freestyle/Halfpipe,Freestyle/Halfpipe,21,20,1,21,0,0,0,15,Freestyle/Halfpipe
+2023,AIOWF,Skiing,Nordic Combined,Nordic Combined,661,171,490,521,140,1,2,637,Nordic Combined
+2023,AIOWF,Skiing,Ski Jumping,Ski Jumping,489,199,290,452,37,0,0,208,Ski Jumping
+2023,AIOWF,Skiing,Skiing,Skiing,2,2,0,2,0,0,0,0,Skiing
+2023,AIOWF,Skiing,Snowboard (all subdisciplines),Snowboard (all subdisciplines),1011,332,679,948,63,1,1,462,Snowboard (all subdisciplines)
+2023,AIOWF,Skiing,Snowboard/Big Air,Snowboard/Big Air,11,11,0,11,0,0,0,0,Snowboard/Big Air
+2023,AIOWF,Skiing,Snowboard/Halfpipe,Snowboard/Halfpipe,37,30,7,34,3,0,0,37,Snowboard/Halfpipe
+2023,AIOWF,Skiing,Telemark,Telemark,25,10,15,25,0,0,0,0,Telemark
+2023,ASOIF,Aquatics,Aquatics,Aquatics,18,13,5,18,0,1,0,6,Aquatics
+2023,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,883,232,651,832,51,0,1,508,Artistic Swimming
+2023,ASOIF,Aquatics,Diving,Diving,1113,425,688,1044,69,2,1,450,Diving
+2023,ASOIF,Aquatics,Long Distance 800m and greater,Long Distance 800m and greater,4,3,1,4,0,0,0,6,Long Distance 800m and greater
+2023,ASOIF,Aquatics,Open Water,Open Water,1048,321,727,942,106,0,2,813,Open Water
+2023,ASOIF,Aquatics,Swimming,Swimming,43,24,19,42,1,0,1,24,Swimming
+2023,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,1316,486,830,1219,97,4,2,1066,Swimming Long Distance 800m or greater
+2023,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,5064,1946,3118,4604,460,17,7,3707,Swimming Middle Distance 200-400m
+2023,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,5407,2411,2996,4903,504,20,4,3699,Swimming Sprint 100m or less
+2023,ASOIF,Aquatics,Water Polo,Water Polo,2269,842,1427,1982,287,4,2,1296,Water Polo
+2023,ASOIF,Archery,Archery,Archery,781,373,408,764,17,2,2,100,Archery
+2023,ASOIF,Archery,Compound,Compound,205,125,80,205,0,1,1,24,Compound
+2023,ASOIF,Archery,Recurve,Recurve,332,174,158,332,0,1,0,60,Recurve
+2023,ASOIF,Athletics,Combined events,Combined events,1162,473,689,1033,129,3,2,998,Combined Events
+2023,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,11,11,0,11,0,0,0,5,Cross Country | Short Trail | Trail and Mountain Running
+2023,ASOIF,Athletics,Jumps,Field,4503,2011,2492,4002,501,18,0,3574,Jumps
+2023,ASOIF,Athletics,Long distance (3000m or more),Long distance,16799,8384,8415,15015,1784,183,40,14972,Long Distance 3000m or greater
+2023,ASOIF,Athletics,Marathon and road running,Long distance,41,38,3,41,0,0,0,33,Half Marathon | Marathon
+2023,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,4180,1831,2349,3747,433,18,8,3907,Middle Distance 800-1500m
+2023,ASOIF,Athletics,Not specified,Not specified,76,50,26,72,4,1,0,50,Athletics
+2023,ASOIF,Athletics,Race walk,Long distance,4,4,0,4,0,0,0,0,Race Walk
+2023,ASOIF,Athletics,Sprint (400m or less),Sprint,10076,4144,5932,8872,1204,71,18,8739,Sprint 400m or less
+2023,ASOIF,Athletics,Throws,Field,4739,1943,2796,4055,684,38,9,3888,Throws
+2023,ASOIF,Athletics,Track (not split),Track (not split),2,2,0,2,0,0,0,0,Track
+2023,ASOIF,Badminton,Badminton,Badminton,2420,1052,1368,2095,325,6,2,1247,Badminton
+2023,ASOIF,Basketball,3 on,3 on,683,260,423,630,53,3,1,339,3 on 3
+2023,ASOIF,Basketball,Basketball,Basketball,5848,3180,2668,5576,272,48,13,2601,Basketball
+2023,ASOIF,Boxing,AIBA Pro Boxing,AIBA Pro Boxing,5,0,5,5,0,0,0,2,AIBA Pro Boxing
+2023,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,19,4,15,18,1,0,0,10,Canoe Kayak
+2023,ASOIF,Canoe,Canoe Polo,Canoe Polo,37,31,6,35,2,0,0,9,Canoe Polo
+2023,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,916,358,558,842,74,4,0,668,Canoe Slalom
+2023,ASOIF,Canoe,Dragon Boat,Dragon Boat,12,0,12,11,1,0,0,6,Dragon Boat
+2023,ASOIF,Canoe,Freestyle,Freestyle,11,0,11,9,2,0,0,10,Freestyle
+2023,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,1171,486,685,1085,86,18,4,828,Long Distance 1000m
+2023,ASOIF,Canoe,Marathon,Marathon,124,63,61,119,5,2,1,77,Marathon
+2023,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,1748,550,1198,1591,157,4,1,1235,Middle Distance 500m
+2023,ASOIF,Canoe,Ocean Racing,Ocean Racing,11,6,5,8,3,0,0,15,Ocean Racing
+2023,ASOIF,Canoe,Sprint 200m,Sprint 200m,852,353,499,775,77,2,0,618,Sprint 200m
+2023,ASOIF,Canoe,Stand-Up Paddling,Stand-Up Paddling,13,11,2,12,1,0,0,4,Stand-Up Paddling
+2023,ASOIF,Canoe,Wildwater,Wildwater,35,22,13,34,1,0,0,27,Wildwater
+2023,ASOIF,Cycling,BMX,BMX,1076,516,560,995,81,5,3,669,BMX | BMX Freestyle Park | BMX Racing
+2023,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,1119,806,313,1028,91,2,0,854,Cyclo-Cross
+2023,ASOIF,Cycling,Mountain bike,Mountain bike,2944,1739,1205,2686,258,25,3,2394,Mountain Bike | Mountain Bike - Cross Country | Mountain Bike Downhill | Mountain Bike Endurance | Mountain Bike Sprint
+2023,ASOIF,Cycling,Not specified,Not specified,47,43,4,46,1,1,0,40,Cycling
+2023,ASOIF,Cycling,Road,Road,15405,6963,8442,13503,1902,119,19,15745,Road
+2023,ASOIF,Cycling,Track (not split),Track,25,16,9,25,0,0,0,10,Track
+2023,ASOIF,Cycling,Track endurance,Track,2392,1011,1381,2052,340,9,2,1984,Track Endurance
+2023,ASOIF,Cycling,Track sprint,Track,1826,794,1032,1626,200,15,0,1351,Track Sprint
+2023,ASOIF,Cycling,Trials and bike handling,Other,135,132,3,135,0,3,0,21,Bike Handling Skills | Trials
+2023,ASOIF,Equestrian,Dressage,Dressage,233,155,78,229,4,1,0,48,Dressage
+2023,ASOIF,Equestrian,Driving,Driving,35,34,1,35,0,1,0,1,Driving
+2023,ASOIF,Equestrian,Endurance,Endurance,68,48,20,68,0,0,0,14,Endurance
+2023,ASOIF,Equestrian,Equestrian,Equestrian,18,15,3,16,2,0,0,8,Equestrian
+2023,ASOIF,Equestrian,Eventing,Eventing,305,149,156,296,9,6,0,111,Eventing
+2023,ASOIF,Equestrian,Jumping,Jumping,397,227,170,383,14,1,1,137,Jumping
+2023,ASOIF,Equestrian,Vaulting,Vaulting,91,75,16,89,2,0,0,19,Vaulting
+2023,ASOIF,Fencing,Epee,Epee,806,373,433,767,39,3,1,280,Epee
+2023,ASOIF,Fencing,Fencing,Fencing,18,8,10,18,0,0,0,4,Fencing
+2023,ASOIF,Fencing,Foil,Foil,695,338,357,669,26,1,2,207,Foil
+2023,ASOIF,Fencing,Sabre,Sabre,774,337,437,742,32,3,0,249,Sabre
+2023,ASOIF,Field Hockey,Field Hockey,Field Hockey,2117,730,1387,1862,255,7,5,1298,Field Hockey
+2023,ASOIF,Field Hockey,Indoor,Indoor,54,38,16,51,3,0,0,29,Indoor
+2023,ASOIF,Football,Beach Football,Beach Football,542,443,99,536,6,0,1,106,Beach Football
+2023,ASOIF,Football,FIFA eSports,FIFA eSports,53,53,0,53,0,0,0,52,FIFA eSports
+2023,ASOIF,Football,Football,Football,33710,19007,14703,31174,2536,74,38,15628,Football
+2023,ASOIF,Football,Futsal,Futsal,1206,1111,95,1171,35,15,2,379,Futsal
+2023,ASOIF,Golf,Golf,Golf,413,256,157,412,1,5,0,126,Golf
+2023,ASOIF,Gymnastics,Acrobatic,Acrobatic,261,177,84,241,20,0,0,85,Acrobatic
+2023,ASOIF,Gymnastics,Aerobic,Aerobic,143,124,19,135,8,1,0,42,Aerobic
+2023,ASOIF,Gymnastics,Artistic,Artistic,2192,696,1496,1962,230,6,4,1337,Artistic
+2023,ASOIF,Gymnastics,Gymnastics,Gymnastics,18,8,10,18,0,0,0,14,Gymnastics
+2023,ASOIF,Gymnastics,Parkour,Parkour,14,14,0,12,2,0,0,9,Parkour
+2023,ASOIF,Gymnastics,Rhythmic,Rhythmic,715,393,322,678,37,0,13,318,Rhythmic
+2023,ASOIF,Gymnastics,Trampoline,Trampoline,526,254,272,503,23,4,0,231,Trampoline
+2023,ASOIF,Gymnastics,Tumbling,Tumbling,12,6,6,11,1,0,0,6,Tumbling
+2023,ASOIF,Handball,Beach,Beach,192,112,80,184,8,2,0,67,Beach
+2023,ASOIF,Handball,Indoor,Indoor,4977,2330,2647,4537,440,15,4,2269,Indoor
+2023,ASOIF,Judo,Judo,Judo,4822,1963,2859,4544,278,42,10,2479,Judo
+2023,ASOIF,Modern Pentathlon,Modern Pentathlon,Modern Pentathlon,901,331,570,824,77,0,2,443,Modern Pentathlon
+2023,ASOIF,Roller Sports,Alpine and Inline Downhill,Alpine and Inline Downhill,8,8,0,7,1,0,0,4,Alpine and Inline Downhill
+2023,ASOIF,Roller Sports,Artistic,Artistic,74,61,13,73,1,0,0,28,Artistic
+2023,ASOIF,Roller Sports,Hockey,Hockey,120,96,24,110,10,5,0,63,Hockey
+2023,ASOIF,Roller Sports,Inline Freestyle,Inline Freestyle,5,4,1,5,0,0,0,2,Inline Freestyle
+2023,ASOIF,Roller Sports,Inline Speed Skating Distance greater than 1000m,Inline Speed Skating Distance greater than 1000m,262,171,91,230,32,4,0,218,Inline Speed Skating Distance greater than 1000m
+2023,ASOIF,Roller Sports,Inline Speed Skating Sprint 1000m or less,Inline Speed Skating Sprint 1000m or less,231,130,101,200,31,3,0,143,Inline Speed Skating Sprint 1000m or less
+2023,ASOIF,Roller Sports,Roller Derby,Roller Derby,2,2,0,2,0,0,0,0,Roller Derby
+2023,ASOIF,Roller Sports,Roller Freestyle,Roller Freestyle,51,13,38,51,0,0,0,15,Roller Freestyle
+2023,ASOIF,Roller Sports,Scooter,Scooter,13,13,0,12,1,0,0,5,Scooter
+2023,ASOIF,Roller Sports,Skate-Cross,Skate-Cross,4,4,0,4,0,0,0,2,Skate-Cross
+2023,ASOIF,Roller Sports,Skateboarding,Skateboarding,358,152,206,343,15,0,2,196,Skateboarding
+2023,ASOIF,Rowing,Beach Sprint,Beach Sprint,40,32,8,37,3,0,0,31,Beach Sprint
+2023,ASOIF,Rowing,Rowing,Rowing,6022,1579,4443,5202,820,24,10,5445,Rowing
+2023,ASOIF,Rugby,Fifteens,Fifteens,8161,3518,4643,7486,675,53,8,4930,Fifteens
+2023,ASOIF,Rugby,Rugby Union,Rugby Union,41,18,23,37,4,1,0,13,Rugby Union
+2023,ASOIF,Rugby,Sevens,Sevens,2188,861,1327,1914,274,4,0,1294,Sevens
+2023,ASOIF,Sailing,470 helm,470 helm,5,0,5,5,0,0,0,1,470 helm
+2023,ASOIF,Sailing,49er crew,49er crew,1,1,0,1,0,0,0,0,49er crew
+2023,ASOIF,Sailing,49erFX crew,49erFX crew,2,1,1,2,0,0,0,2,49erFX crew
+2023,ASOIF,Sailing,Formula Kite,Formula Kite,3,3,0,3,0,0,0,0,Formula Kite
+2023,ASOIF,Sailing,ILCA,ILCA,1,1,0,1,0,0,0,0,ILCA 6
+2023,ASOIF,Sailing,Kiteboarding,Kiteboarding,1,0,1,1,0,0,0,0,Kiteboarding
+2023,ASOIF,Sailing,Laser-R,Laser-R,8,4,4,8,0,0,0,2,Laser-R
+2023,ASOIF,Sailing,Laser-S,Laser-S,2,0,2,2,0,0,0,1,Laser-S
+2023,ASOIF,Sailing,NACRA 17 crew,NACRA 17 crew,5,1,4,5,0,0,0,1,NACRA 17 crew
+2023,ASOIF,Sailing,RS:X,RS:X,22,0,22,21,1,0,0,10,RS:X
+2023,ASOIF,Sailing,Sailing Non-Olympic Class,Sailing Non-Olympic Class,824,247,577,792,32,1,1,330,Sailing Non-Olympic Class
+2023,ASOIF,Sailing,iQFoil,iQFoil,3,3,0,3,0,0,0,0,iQFoil
+2023,ASOIF,Shooting,Pistol,Pistol,337,210,127,337,0,3,0,68,Pistol
+2023,ASOIF,Shooting,Rifle,Rifle,368,229,139,368,0,3,2,82,Rifle
+2023,ASOIF,Shooting,Running Target,Running Target,4,3,1,4,0,0,0,0,Running Target
+2023,ASOIF,Shooting,Shooting,Shooting,1393,615,778,1385,8,5,0,69,Shooting
+2023,ASOIF,Shooting,Shotgun,Shotgun,331,230,101,331,0,2,1,114,Shotgun
+2023,ASOIF,Sport Climbing,Boulder,Boulder,161,85,76,153,8,0,0,94,Boulder
+2023,ASOIF,Sport Climbing,Combined Events,Combined Events,201,88,113,184,17,3,0,122,Combined
+2023,ASOIF,Sport Climbing,Lead,Lead,131,68,63,123,8,2,0,81,Lead
+2023,ASOIF,Sport Climbing,Speed,Speed,417,144,273,386,31,0,1,237,Speed
+2023,ASOIF,Sport Climbing,Sport Climbing,Sport Climbing,112,41,71,105,7,0,0,61,Sport Climbing
+2023,ASOIF,Surfing,Stand Up Paddle,Stand Up Paddle,68,53,15,65,3,0,0,37,Stand Up Paddle
+2023,ASOIF,Surfing,Surfing,Surfing,302,176,126,289,13,1,0,203,Surfing
+2023,ASOIF,Table Tennis,Table Tennis,Table Tennis,1256,557,699,1215,41,2,0,402,Table Tennis
+2023,ASOIF,Taekwondo,Poomsae,Poomsae,123,70,53,120,3,0,0,44,Poomsae
+2023,ASOIF,Taekwondo,Sparring,Sparring,2609,1333,1276,2442,167,20,13,1304,Sparring
+2023,ASOIF,Taekwondo,Taekwondo,Taekwondo,50,16,34,48,2,1,0,20,Taekwondo
+2023,ASOIF,Tennis,Tennis,Tennis,7383,4491,2892,6299,1084,11,7,7287,Tennis
+2023,ASOIF,Triathlon,Aquathlon,Aquathlon,39,30,9,38,1,0,0,37,Aquathlon
+2023,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,23,17,6,23,0,0,0,19,Cross Triathlon
+2023,ASOIF,Triathlon,Duathlon,Duathlon,155,116,39,150,5,0,0,154,Duathlon
+2023,ASOIF,Triathlon,Long Distance,Long Distance,29,4,25,23,6,0,0,30,Long Distance
+2023,ASOIF,Triathlon,Triathlon,Triathlon,4031,2220,1811,3614,417,17,4,4353,Triathlon
+2023,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,40,32,8,36,4,0,0,44,Winter Triathlon
+2023,ASOIF,Volleyball,Beach,Beach,972,417,555,914,58,3,3,443,Beach
+2023,ASOIF,Volleyball,Volleyball,Volleyball,4088,1932,2156,3750,338,16,3,1501,Volleyball
+2023,ASOIF,Weightlifting,Weightlifting,Weightlifting,12103,5583,6520,10029,2074,214,32,10647,Weightlifting
+2023,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,103,86,17,92,11,2,0,59,Beach Wrestling
+2023,ASOIF,Wrestling,Freestyle,Freestyle,1992,938,1054,1853,139,22,3,1451,Freestyle
+2023,ASOIF,Wrestling,Grappling,Grappling,47,43,4,42,5,0,1,19,Grappling
+2023,ASOIF,Wrestling,Greco-Roman,Greco-Roman,1729,799,930,1612,117,21,5,1128,Greco-Roman
+2023,ASOIF,Wrestling,Pankration,Pankration,7,7,0,7,0,0,0,2,Pankration
+2023,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,127,103,24,125,2,8,2,16,Traditional Wrestling
+2023,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,977,460,517,898,79,6,7,602,Women's Freestyle
+2023,ASOIF,Wrestling,Wrestling,Wrestling,2353,927,1426,2143,210,23,6,1224,Wrestling
+2024,AIOWF,Biathlon,Biathlon,Biathlon,2732,1045,1687,2310,422,5,0,2763,Biathlon
+2024,AIOWF,Bobsleigh,Bobsleigh,Bobsleigh,1066,312,754,929,137,6,0,985,Bobsleigh
+2024,AIOWF,Bobsleigh,Skeleton,Skeleton,375,123,252,334,41,0,0,231,Skeleton
+2024,AIOWF,Curling,Curling,Curling,514,208,306,498,16,4,0,150,Curling
+2024,AIOWF,Ice Hockey,Ice Hockey,Ice Hockey,4050,2021,2029,3541,509,30,2,2045,Ice Hockey
+2024,AIOWF,Luge,Luge,Luge,646,179,467,567,79,2,3,417,Luge
+2024,AIOWF,Skating,Figure Skating,Figure Skating,994,424,570,878,116,3,0,814,Figure Skating
+2024,AIOWF,Skating,Short Track,Short Track,1641,590,1051,1475,166,6,0,1317,Short Track
+2024,AIOWF,Skating,Speed Skating,Speed Skating,5,3,2,5,0,0,0,3,Speed Skating
+2024,AIOWF,Skating,Speed Skating 1500m or less,Speed Skating 1500m or less,1195,481,714,1006,189,4,1,1058,Speed Skating 1500m or less
+2024,AIOWF,Skating,Speed Skating greater than 1500m,Speed Skating greater than 1500m,1084,427,657,935,149,0,0,930,Speed Skating greater than 1500m
+2024,AIOWF,Skating,Synchronized Skating,Synchronized Skating,26,26,0,26,0,0,0,8,Synchronized Skating
+2024,AIOWF,Skiing,Alpine,Alpine,1490,385,1105,1325,165,3,1,954,Alpine
+2024,AIOWF,Skiing,Cross-Country,Cross-Country,3069,993,2076,2476,593,2,2,2756,Cross-Country
+2024,AIOWF,Skiing,Freestyle (all subdisciplines),Freestyle (all subdisciplines),1004,250,754,939,65,4,0,553,Freestyle (all subdisciplines)
+2024,AIOWF,Skiing,Freestyle/Aerials,Freestyle/Aerials,33,30,3,33,0,0,0,35,Freestyle/Aerials
+2024,AIOWF,Skiing,Freestyle/Halfpipe,Freestyle/Halfpipe,2,0,2,2,0,0,0,4,Freestyle/Halfpipe
+2024,AIOWF,Skiing,Nordic Combined,Nordic Combined,669,175,494,540,129,0,0,533,Nordic Combined
+2024,AIOWF,Skiing,Ski Jumping,Ski Jumping,437,204,233,411,26,0,0,169,Ski Jumping
+2024,AIOWF,Skiing,Snowboard (all subdisciplines),Snowboard (all subdisciplines),918,283,635,844,74,5,0,482,Snowboard (all subdisciplines)
+2024,AIOWF,Skiing,Snowboard/Big Air,Snowboard/Big Air,1,0,1,1,0,0,0,0,Snowboard/Big Air
+2024,AIOWF,Skiing,Snowboard/Halfpipe,Snowboard/Halfpipe,17,9,8,16,1,0,0,15,Snowboard/Halfpipe
+2024,AIOWF,Skiing,Telemark,Telemark,4,0,4,0,4,0,0,4,Telemark
+2024,ASOIF,Aquatics,Aquatics,Aquatics,11,10,1,11,0,1,0,6,Aquatics
+2024,ASOIF,Aquatics,Artistic Swimming,Artistic Swimming,849,237,612,770,79,1,0,677,Artistic Swimming
+2024,ASOIF,Aquatics,Diving,Diving,1061,400,661,975,86,3,1,608,Diving
+2024,ASOIF,Aquatics,Open Water,Open Water,908,283,625,805,103,2,0,891,Open Water
+2024,ASOIF,Aquatics,Swimming,Swimming,22,10,12,22,0,1,0,29,Swimming
+2024,ASOIF,Aquatics,Swimming Long Distance 800m or greater,Swimming Long Distance 800m or greater,1609,582,1027,1431,178,4,1,1429,Swimming Long Distance 800m or greater
+2024,ASOIF,Aquatics,Swimming Middle Distance 200-400m,Swimming Middle Distance 200-400m,5166,1941,3225,4675,491,11,4,4083,Swimming Middle Distance 200-400m
+2024,ASOIF,Aquatics,Swimming Sprint 100m or less,Swimming Sprint 100m or less,5746,2385,3361,5091,655,17,2,4596,Swimming Sprint 100m or less
+2024,ASOIF,Aquatics,Water Polo,Water Polo,2075,803,1272,1806,269,6,1,1397,Water Polo
+2024,ASOIF,Archery,Archery,Archery,632,286,346,625,7,2,1,136,Archery
+2024,ASOIF,Archery,Compound,Compound,161,94,67,159,2,3,3,15,Compound
+2024,ASOIF,Archery,Recurve,Recurve,315,153,162,309,6,0,1,95,Recurve
+2024,ASOIF,Athletics,Combined events,Combined events,1115,424,691,965,150,6,2,1059,Combined Events
+2024,ASOIF,Athletics,"Cross country, mountain and trail",Off-road running,190,186,4,182,8,4,0,212,Cross Country | Trail and Mountain Running
+2024,ASOIF,Athletics,Jumps,Field,4599,1851,2748,4077,522,12,6,3917,Jumps
+2024,ASOIF,Athletics,Long distance (3000m or more),Long distance,18544,8602,9942,16366,2178,168,36,17694,Long Distance 3000m or greater
+2024,ASOIF,Athletics,Marathon and road running,Long distance,14,11,3,14,0,0,0,7,Half Marathon | Marathon
+2024,ASOIF,Athletics,Middle distance (800-1500m),Middle distance,4306,1765,2541,3794,512,36,3,4346,Middle Distance 800-1500m
+2024,ASOIF,Athletics,Not specified,Not specified,54,36,18,52,2,0,1,43,Athletics
+2024,ASOIF,Athletics,Race walk,Long distance,4,2,2,4,0,0,0,3,Race Walk
+2024,ASOIF,Athletics,Sprint (400m or less),Sprint,10515,3886,6629,9155,1360,65,23,10048,Sprint 400m or less
+2024,ASOIF,Athletics,Throws,Field,4699,1837,2862,4048,651,29,6,4086,Throws
+2024,ASOIF,Athletics,Track (not split),Track (not split),4,3,1,4,0,0,0,2,Track
+2024,ASOIF,Badminton,Badminton,Badminton,2435,1010,1425,2044,391,3,4,1570,Badminton
+2024,ASOIF,Basketball,3 on,3 on,600,227,373,540,60,5,0,471,3 on 3
+2024,ASOIF,Basketball,Basketball,Basketball,5775,3263,2512,5509,266,52,13,3022,Basketball
+2024,ASOIF,Canoe,Canoe Kayak,Canoe Kayak,11,8,3,11,0,0,0,5,Canoe Kayak
+2024,ASOIF,Canoe,Canoe Polo,Canoe Polo,65,58,7,65,0,0,0,59,Canoe Polo
+2024,ASOIF,Canoe,Canoe Slalom,Canoe Slalom,1098,420,678,1000,98,3,1,1102,Canoe Slalom
+2024,ASOIF,Canoe,Dragon Boat,Dragon Boat,12,11,1,12,0,0,0,7,Dragon Boat
+2024,ASOIF,Canoe,Freestyle,Freestyle,33,13,20,33,0,0,0,22,Freestyle
+2024,ASOIF,Canoe,Long Distance 1000m,Long Distance 1000m,1188,466,722,1074,114,12,0,908,Long Distance 1000m
+2024,ASOIF,Canoe,Marathon,Marathon,193,133,60,182,11,1,0,147,Marathon
+2024,ASOIF,Canoe,Middle Distance 500m,Middle Distance 500m,2222,676,1546,1942,280,13,4,1883,Middle Distance 500m
+2024,ASOIF,Canoe,Ocean Racing,Ocean Racing,11,9,2,10,1,0,0,7,Ocean Racing
+2024,ASOIF,Canoe,Sprint 200m,Sprint 200m,777,263,514,698,79,4,0,607,Sprint 200m
+2024,ASOIF,Canoe,Stand-Up Paddling,Stand-Up Paddling,5,5,0,5,0,0,0,0,Stand-Up Paddling
+2024,ASOIF,Canoe,Wildwater,Wildwater,47,46,1,47,0,0,0,26,Wildwater
+2024,ASOIF,Cycling,BMX,BMX,1283,564,719,1103,180,8,1,1062,BMX | BMX Freestyle Park | BMX Racing
+2024,ASOIF,Cycling,Cyclo-cross,Cyclo-cross,895,601,294,817,78,1,0,646,Cyclo-Cross
+2024,ASOIF,Cycling,Mountain bike,Mountain bike,3109,1729,1380,2766,343,16,2,2831,Mountain Bike | Mountain Bike - Cross Country | Mountain Bike Downhill | Mountain Bike Endurance | Mountain Bike Sprint
+2024,ASOIF,Cycling,Not specified,Not specified,14,11,3,14,0,1,0,11,Cycling
+2024,ASOIF,Cycling,Road,Road,16360,7215,9145,13958,2402,150,16,19659,Road
+2024,ASOIF,Cycling,Track (not split),Track,25,14,11,21,4,1,0,15,Track
+2024,ASOIF,Cycling,Track endurance,Track,2503,1037,1466,2104,399,12,2,2378,Track Endurance
+2024,ASOIF,Cycling,Track sprint,Track,1846,720,1126,1502,344,8,1,1845,Track Sprint
+2024,ASOIF,Cycling,Trials and bike handling,Other,121,120,1,119,2,2,0,62,Bike Handling Skills
+2024,ASOIF,Equestrian,Dressage,Dressage,205,102,103,200,5,2,0,49,Dressage
+2024,ASOIF,Equestrian,Driving,Driving,25,24,1,25,0,1,0,0,Driving
+2024,ASOIF,Equestrian,Endurance,Endurance,73,42,31,72,1,4,1,31,Endurance
+2024,ASOIF,Equestrian,Equestrian,Equestrian,17,15,2,17,0,1,0,4,Equestrian
+2024,ASOIF,Equestrian,Eventing,Eventing,269,118,151,257,12,5,0,135,Eventing
+2024,ASOIF,Equestrian,Jumping,Jumping,334,181,153,325,9,1,1,117,Jumping
+2024,ASOIF,Equestrian,Vaulting,Vaulting,28,20,8,28,0,0,0,4,Vaulting
+2024,ASOIF,Fencing,Epee,Epee,846,400,446,821,25,1,0,311,Epee
+2024,ASOIF,Fencing,Fencing,Fencing,15,7,8,15,0,0,0,4,Fencing
+2024,ASOIF,Fencing,Foil,Foil,735,343,392,712,23,7,3,294,Foil
+2024,ASOIF,Fencing,Sabre,Sabre,776,372,404,756,20,0,0,295,Sabre
+2024,ASOIF,Field Hockey,Field Hockey,Field Hockey,2077,805,1272,1856,221,9,2,1557,Field Hockey
+2024,ASOIF,Field Hockey,Indoor,Indoor,86,78,8,80,6,1,0,71,Indoor
+2024,ASOIF,Football,Beach Football,Beach Football,273,222,51,271,2,0,1,84,Beach Football
+2024,ASOIF,Football,FIFA eSports,FIFA eSports,35,35,0,35,0,0,0,1,FIFA eSports
+2024,ASOIF,Football,Football,Football,35377,19802,15575,33226,2151,79,66,16205,Football
+2024,ASOIF,Football,Futsal,Futsal,1602,1393,209,1572,30,14,5,469,Futsal
+2024,ASOIF,Golf,Golf,Golf,504,299,205,488,16,3,0,198,Golf
+2024,ASOIF,Gymnastics,Acrobatic,Acrobatic,171,94,77,146,25,0,0,78,Acrobatic
+2024,ASOIF,Gymnastics,Aerobic,Aerobic,245,155,90,231,14,0,0,81,Aerobic
+2024,ASOIF,Gymnastics,Artistic,Artistic,2309,710,1599,2067,242,3,4,1743,Artistic
+2024,ASOIF,Gymnastics,Gymnastics,Gymnastics,6,3,3,4,2,0,0,2,Gymnastics
+2024,ASOIF,Gymnastics,Parkour,Parkour,46,29,17,44,2,1,0,18,Parkour
+2024,ASOIF,Gymnastics,Rhythmic,Rhythmic,798,352,446,724,74,1,10,389,Rhythmic
+2024,ASOIF,Gymnastics,TeamGym,TeamGym,5,4,1,4,1,0,0,1,TeamGym
+2024,ASOIF,Gymnastics,Trampoline,Trampoline,593,255,338,534,59,1,0,320,Trampoline
+2024,ASOIF,Gymnastics,Tumbling,Tumbling,17,13,4,15,2,0,0,4,Tumbling
+2024,ASOIF,Handball,Beach,Beach,153,144,9,145,8,2,2,41,Beach
+2024,ASOIF,Handball,Indoor,Indoor,4853,2409,2444,4585,268,39,5,2281,Indoor
+2024,ASOIF,Judo,Judo,Judo,5392,2044,3348,4933,459,34,13,3204,Judo
+2024,ASOIF,Modern Pentathlon,Modern Pentathlon,Modern Pentathlon,862,317,545,814,48,0,1,506,Modern Pentathlon
+2024,ASOIF,Roller Sports,Alpine and Inline Downhill,Alpine and Inline Downhill,10,10,0,8,2,0,0,8,Alpine and Inline Downhill
+2024,ASOIF,Roller Sports,Artistic,Artistic,32,31,1,31,1,0,0,14,Artistic
+2024,ASOIF,Roller Sports,Hockey,Hockey,128,101,27,119,9,1,0,77,Hockey
+2024,ASOIF,Roller Sports,Inline Freestyle,Inline Freestyle,17,4,13,17,0,0,0,8,Inline Freestyle
+2024,ASOIF,Roller Sports,Inline Speed Skating Distance greater than 1000m,Inline Speed Skating Distance greater than 1000m,220,125,95,188,32,3,1,123,Inline Speed Skating Distance greater than 1000m
+2024,ASOIF,Roller Sports,Inline Speed Skating Sprint 1000m or less,Inline Speed Skating Sprint 1000m or less,209,124,85,182,27,0,0,163,Inline Speed Skating Sprint 1000m or less
+2024,ASOIF,Roller Sports,Roller Derby,Roller Derby,7,7,0,7,0,0,0,0,Roller Derby
+2024,ASOIF,Roller Sports,Roller Freestyle,Roller Freestyle,49,28,21,47,2,0,0,45,Roller Freestyle
+2024,ASOIF,Roller Sports,Roller Sports,Roller Sports,1,1,0,1,0,0,0,0,Roller Sports
+2024,ASOIF,Roller Sports,Scooter,Scooter,19,19,0,19,0,0,0,13,Scooter
+2024,ASOIF,Roller Sports,Skate-Cross,Skate-Cross,6,6,0,6,0,0,0,3,Skate-Cross
+2024,ASOIF,Roller Sports,Skateboarding,Skateboarding,381,179,202,352,29,0,1,231,Skateboarding
+2024,ASOIF,Rowing,Beach Sprint,Beach Sprint,9,8,1,9,0,0,0,0,Beach Sprint
+2024,ASOIF,Rowing,Rowing,Rowing,6184,1563,4621,5308,876,13,8,5941,Rowing
+2024,ASOIF,Rugby,Fifteens,Fifteens,7325,3411,3914,6615,710,55,6,4732,Fifteens
+2024,ASOIF,Rugby,Rugby Union,Rugby Union,37,16,21,28,9,0,0,19,Rugby Union
+2024,ASOIF,Rugby,Sevens,Sevens,2221,725,1496,1887,334,7,2,1943,Sevens
+2024,ASOIF,Sailing,470 crew,470 crew,31,14,17,30,1,0,0,27,470 crew
+2024,ASOIF,Sailing,470 helm,470 helm,12,9,3,12,0,0,0,9,470 helm
+2024,ASOIF,Sailing,49er crew,49er crew,19,9,10,17,2,0,0,15,49er crew
+2024,ASOIF,Sailing,49er helm,49er helm,7,4,3,5,2,0,0,9,49er helm
+2024,ASOIF,Sailing,49erFX crew,49erFX crew,26,12,14,24,2,0,0,17,49erFX crew
+2024,ASOIF,Sailing,49erFX helm,49erFX helm,6,4,2,6,0,0,0,2,49erFX helm
+2024,ASOIF,Sailing,Formula Kite,Formula Kite,27,11,16,25,2,0,0,29,Formula Kite
+2024,ASOIF,Sailing,ILCA,ILCA,66,38,28,65,1,1,0,33,ILCA 6 | ILCA 7
+2024,ASOIF,Sailing,Laser-R,Laser-R,5,0,5,2,3,0,0,3,Laser-R
+2024,ASOIF,Sailing,Laser-S,Laser-S,2,0,2,1,1,0,0,1,Laser-S
+2024,ASOIF,Sailing,NACRA 17 crew,NACRA 17 crew,26,4,22,23,3,0,0,19,NACRA 17 crew
+2024,ASOIF,Sailing,NACRA 17 helm,NACRA 17 helm,2,1,1,2,0,0,0,0,NACRA 17 helm
+2024,ASOIF,Sailing,RS:X,RS:X,4,0,4,2,2,0,0,2,RS:X
+2024,ASOIF,Sailing,Sailing Non-Olympic Class,Sailing Non-Olympic Class,727,132,595,668,59,1,0,460,Sailing Non-Olympic Class
+2024,ASOIF,Sailing,Special Events,Special Events,39,28,11,39,0,0,0,0,Special Events
+2024,ASOIF,Sailing,iQFoil,iQFoil,47,22,25,44,3,0,0,41,iQFoil
+2024,ASOIF,Shooting,Pistol,Pistol,289,182,107,289,0,1,0,49,Pistol
+2024,ASOIF,Shooting,Rifle,Rifle,278,191,87,278,0,1,1,45,Rifle
+2024,ASOIF,Shooting,Running Target,Running Target,2,1,1,2,0,0,0,0,Running Target
+2024,ASOIF,Shooting,Shooting,Shooting,1258,564,694,1236,22,6,0,302,Shooting
+2024,ASOIF,Shooting,Shotgun,Shotgun,223,134,89,223,0,1,0,30,Shotgun
+2024,ASOIF,Sport Climbing,Boulder,Boulder,179,125,54,169,10,2,0,108,Boulder
+2024,ASOIF,Sport Climbing,Combined Events,Combined Events,292,126,166,271,21,7,0,209,Combined
+2024,ASOIF,Sport Climbing,Lead,Lead,176,114,62,164,12,1,0,104,Lead
+2024,ASOIF,Sport Climbing,Speed,Speed,414,188,226,385,29,1,0,265,Speed
+2024,ASOIF,Sport Climbing,Sport Climbing,Sport Climbing,81,23,58,75,6,0,0,43,Sport Climbing
+2024,ASOIF,Surfing,Stand Up Paddle,Stand Up Paddle,47,33,14,43,4,0,0,21,Stand Up Paddle
+2024,ASOIF,Surfing,Surfing,Surfing,292,121,171,270,22,2,0,242,Surfing
+2024,ASOIF,Surfing,Wind Surfing,Wind Surfing,1,0,1,1,0,0,0,1,Wind Surfing
+2024,ASOIF,Table Tennis,Table Tennis,Table Tennis,1285,526,759,1181,104,1,1,573,Table Tennis
+2024,ASOIF,Taekwondo,Poomsae,Poomsae,153,95,58,152,1,1,0,56,Poomsae
+2024,ASOIF,Taekwondo,Sparring,Sparring,2244,982,1262,2121,123,11,5,1298,Sparring
+2024,ASOIF,Taekwondo,Taekwondo,Taekwondo,67,22,45,67,0,2,0,14,Taekwondo
+2024,ASOIF,Tennis,Tennis,Tennis,8827,5777,3050,7659,1168,28,8,13526,Tennis
+2024,ASOIF,Triathlon,Aquathlon,Aquathlon,26,26,0,26,0,0,0,25,Aquathlon
+2024,ASOIF,Triathlon,Cross Triathlon,Cross Triathlon,11,10,1,11,0,0,0,7,Cross Triathlon
+2024,ASOIF,Triathlon,Duathlon,Duathlon,185,149,36,174,11,3,0,205,Duathlon
+2024,ASOIF,Triathlon,Long Distance,Long Distance,48,16,32,31,17,0,0,40,Long Distance
+2024,ASOIF,Triathlon,Triathlon,Triathlon,4174,2067,2107,3602,572,9,2,4866,Triathlon
+2024,ASOIF,Triathlon,Winter Triathlon,Winter Triathlon,34,33,1,34,0,0,0,37,Winter Triathlon
+2024,ASOIF,Volleyball,Beach,Beach,813,339,474,764,49,1,2,420,Beach
+2024,ASOIF,Volleyball,Volleyball,Volleyball,4054,2061,1993,3850,204,29,7,1616,Volleyball
+2024,ASOIF,Weightlifting,Weightlifting,Weightlifting,13375,5747,7628,11180,2195,156,31,11024,Weightlifting
+2024,ASOIF,Wrestling,Beach Wrestling,Beach Wrestling,30,28,2,28,2,1,0,22,Beach Wrestling
+2024,ASOIF,Wrestling,Freestyle,Freestyle,2126,1020,1106,1957,169,27,11,1817,Freestyle
+2024,ASOIF,Wrestling,Grappling,Grappling,48,48,0,45,3,6,0,28,Grappling
+2024,ASOIF,Wrestling,Greco-Roman,Greco-Roman,1811,800,1011,1636,175,20,8,1282,Greco-Roman
+2024,ASOIF,Wrestling,Icelandic Wrestling,Icelandic Wrestling,1,1,0,1,0,0,0,0,Icelandic Wrestling
+2024,ASOIF,Wrestling,Traditional Wrestling,Traditional Wrestling,91,61,30,91,0,13,2,37,Traditional Wrestling
+2024,ASOIF,Wrestling,Women's Freestyle,Women's Freestyle,1103,555,548,1026,77,11,3,628,Women's Freestyle
+2024,ASOIF,Wrestling,Wrestling,Wrestling,2410,791,1619,2128,282,15,6,1270,Wrestling
